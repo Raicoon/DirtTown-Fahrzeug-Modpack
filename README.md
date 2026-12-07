@@ -1,4 +1,3 @@
-# DirtTown-Fahrzeug-Modpack
 # Dirt Town Vehicle Upgrade Pack
 
 An unofficial upgrade pack for Dirt Town, combining vehicle, attachment and dynamite upgrades in one installer.
