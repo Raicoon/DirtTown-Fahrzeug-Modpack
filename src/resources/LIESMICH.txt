@@ -1,0 +1,104 @@
+DIRT TOWN KOMPLETTPAKET 1.1.0 – STEAM-BUILD 27184849
+
+
+
+Alle bisherigen Fahrzeug-, Schaufel-, Greifer- und Dynamit-Umbauten in einer EXE.
+
+
+
+INSTALLATION / UPDATE VON 1.0.0
+
+1. Im Spiel speichern und Dirt Town vollständig beenden.
+
+2. Steam-Spielupdate vollständig abschließen. Bei verbliebenen alten Mod-Dateien:
+
+   Eigenschaften > Installierte Dateien > Dateien auf Fehler überprüfen.
+
+3. Diese neue DirtTown-Komplettpaket-Setup.exe öffnen, Spielordner kontrollieren.
+
+4. „Alles installieren / aktualisieren“ anklicken.
+
+5. Spiel neu starten. Beide Spieler müssen diese Version 1.1.0 installieren.
+
+
+
+Unterstützt ausschließlich die passende Originalinstallation von Build 27184849.
+
+Die EXE prüft Spielversion und Archiv-Prüfsummen. Andere oder unbekannte Archive
+
+werden nicht überschrieben; ein offenes Steam-Update muss vorher fertig werden.
+
+Einzelne frühere Mod-Installer, Python oder ein weiterer Modloader sind unnötig.
+
+
+
+ENTHALTEN
+
+- Bulldozer: vergrößertes Fahrzeug, Schild 5,10 × 2,00 m, 450 kW / 900 kN.
+
+- Muldenkipper: 25 % größere Muldengeometrie, 225 kW, breitere Spur, Fahrwerk.
+
+- Großer Radlader: 25 % mehr Leistung, ca. 26 % mehr Schaufelgeometrie,
+
+  stärkere Hydraulik, breitere Spur und zusätzliches Heckgewicht.
+
+- Bagger: 25 % mehr Motor-/Pumpenleistung, 15 % breitere Ketten,
+
+  tiefere konfigurierte Schwerpunktwerte und stärkere Hydraulik.
+
+- Bagger-Standard-/Planier-/Felsschaufel und Radlader-Planier-/Felsschaufel:
+
+  ca. 26 % mehr Arbeits-/Laderaumgeometrie; passende Originalaufnahmen.
+
+- Felsgreifer: bewegliche Arbeitsabmessungen +20 %, Gelenke/Zylinder passend.
+
+- Dynamit: Radius +50 % (2 → 3 m), zugehörige Krater-/Bodenradien ebenfalls +50 %.
+
+
+
+NEU IN 1.1.0
+
+Umbauten auf die neuen Originalmodelle übertragen. Neue Beleuchtung, Instrumente,
+
+Muldenkipper-Rollfedern, Radlader-Heckkollisionen, Bagger-Wischereinstellung und
+
+Aufnahmeeinstellungen für lose Steine bleiben erhalten. Alle 732 übrigen
+
+Archiveinträge und sämtliche 15 neu hinzugekommenen Ressourcen bleiben erhalten.
+
+
+
+ORIGINAL WIEDERHERSTELLEN
+
+Das neue Setup legt eine eigene Sicherung für diesen Build an:
+
+TK-Komplettpaket-Backup-27184849/data.original.pack im Spielordner.
+
+Lokale Spielstände werden dort zusätzlich als ZIP gesichert. Ältere Sicherungen
+
+werden nicht überschrieben. „Original wiederherstellen“ stellt das exakte Original
+
+dieses Builds wieder her; das funktioniert auch ohne vorhandene Archiv-Sicherung.
+
+Spielstände, Fortschritt und Steuerungsbelegung werden nicht zurückgesetzt.
+
+
+
+PRÜFUNG / VORABVERSION
+
+Archiv-Rücklesen, Modelltopologie, unveränderte Spielressourcen, Installation,
+
+Sicherung, exaktes Rücksetzen, Wiederholungen und Fehlerfälle auf Testkopien geprüft.
+
+Fahr-, Lade-, Kipp-, Anbauwechsel-, Spreng- und Zwei-PC-Mehrspielertests sind für
+
+diesen Build noch nicht durchgeführt. Volumenangaben sind Geometrie, keine
+
+gemessenen Ladungstonnen. Fahrzeuge können weiterhin kippen.
+
+
+
+Die EXE enthält den Mod-Payload und eigene Quelltexte als eingebettete Ressourcen.
+
+Kein vollständiges Spielarchiv und keine privaten Spielstände werden mitgeliefert.
+

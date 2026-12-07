@@ -1,0 +1,6 @@
+PASS: Vanilla build 27184849 -> exact canonical mod archive; exact vanilla backup; repeated install; exact restore/repeat; running-game guard.
+PASS: Build-specific backups leave older backups untouched; original reconstructed even when current-build backup is missing.
+PASS: Corrupt backup, pending Steam update, locked destination, changed EXE and unknown archive rejected without altering game archive.
+PASS: Concurrent EXE update detected immediately before archive replacement; temporary files cleaned.
+PASS: External Steam library discovery, including spaces and escaped paths.
+ALL TESTS PASSED. Only isolated copies modified. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.

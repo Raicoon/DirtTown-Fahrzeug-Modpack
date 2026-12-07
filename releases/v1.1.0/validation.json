@@ -1,0 +1,84 @@
+{
+  "version": "1.1.0",
+  "game_build": "27184849",
+  "changed_resources": 35,
+  "unchanged_resources": 732,
+  "added_native_resources_preserved": 15,
+  "rebased_native_meshes": [
+    "machines/dozer.mesh",
+    "machines/excavator.mesh",
+    "machines/hauler.mesh"
+  ],
+  "native_topology_materials_paint_and_node_relationships_preserved": true,
+  "new_lighting_hauler_roll_spring_rock_scoop_loader_collisions_excavator_wiper_settings_preserved": true,
+  "old_game_archives_rejected": true,
+  "archive_readback": "PASS",
+  "target_sha256": "d5c37611ae0322296a8a917d2de97de5dec733b9b1718b0d956e3bbe4856ed11",
+  "models": {
+    "machines/dozer.mesh": {
+      "version": 4,
+      "nodes": 336,
+      "parts": 556,
+      "vertices": 167733,
+      "triangles": 221434
+    },
+    "machines/excavator.mesh": {
+      "version": 4,
+      "nodes": 182,
+      "parts": 326,
+      "vertices": 284526,
+      "triangles": 293928
+    },
+    "machines/hauler.mesh": {
+      "version": 4,
+      "nodes": 55,
+      "parts": 89,
+      "vertices": 191886,
+      "triangles": 233458
+    },
+    "machines/large_loader.mesh": {
+      "version": 4,
+      "nodes": 58,
+      "parts": 106,
+      "vertices": 206429,
+      "triangles": 210038
+    },
+    "machines/loader_planing_bucket.mesh": {
+      "version": 2,
+      "nodes": 2,
+      "parts": 2,
+      "vertices": 3086,
+      "triangles": 2302
+    },
+    "machines/loader_rock_bucket.mesh": {
+      "version": 2,
+      "nodes": 2,
+      "parts": 2,
+      "vertices": 11004,
+      "triangles": 10568
+    },
+    "machines/planing_bucket.mesh": {
+      "version": 2,
+      "nodes": 1,
+      "parts": 2,
+      "vertices": 5360,
+      "triangles": 5212
+    },
+    "machines/rock_bucket.mesh": {
+      "version": 2,
+      "nodes": 1,
+      "parts": 2,
+      "vertices": 11660,
+      "triangles": 10708
+    },
+    "machines/rock_claw.mesh": {
+      "version": 2,
+      "nodes": 8,
+      "parts": 20,
+      "vertices": 11128,
+      "triangles": 9280
+    }
+  },
+  "native_gameplay_test": "not performed",
+  "two_pc_multiplayer_test": "not performed"
+}
