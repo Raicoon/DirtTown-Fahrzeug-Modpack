@@ -1,5 +1,12 @@
 # Changelog
 
+## Compatibility recheck — 2026-12-08
+
+- Rechecked the installed full-game Build **27184849** and its exact original EXE/archive hashes against package **1.1.0**.
+- Rechecked the local installer SHA-256 against the published GitHub asset. The binary is unchanged; no new package version was required.
+- Added a direct EXE download and instructions for reinstalling after Steam verification or repair restores the original game archive.
+- No balance, geometry or gameplay changes in this documentation update. Existing pre-release testing limitations still apply.
+
 ## Dirt Town Vehicle Upgrade Pack 1.1.0
 
 Compatibility update for **Steam Build 27184849**. All previously included vehicle, attachment and dynamite upgrades are included in this single installer.
