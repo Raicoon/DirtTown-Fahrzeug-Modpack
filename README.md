@@ -10,6 +10,16 @@ An unofficial vehicle, attachment and dynamite upgrade pack, bundled into one Wi
 
 Download **DirtTown-Komplettpaket-Setup.exe** from the release assets. The single installer contains the complete package. Previous individual installers are not required. The installer interface is in German.
 
+## Compatibility check — 2026-12-08
+
+The full-game installation checked on December 8 still uses **Steam Build 27184849**. Its original game EXE and archive match the exact build supported by **Vehicle Upgrade Pack 1.1.0**. The released installer checksum was rechecked against the published GitHub asset; no binary changes or new package version were needed.
+
+**Steam's file verification can restore `data.pack` to its original state and remove these archive-based mods.** If the upgrades disappear after verification or a repair download, finish Steam's operation, close the game, and run the 1.1.0 installer again using **“Alles installieren / aktualisieren”**. Both multiplayer players should reinstall the same package version when necessary.
+
+[Download the installer directly](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.1.0/DirtTown-Komplettpaket-Setup.exe)
+
+Other game builds are still rejected by the installer's checks. This compatibility check does not add in-game or two-PC multiplayer testing.
+
 ## Included upgrades
 
 | Vehicle or tool | Changes |
