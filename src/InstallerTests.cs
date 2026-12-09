@@ -16,6 +16,9 @@ namespace CompleteModpack
             parent=Path.GetFullPath(parent); Directory.CreateDirectory(parent);
             string root=Path.Combine(parent,"isolated-"+Guid.NewGuid().ToString("N"));
             string game=Path.Combine(root,"steamapps","common","Dirt Town"); Directory.CreateDirectory(game);
+            string profilesRoot=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),"Dirt Town");
+            var bindingFiles=Directory.Exists(profilesRoot)?Directory.GetDirectories(profilesRoot).Select(p=>Path.Combine(p,"player","bindings.toml")).Where(File.Exists).ToArray():new string[0];
+            var bindingSnapshots=bindingFiles.ToDictionary(p=>p,p=>File.ReadAllBytes(p));
             var log=new List<string>();
             Action<string> note=text=> { log.Add(text); File.WriteAllLines(Path.Combine(parent,"Setup-Pruefbericht.txt"),log,Encoding.UTF8); };
             try
@@ -74,7 +77,16 @@ namespace CompleteModpack
                 File.WriteAllText(Path.Combine(steam,"steamapps","libraryfolders.vdf"),"\"libraryfolders\" { \"1\" { \"path\" \""+library.Replace("\\","\\\\")+"\" } }");
                 Assert(Core.FindGameDirectory(new[]{steam},"missing")==external,"Steam discovery failed");
                 note("PASS: External Steam library discovery, including spaces and escaped paths.");
-                note("ALL TESTS PASSED. Only isolated copies modified. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.");
+                File.Copy(Path.Combine(baseDir,"dirttown.exe"),exe,true);
+                string previous=Path.GetFullPath(Path.Combine(arguments[0],"..","..","DirtTownUpdate","replacement-staging","data.pack"));
+                File.Copy(previous,pack,true);Assert(Core.Hash(pack)==Core.Spec.PreviousPackSha256,"Previous-version fixture mismatch");
+                Core.Install(game,delegate{},false);
+                Assert(Core.Hash(pack)==Core.Spec.ModdedPackSha256 && Core.Hash(backup)==Core.Spec.OriginalPackSha256,"1.1.0 -> 1.2.1 upgrade failed");
+                Core.Restore(game,delegate{});Assert(Core.Hash(pack)==Core.Spec.OriginalPackSha256,"Upgrade restore failed");
+                note("PASS: Upgrade from actual 1.1.0 archive and exact original restoration.");
+                foreach(var binding in bindingSnapshots) Assert(File.Exists(binding.Key) && File.ReadAllBytes(binding.Key).SequenceEqual(binding.Value),"Live key bindings changed");
+                note("PASS: All install/restore/upgrade operations leave actual local key bindings byte-identical.");
+                note("ALL TESTS PASSED. Only isolated copies modified. Native key bindings are preserved. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.");
                 Assert(Path.GetFullPath(root).StartsWith(parent.TrimEnd('\\')+"\\",StringComparison.OrdinalIgnoreCase),"Unexpected cleanup path");
                 Directory.Delete(root,true); return 0;
             }

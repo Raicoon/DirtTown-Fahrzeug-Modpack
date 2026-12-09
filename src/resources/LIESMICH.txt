@@ -1,104 +1,68 @@
-DIRT TOWN KOMPLETTPAKET 1.1.0 – STEAM-BUILD 27184849
+DIRT TOWN FAHRZEUG-KOMPLETTPAKET 1.2.1 - BUILD 27184849
 
 
 
-Alle bisherigen Fahrzeug-, Schaufel-, Greifer- und Dynamit-Umbauten in einer EXE.
+Alle aktuellen Fahrzeug-, Schaufel-, Greifer- und Dynamit-Umbauten.
+
+KEINE AENDERUNG DER TASTENBELEGUNG: Tastatur, Maus, Controller, Joystick,
+
+Kamerabelegung und Maus-Einstellungen bleiben unveraendert.
+
+Keine Einrichtung und kein Zuruecksetzen einer Steuerung enthalten.
 
 
 
-INSTALLATION / UPDATE VON 1.0.0
+1. Im Spiel speichern und Dirt Town vollstaendig beenden.
 
-1. Im Spiel speichern und Dirt Town vollständig beenden.
+2. Diese EXE oeffnen, Spielordner pruefen.
 
-2. Steam-Spielupdate vollständig abschließen. Bei verbliebenen alten Mod-Dateien:
+3. Alles installieren / aktualisieren anklicken.
 
-   Eigenschaften > Installierte Dateien > Dateien auf Fehler überprüfen.
-
-3. Diese neue DirtTown-Komplettpaket-Setup.exe öffnen, Spielordner kontrollieren.
-
-4. „Alles installieren / aktualisieren“ anklicken.
-
-5. Spiel neu starten. Beide Spieler müssen diese Version 1.1.0 installieren.
+4. Spiel neu starten. Beide Spieler installieren dieses Paket.
 
 
 
-Unterstützt ausschließlich die passende Originalinstallation von Build 27184849.
+Unterstuetzt Steam-Build 27184849 mit Original oder Paket 1.1.0.
 
-Die EXE prüft Spielversion und Archiv-Prüfsummen. Andere oder unbekannte Archive
+Der Fahrzeugstand aus 1.2.0 ist bereits aktuell und bleibt erhalten.
 
-werden nicht überschrieben; ein offenes Steam-Update muss vorher fertig werden.
-
-Einzelne frühere Mod-Installer, Python oder ein weiterer Modloader sind unnötig.
+Bei einem anderen Build erst ein passendes Paket abwarten.
 
 
 
-ENTHALTEN
+Enthaelt Bulldozer, Muldenkipper, grossen Radlader, Bagger, groessere
 
-- Bulldozer: vergrößertes Fahrzeug, Schild 5,10 × 2,00 m, 450 kW / 900 kN.
+Schaufeln und Felsgreifer sowie Dynamit-Radius +50 Prozent.
 
-- Muldenkipper: 25 % größere Muldengeometrie, 225 kW, breitere Spur, Fahrwerk.
+Aktuelle Baggerhydraulik: Hauptarm maximal 20 Prozent langsamer,
 
-- Großer Radlader: 25 % mehr Leistung, ca. 26 % mehr Schaufelgeometrie,
-
-  stärkere Hydraulik, breitere Spur und zusätzliches Heckgewicht.
-
-- Bagger: 25 % mehr Motor-/Pumpenleistung, 15 % breitere Ketten,
-
-  tiefere konfigurierte Schwerpunktwerte und stärkere Hydraulik.
-
-- Bagger-Standard-/Planier-/Felsschaufel und Radlader-Planier-/Felsschaufel:
-
-  ca. 26 % mehr Arbeits-/Laderaumgeometrie; passende Originalaufnahmen.
-
-- Felsgreifer: bewegliche Arbeitsabmessungen +20 %, Gelenke/Zylinder passend.
-
-- Dynamit: Radius +50 % (2 → 3 m), zugehörige Krater-/Bodenradien ebenfalls +50 %.
+sanfterer Anlauf; Motor-/Pumpenleistung und Kraefte bleiben erhalten.
 
 
 
-NEU IN 1.1.0
+Original wiederherstellen setzt nur das Spielarchiv dieses Builds zurueck.
 
-Umbauten auf die neuen Originalmodelle übertragen. Neue Beleuchtung, Instrumente,
+Spielstaende und Tastenbelegung bleiben erhalten. Sicherung im Spielordner:
 
-Muldenkipper-Rollfedern, Radlader-Heckkollisionen, Bagger-Wischereinstellung und
+TK-Komplettpaket-Backup-27184849. Aeltere Build-Sicherungen bleiben erhalten.
 
-Aufnahmeeinstellungen für lose Steine bleiben erhalten. Alle 732 übrigen
-
-Archiveinträge und sämtliche 15 neu hinzugekommenen Ressourcen bleiben erhalten.
+Eine zuvor separat installierte Tastenbelegung wird nicht rueckgaengig gemacht.
 
 
 
-ORIGINAL WIEDERHERSTELLEN
+Installation, Upgrade, Sicherung und exakte Wiederherstellung auf Kopien
 
-Das neue Setup legt eine eigene Sicherung für diesen Build an:
+geprueft. Tastenbelegung dabei bytegenau erhalten. Noch keine neuen
 
-TK-Komplettpaket-Backup-27184849/data.original.pack im Spielordner.
+Fahr-/Lade-/Kipp-/Spreng- oder Zwei-PC-Mehrspielertests durchgefuehrt.
 
-Lokale Spielstände werden dort zusätzlich als ZIP gesichert. Ältere Sicherungen
-
-werden nicht überschrieben. „Original wiederherstellen“ stellt das exakte Original
-
-dieses Builds wieder her; das funktioniert auch ohne vorhandene Archiv-Sicherung.
-
-Spielstände, Fortschritt und Steuerungsbelegung werden nicht zurückgesetzt.
+Volumenangaben bezeichnen Geometrie, keine gemessenen Ladungstonnen.
 
 
 
-PRÜFUNG / VORABVERSION
+Kein vollstaendiges Spielarchiv, keine privaten Einstellungen oder
 
-Archiv-Rücklesen, Modelltopologie, unveränderte Spielressourcen, Installation,
+Spielstaende im Download. Kein weiterer Modloader oder Python erforderlich.
 
-Sicherung, exaktes Rücksetzen, Wiederholungen und Fehlerfälle auf Testkopien geprüft.
-
-Fahr-, Lade-, Kipp-, Anbauwechsel-, Spreng- und Zwei-PC-Mehrspielertests sind für
-
-diesen Build noch nicht durchgeführt. Volumenangaben sind Geometrie, keine
-
-gemessenen Ladungstonnen. Fahrzeuge können weiterhin kippen.
-
-
-
-Die EXE enthält den Mod-Payload und eigene Quelltexte als eingebettete Ressourcen.
-
-Kein vollständiges Spielarchiv und keine privaten Spielstände werden mitgeliefert.
+Eigene Installer-Quelltexte sind eingebettet.
 

@@ -2,23 +2,23 @@
 
 An unofficial vehicle, attachment and dynamite upgrade pack, bundled into one Windows installer.
 
-**Current package: 1.1.0 · Supported game: Steam Build 27184849 · Pre-release**
+**Current package: 1.2.1 · Supported game: Steam Build 27184849 · Pre-release**
 
 ## Download
 
-[Download version 1.1.0](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.1.0)
+[Download version 1.2.1](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.2.1)
 
-Download **DirtTown-Komplettpaket-Setup.exe** from the release assets. The single installer contains the complete package. Previous individual installers are not required. The installer interface is in German.
+Download **DirtTown-Komplettpaket-1.2.1-Setup.exe** from the release assets. The single installer contains the complete package. Previous individual installers are not required. The installer interface is in German.
 
-## Compatibility check — 2026-12-08
+## Compatibility check - 2026-12-09
 
-The full-game installation checked on December 8 still uses **Steam Build 27184849**. Its original game EXE and archive match the exact build supported by **Vehicle Upgrade Pack 1.1.0**. The released installer checksum was rechecked against the published GitHub asset; no binary changes or new package version were needed.
+The installation checked on December 9 uses **Steam Build 27184849**. This package supports that exact game EXE and archive. Other builds and unknown archives are rejected.
 
-**Steam's file verification can restore `data.pack` to its original state and remove these archive-based mods.** If the upgrades disappear after verification or a repair download, finish Steam's operation, close the game, and run the 1.1.0 installer again using **“Alles installieren / aktualisieren”**. Both multiplayer players should reinstall the same package version when necessary.
+**Steam file verification can remove archive-based mods.** If the upgrades disappear after verification, finish Steam's operation, close the game and reinstall this package. Both multiplayer PCs need the same package.
 
-[Download the installer directly](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.1.0/DirtTown-Komplettpaket-Setup.exe)
+[Download the installer directly](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.2.1/DirtTown-Komplettpaket-1.2.1-Setup.exe)
 
-Other game builds are still rejected by the installer's checks. This compatibility check does not add in-game or two-PC multiplayer testing.
+**Vehicle package only:** installation and restoration preserve all keyboard, mouse, controller and joystick bindings. No control preset or control reset is included.
 
 ## Included upgrades
 
@@ -33,17 +33,17 @@ Other game builds are still rejected by the installer's checks. This compatibili
 | Rock claw | 20% larger moving working assembly, including matching joints and hydraulic cylinder geometry |
 | Dynamite | 50% larger blast radius: 2 → 3 m, with related crater and soil radii increased accordingly |
 
-## What changed in 1.1.0
+## What changed in 1.2.1
 
-Rebased all upgrades onto the new game build, including the updated bulldozer, excavator and dump-truck models. Retains the game's new lighting/instrument configuration, dump-truck roll springs, large-loader rear collision geometry, excavator wiper settings and loose-rock scooping configuration.
+Publishes the current vehicle package without any control-preset installation or reset. Includes all prior vehicle, attachment and dynamite upgrades and the latest excavator boom response: 20% slower maximum main-boom movement and a gentler hydraulic ramp-up, with engine/pump power and forces retained.
 
-All 732 resources outside the 35 modded resources are preserved, including all 15 resources added by this game update. [Read the full patch notes](CHANGELOG.md).
+Supports the original archive and upgrades directly from package 1.1.0. The vehicle archive from 1.2.0 is already current. All 732 resources outside the 35 modified resources remain unchanged, including native input/layout files. [Read the full patch notes](CHANGELOG.md).
 
 ## Installation or update from 1.0.0
 
 1. Save your progress and completely close Dirt Town.
 2. Finish the Steam update to **Build 27184849**. If an older mod archive remains, use **Properties → Installed Files → Verify integrity of game files** and let it finish first.
-3. Run **DirtTown-Komplettpaket-Setup.exe** from release 1.1.0.
+3. Run **DirtTown-Komplettpaket-1.2.1-Setup.exe** from release 1.2.1.
 4. Check the detected game folder and click **“Alles installieren / aktualisieren”** — Install all / update.
 5. Restart Dirt Town.
 
@@ -51,7 +51,7 @@ The installer checks the exact game EXE and archive. Other game builds, unknown 
 
 ## Multiplayer
 
-Both players must use the same game build and install package **1.1.0**, then restart the game. The package is not automatically transferred when joining the host.
+Both players must use the same game build and install package **1.2.1**, then restart the game. The package is not automatically transferred when joining the host.
 
 ## Backup and original restoration
 
@@ -68,3 +68,4 @@ Archive readback, geometry/topology checks, preservation of unmodified resources
 ## Disclaimer
 
 This is an unofficial community modification, not an official update from the Dirt Town developers. The download contains no private saves or personal control bindings.
+

@@ -1,0 +1,17 @@
+{
+  "version": "1.2.1",
+  "game_build": "27184849",
+  "changed_resources": 35,
+  "unchanged_native_resources": 732,
+  "target_sha256": "8601b7a0f3babc43c19ce03ca2fe97979649ec5753eb2ba468d056a984115378",
+  "controls": "No control preset or reset code included; personal input settings untouched",
+  "vehicle_payload": "Identical to latest 1.2.0 vehicle payload",
+  "native_gameplay_test": "not performed",
+  "two_pc_multiplayer_test": "not performed",
+  "installer_sha256": "6d83ef9e85df4cd927bf1f9c1e04575f36ba06e52cf3f9a217713732210cfc54",
+  "installer_size": 12809216,
+  "installer_tests": "ALL TESTS PASSED",
+  "native_input_files": "byte-identical to original",
+  "latest_vehicle_payload": "byte-identical to 1.2.0",
+  "input_code": "No preset/reset code in installer assembly source"
+}

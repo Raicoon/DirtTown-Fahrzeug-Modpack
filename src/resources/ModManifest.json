@@ -1,15 +1,16 @@
 {
   "Id": "tk-complete-modpack",
-  "Version": "1.1.0",
+  "Version": "1.2.1",
   "GameBuild": "27184849",
-  "SuggestedGameDirectory": "E:\\SteamLibrary\\steamapps\\common\\Dirt Town",
+  "SuggestedGameDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Dirt Town",
   "ExeSha256": "7de2c8575898322ab337147cba25dfff372b83295862123b93fe945a0c8ca140",
   "OriginalPackSha256": "0646eafd932afa9cebf4f38b8f9bfad05d5a93ff68cb1c0d64356f3f862b1163",
-  "ModdedPackSha256": "d5c37611ae0322296a8a917d2de97de5dec733b9b1718b0d956e3bbe4856ed11",
+  "ModdedPackSha256": "8601b7a0f3babc43c19ce03ca2fe97979649ec5753eb2ba468d056a984115378",
   "OriginalPackSize": 304134112,
   "OriginalHeaderBase64": "RElHUN4CL3aG2SoYU77ERCJKFl0nv/lo",
   "AcceptedPackSha256": [
-    "0646eafd932afa9cebf4f38b8f9bfad05d5a93ff68cb1c0d64356f3f862b1163"
+    "0646eafd932afa9cebf4f38b8f9bfad05d5a93ff68cb1c0d64356f3f862b1163",
+    "d5c37611ae0322296a8a917d2de97de5dec733b9b1718b0d956e3bbe4856ed11"
   ],
   "Components": [
     {
@@ -81,8 +82,8 @@
     },
     {
       "Name": "machines/excavator.toml",
-      "Size": 18544,
-      "Sha256": "cb22439fc54b8b4e5f55d117765cf027adc85f5eb283e5c50f53196f5e93c608"
+      "Size": 18545,
+      "Sha256": "ec5b65201bcd681faf3e3f168cff73fc95283a12d206ad0386c4f301f88c8271"
     },
     {
       "Name": "machines/excavator.walk.toml",
@@ -214,5 +215,6 @@
       "Size": 1142,
       "Sha256": "9695eb09d294b3b68a31eddad43218c18b313d65b3dff75f62fb907304149529"
     }
-  ]
+  ],
+  "PreviousPackSha256": "d5c37611ae0322296a8a917d2de97de5dec733b9b1718b0d956e3bbe4856ed11"
 }

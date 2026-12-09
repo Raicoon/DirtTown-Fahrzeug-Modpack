@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town Komplettpaket")]
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.2.1.0")]
 
 namespace CompleteModpack
 {
@@ -147,7 +147,7 @@ namespace CompleteModpack
             }
             return fallback;
         }
-        private static void CheckGame(string game)
+        public static void CheckGame(string game)
         {
             string exe = Path.Combine(game, "dirttown.exe");
             string pack = Path.Combine(game, "data.pack");
@@ -302,30 +302,25 @@ namespace CompleteModpack
         }
         public static string Install(string game, Action ensureClosed, bool includeSaveBackup)
         {
-            game = Path.GetFullPath(game); ensureClosed(); CheckGame(game);
-            string pack = Path.Combine(game, "data.pack"), current = Hash(pack);
-            if (current == Spec.ModdedPackSha256) return "Das komplette Mod-Paket ist bereits installiert.";
-            if (!IsAccepted(current)) throw new InvalidDataException("Dieses Spielarchiv passt nicht zum Paket. Unterstuetzt werden das Originalspiel und unsere bekannten Mod-Staende fuer diesen Build. Es wird nichts ueberschrieben.");
-            Directory.CreateDirectory(BackupDirectory(game));
-            string backup = OriginalBackup(game);
-            if (!File.Exists(backup))
-            {
-                File.Copy(pack, backup, false);
-                if (Hash(backup) != current) throw new IOException("Die Sicherung stimmt nicht mit dem vorherigen Stand ueberein.");
-            }
-            if (!IsAccepted(Hash(backup))) throw new InvalidDataException("Die vorhandene Paket-Sicherung ist unbekannt oder beschaedigt. Sie wird nicht ueberschrieben.");
-            if (includeSaveBackup) BackupSaves(game);
-            string temporary = Path.Combine(game, ".tk-complete-" + Guid.NewGuid().ToString("N") + ".tmp");
-            string canonical = Path.Combine(game, ".tk-base-" + Guid.NewGuid().ToString("N") + ".tmp");
+            game=Path.GetFullPath(game);ensureClosed();CheckGame(game);
+            string pack=Path.Combine(game,"data.pack"),current=Hash(pack);
+            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.2.1 ist bereits installiert.";
+            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das Original und Version 1.1.0 dieses Builds.");
+            string temporary=Path.Combine(game,".tk-complete-"+Guid.NewGuid().ToString("N")+".tmp");
+            string canonical=Path.Combine(game,".tk-base-"+Guid.NewGuid().ToString("N")+".tmp");
             try
             {
-                ReconstructOriginal(pack, canonical); BuildArchive(canonical, temporary);
-                ensureClosed(); CheckGame(game);
-                if (Hash(pack) != current) throw new IOException("Das Spielarchiv hat sich inzwischen geaendert. Bitte erneut versuchen.");
-                File.Replace(temporary, pack, null, true); ValidateModifiedArchive(pack);
+                ReconstructOriginal(pack,canonical);
+                Directory.CreateDirectory(BackupDirectory(game));string backup=OriginalBackup(game);
+                if(!File.Exists(backup)) File.Copy(canonical,backup,false);
+                if(Hash(backup)!=Spec.OriginalPackSha256) throw new InvalidDataException("Die Original-Sicherung dieses Builds ist beschaedigt. Sie wird nicht ueberschrieben.");
+                if(includeSaveBackup) BackupSaves(game);
+                BuildArchive(canonical,temporary);ensureClosed();CheckGame(game);
+                if(Hash(pack)!=current) throw new IOException("Das Spielarchiv wurde inzwischen geaendert.");
+                File.Replace(temporary,pack,null,true);ValidateModifiedArchive(pack);
             }
-            finally { if (File.Exists(temporary)) File.Delete(temporary); if (File.Exists(canonical)) File.Delete(canonical); }
-            return "Komplettpaket installiert.\nBulldozer, Muldenkipper, grosser Radlader, Bagger und alle vergroesserten Anbaugeraete sind enthalten. Dynamit-Radius: +50 %.\n\nBitte auf beiden PCs dieselbe EXE installieren und das Spiel neu starten.";
+            finally { if(File.Exists(temporary)) File.Delete(temporary);if(File.Exists(canonical)) File.Delete(canonical); }
+            return "Komplettes Fahrzeugpaket 1.2.1 installiert. Deine Tastenbelegung bleibt unveraendert.";
         }
         private static void ReconstructOriginal(string source, string destination)
         {
@@ -353,7 +348,7 @@ namespace CompleteModpack
             game = Path.GetFullPath(game); ensureClosed(); CheckGame(game);
             string pack = Path.Combine(game,"data.pack"), current = Hash(pack);
             if (current == Spec.OriginalPackSha256) return "Das Original von Steam-Build " + Spec.GameBuild + " ist bereits aktiv.";
-            if (current != Spec.ModdedPackSha256) throw new InvalidDataException("Unbekanntes Spielarchiv. Bitte stattdessen Steam-Dateien pruefen lassen.");
+            if (current != Spec.ModdedPackSha256 && !IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Bitte stattdessen Steam-Dateien pruefen lassen.");
             string temporary = Path.Combine(game,".tk-restore-" + Guid.NewGuid().ToString("N") + ".tmp");
             try
             {
@@ -381,7 +376,7 @@ namespace CompleteModpack
         private bool busy;
         public SetupForm()
         {
-            Text = "Dirt Town - Komplettpaket 1.1.0";
+            Text = "Dirt Town - Komplettpaket 1.2.1";
             ClientSize = new Size(720, 470);
             AutoScaleMode = AutoScaleMode.Dpi;
             Font = new Font("Segoe UI", 10F);
@@ -391,7 +386,7 @@ namespace CompleteModpack
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             AddLabel("DIRT TOWN KOMPLETTPAKET", 28, 22, 660, 40, 23, true);
-            AddLabel("Version 1.1.0 - Steam-Build 27184849", 30, 73, 660, 28, 12, false);
+            AddLabel("Version 1.2.1 - Fahrzeuge / Steam-Build 27184849", 30, 73, 660, 28, 12, false);
             AddLabel("Bulldozer, Muldenkipper, Radlader und Bagger\nAlle groesseren Schaufeln und Felsgreifer\nDynamit-Radius +50 % (2 -> 3 Meter)", 30, 118, 660, 94, 15, true);
             AddLabel("Spielordner", 30, 228, 660, 24, 10, false);
             folder.Text = Core.FindGameDirectory();
@@ -414,7 +409,7 @@ namespace CompleteModpack
             Controls.Add(start);
             start.Click += delegate { try { Process.Start(new ProcessStartInfo("steam://run/5275590") { UseShellExecute = true }); } catch (Exception ex) { MessageBox.Show(this, ex.Message); } };
             status.Location = new Point(30, 367); status.Size = new Size(660, 27); status.ForeColor = Color.FromArgb(180, 203, 188); Controls.Add(status);
-            AddLabel("Vor dem Einbau: Spiel speichern und vollstaendig beenden.\nOriginaldateien und Spielstaende werden automatisch gesichert.\nMultiplayer: dieselbe Version auf beiden PCs installieren.", 252, 403, 440, 60, 9, false);
+            AddLabel("Vor dem Einbau: Spiel speichern und vollstaendig beenden.\nMods und Original werden gesichert. Tastenbelegung bleibt erhalten.\nMultiplayer: dieselbe Version auf beiden PCs installieren.", 252, 403, 440, 60, 9, false);
             timer.Interval = 2000; timer.Tick += delegate { if (!busy) UpdateState(); }; timer.Start();
             FormClosed += delegate { timer.Dispose(); };
             FormClosing += delegate(object sender, FormClosingEventArgs e) { if (busy) e.Cancel = true; };
