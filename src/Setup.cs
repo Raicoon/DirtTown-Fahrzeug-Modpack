@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town Komplettpaket")]
-[assembly: AssemblyVersion("1.3.1.0")]
+[assembly: AssemblyVersion("1.3.2.0")]
 
 namespace CompleteModpack
 {
@@ -367,105 +367,226 @@ namespace CompleteModpack
         }
     }
 
+    public sealed class DetailRow
+    {
+        public string Setting { get; set; }
+        public string Before { get; set; }
+        public string After { get; set; }
+        public string Note { get; set; }
+    }
+    public sealed class DetailSection
+    {
+        public string Title { get; set; }
+        public string Intro { get; set; }
+        public DetailRow[] Rows { get; set; }
+        public override string ToString() { return Title; }
+    }
+    public sealed class DetailDocument
+    {
+        public string Overview { get; set; }
+        public string History { get; set; }
+        public string Checks { get; set; }
+        public DetailSection[] Sections { get; set; }
+        public DetailRow[] Technical { get; set; }
+        public string FullText { get; set; }
+        public static DetailDocument Load()
+        {
+            using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Aenderungen.json"))
+            using (var reader = new StreamReader(stream,Encoding.UTF8))
+            {
+                var json = new JavaScriptSerializer { MaxJsonLength = 20*1024*1024 };
+                var result = json.Deserialize<DetailDocument>(reader.ReadToEnd());
+                if (result.Sections == null || result.Sections.Length < 8 || result.Technical == null || result.Technical.Length == 0)
+                    throw new InvalidDataException("Die Aenderungsuebersicht ist unvollstaendig.");
+                return result;
+            }
+        }
+    }
     internal sealed class SetupForm : Form
     {
-        private readonly TextBox folder = new TextBox();
+        private readonly TextBox folder = new TextBox(), filter = new TextBox(), technicalFilter = new TextBox();
         private readonly Button install = new Button(), restore = new Button(), start = new Button();
-        private readonly Label status = new Label();
+        private readonly Label status = new Label(), intro = new Label();
         private readonly Timer timer = new Timer();
+        private readonly TabControl tabs = new TabControl();
+        private readonly ListBox categories = new ListBox();
+        private readonly DataGridView changes = new DataGridView(), technical = new DataGridView();
+        private readonly TextBox selectedValue = new TextBox();
+        private readonly DetailDocument document = DetailDocument.Load();
         private bool busy;
+        private static readonly Color Canvas = Color.FromArgb(25,30,30), PanelColor = Color.FromArgb(35,42,42), Ink = Color.FromArgb(235,239,233);
+
         public SetupForm()
         {
-            Text = "Dirt Town - Komplettpaket 1.3.1";
-            ClientSize = new Size(720, 470);
-            AutoScaleMode = AutoScaleMode.Dpi;
-            Font = new Font("Segoe UI", 10F);
-            BackColor = Color.FromArgb(25, 30, 30);
-            ForeColor = Color.White;
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            MaximizeBox = false;
-            StartPosition = FormStartPosition.CenterScreen;
-            AddLabel("DIRT TOWN KOMPLETTPAKET", 28, 22, 660, 40, 23, true);
-            AddLabel("Version 1.3.1 - Fahrzeuge / Steam-Build 27290801", 30, 73, 660, 28, 12, false);
-            AddLabel("Bulldozer, Muldenkipper, Radlader und Bagger\nAlle groesseren Schaufeln und Felsgreifer\nDynamit-Radius +50 % (2 -> 3 Meter)", 30, 118, 660, 94, 15, true);
-            AddLabel("Spielordner", 30, 228, 660, 24, 10, false);
-            folder.Text = Core.FindGameDirectory();
-            folder.Location = new Point(30, 255); folder.Size = new Size(540, 30); folder.ReadOnly = true;
-            Controls.Add(folder);
-            var browse = MakeButton("Auswaehlen", 580, 252, 110, 31, false);
-            browse.Click += delegate
-            {
-                using (var dialog = new FolderBrowserDialog())
-                { dialog.Description = "Dirt-Town-Ordner mit dirttown.exe auswaehlen"; dialog.SelectedPath = folder.Text;
-                  if (dialog.ShowDialog(this) == DialogResult.OK) folder.Text = dialog.SelectedPath; }
-                UpdateState();
+            Text = "Dirt Town - Komplettpaket / Installer 1.3.2";
+            ClientSize = new Size(1120,790); MinimumSize = new Size(980,710);
+            AutoScaleMode = AutoScaleMode.Dpi; Font = new Font("Segoe UI",10F);
+            BackColor = Canvas; ForeColor = Ink; StartPosition = FormStartPosition.CenterScreen;
+            var shell = new TableLayoutPanel { Dock=DockStyle.Fill, ColumnCount=1, RowCount=3, Padding=new Padding(18) };
+            shell.RowStyles.Add(new RowStyle(SizeType.Absolute,83));
+            shell.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+            shell.RowStyles.Add(new RowStyle(SizeType.Absolute,164));
+            Controls.Add(shell);
+            var heading = new Label { Dock=DockStyle.Fill, AutoSize=false, Font=new Font("Segoe UI",18F,FontStyle.Bold),
+                Text="DIRT TOWN FAHRZEUG-KOMPLETTPAKET\n", ForeColor=Color.FromArgb(239,177,64) };
+            var header = new Panel { Dock=DockStyle.Fill };
+            heading.Location=new Point(0,0); heading.Size=new Size(1070,38); heading.Anchor=AnchorStyles.Top|AnchorStyles.Left|AnchorStyles.Right;
+            header.Controls.Add(heading);
+            header.Controls.Add(new Label { Text="Installer 1.3.2  |  Fahrzeugdaten 1.3.1  |  Steam-Build 27290801",
+                Location=new Point(0,43),AutoSize=true,ForeColor=Ink });
+            shell.Controls.Add(header,0,0);
+            tabs.Dock=DockStyle.Fill;tabs.DrawMode=TabDrawMode.OwnerDrawFixed;tabs.SizeMode=TabSizeMode.Fixed;tabs.ItemSize=new Size(225,34);
+            tabs.DrawItem+=delegate(object sender,DrawItemEventArgs e){using(var brush=new SolidBrush(e.Index==tabs.SelectedIndex?Color.FromArgb(65,75,65):PanelColor))e.Graphics.FillRectangle(brush,e.Bounds);TextRenderer.DrawText(e.Graphics,tabs.TabPages[e.Index].Text,new Font("Segoe UI",9F),e.Bounds,Ink,TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter);};
+            shell.Controls.Add(tabs,0,1);
+            var overview=Page("Übersicht"), detailPage=Page("Fahrzeuge im Detail"), technicalPage=Page("Vollständiger Wertevergleich"), history=Page("Versionen & Prüfungen");
+            var overviewBox=ReadingBox(document.Overview);overviewBox.Font=new Font("Segoe UI",11F);overview.Controls.Add(overviewBox);
+            var split = new SplitContainer { Dock=DockStyle.Fill, FixedPanel=FixedPanel.Panel1, Size=new Size(1060,450), SplitterDistance=215, BackColor=Canvas };
+            detailPage.Controls.Add(split);
+            categories.Dock=DockStyle.Fill; categories.BackColor=PanelColor;categories.ForeColor=Ink;categories.BorderStyle=BorderStyle.None;
+            categories.IntegralHeight=false;categories.ItemHeight=26;categories.Font=new Font("Segoe UI",10F);
+            foreach(var section in document.Sections) categories.Items.Add(section);
+            split.Panel1.Controls.Add(categories);
+            var detailLayout=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=3,Padding=new Padding(9,0,0,0) };
+            detailLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,62));
+            detailLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,36));
+            detailLayout.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+            split.Panel2.Controls.Add(detailLayout);
+            intro.Dock=DockStyle.Fill;intro.ForeColor=Ink;intro.Padding=new Padding(2,5,2,2);
+            detailLayout.Controls.Add(intro,0,0);ConfigureFilter(filter,"Begriff oder Wert suchen");detailLayout.Controls.Add(FilterRow(filter),0,1);
+            ConfigureGrid(changes);detailLayout.Controls.Add(changes,0,2);
+            filter.TextChanged+=delegate{ShowSection();};categories.SelectedIndexChanged+=delegate{ShowSection();};
+            var techLayout=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=4 };
+            techLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,36));
+            techLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,32));
+            techLayout.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+            techLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,150));technicalPage.Controls.Add(techLayout);
+            techLayout.Controls.Add(new Label { Dock=DockStyle.Fill,Text="Alle geänderten Konfigurationswerte gegenüber dem aktuellen Steam-Original. Zeile anklicken: vollständiger Inhalt unten.",ForeColor=Ink },0,0);
+            ConfigureFilter(technicalFilter,"Datei, Parameter oder Wert suchen");techLayout.Controls.Add(FilterRow(technicalFilter),0,1);
+            ConfigureGrid(technical);techLayout.Controls.Add(technical,0,2);
+            selectedValue.Multiline=true;selectedValue.ReadOnly=true;selectedValue.ScrollBars=ScrollBars.Both;selectedValue.WordWrap=false;
+            selectedValue.Dock=DockStyle.Fill;selectedValue.BackColor=PanelColor;selectedValue.ForeColor=Ink;selectedValue.Font=new Font("Consolas",9F);
+            techLayout.Controls.Add(selectedValue,0,3);
+            technicalFilter.TextChanged+=delegate{FillGrid(technical,document.Technical,technicalFilter.Text);};
+            technical.SelectionChanged+=delegate{
+                if(technical.SelectedRows.Count==0)return;
+                var row=technical.SelectedRows[0].Tag as DetailRow;if(row==null)return;
+                selectedValue.Text=row.Setting+Environment.NewLine+row.Note+Environment.NewLine+Environment.NewLine+"ORIGINAL:"+Environment.NewLine+row.Before+
+                    Environment.NewLine+Environment.NewLine+"IM PAKET:"+Environment.NewLine+row.After;
             };
-            Style(install, "Alles installieren / aktualisieren", 30, 309, 300, 43, true);
-            Style(restore, "Original wiederherstellen", 345, 309, 345, 43, false);
-            Controls.Add(install); Controls.Add(restore);
-            install.Click += async delegate { await Perform(false); };
-            restore.Click += async delegate { await Perform(true); };
-            Style(start, "Dirt Town starten", 30, 400, 205, 34, false);
-            Controls.Add(start);
-            start.Click += delegate { try { Process.Start(new ProcessStartInfo("steam://run/5275590") { UseShellExecute = true }); } catch (Exception ex) { MessageBox.Show(this, ex.Message); } };
-            status.Location = new Point(30, 367); status.Size = new Size(660, 27); status.ForeColor = Color.FromArgb(180, 203, 188); Controls.Add(status);
-            AddLabel("Vor dem Einbau: Spiel speichern und vollstaendig beenden.\nMods und Original werden gesichert. Tastenbelegung bleibt erhalten.\nMultiplayer: dieselbe Version auf beiden PCs installieren.", 252, 403, 440, 60, 9, false);
-            timer.Interval = 2000; timer.Tick += delegate { if (!busy) UpdateState(); }; timer.Start();
-            FormClosed += delegate { timer.Dispose(); };
-            FormClosing += delegate(object sender, FormClosingEventArgs e) { if (busy) e.Cancel = true; };
-            var info = MakeButton("Details", 585, 25, 105, 31, false);
-            info.Click += delegate
-            {
-                using (var stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("LIESMICH.txt"))
-                using (var reader = new StreamReader(stream, Encoding.UTF8))
-                using (var dialog = new Form { Text = "Inhalt und Anleitung", Size = new Size(800,600), StartPosition = FormStartPosition.CenterParent })
-                {
-                    dialog.Controls.Add(new TextBox { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical,
-                        Dock = DockStyle.Fill, Text = reader.ReadToEnd(), Font = new Font("Segoe UI", 10F) });
-                    dialog.ShowDialog(this);
-                }
-            };
+            history.Controls.Add(ReadingBox(document.History+Environment.NewLine+Environment.NewLine+document.Checks));
+            var bottom=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=1,RowCount=4,Padding=new Padding(0,10,0,0) };
+            bottom.RowStyles.Add(new RowStyle(SizeType.Absolute,34));bottom.RowStyles.Add(new RowStyle(SizeType.Absolute,42));
+            bottom.RowStyles.Add(new RowStyle(SizeType.Absolute,30));bottom.RowStyles.Add(new RowStyle(SizeType.Absolute,34));
+            shell.Controls.Add(bottom,0,2);
+            var pathRow=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=3,RowCount=1 };
+            pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,92));pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,132));
+            pathRow.Controls.Add(new Label { Text="Spielordner",Dock=DockStyle.Fill,TextAlign=ContentAlignment.MiddleLeft,ForeColor=Ink },0,0);
+            folder.Text=Core.FindGameDirectory();folder.ReadOnly=true;folder.Dock=DockStyle.Fill;folder.BackColor=PanelColor;folder.ForeColor=Ink;pathRow.Controls.Add(folder,1,0);
+            var browse=Button("Auswählen",false);pathRow.Controls.Add(browse,2,0);
+            browse.Click+=delegate{using(var dialog=new FolderBrowserDialog()){dialog.Description="Dirt-Town-Ordner mit dirttown.exe auswählen";dialog.SelectedPath=folder.Text;if(dialog.ShowDialog(this)==DialogResult.OK)folder.Text=dialog.SelectedPath;}UpdateState();};
+            bottom.Controls.Add(pathRow,0,0);
+            var actions=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=3,RowCount=1 };
+            actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,38));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,36));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,26));
+            Style(install,"Alles installieren / aktualisieren",true);Style(restore,"Original wiederherstellen",false);Style(start,"Dirt Town starten",false);
+            actions.Controls.Add(install,0,0);actions.Controls.Add(restore,1,0);actions.Controls.Add(start,2,0);bottom.Controls.Add(actions,0,1);
+            install.Click+=async delegate{await Perform(false);};restore.Click+=async delegate{await Perform(true);};
+            start.Click+=delegate{try{Process.Start(new ProcessStartInfo("steam://run/5275590"){UseShellExecute=true});}catch(Exception ex){MessageBox.Show(this,ex.Message);}};
+            status.Dock=DockStyle.Fill;status.TextAlign=ContentAlignment.MiddleLeft;status.ForeColor=Color.FromArgb(180,203,188);bottom.Controls.Add(status,0,2);
+            var links=new FlowLayoutPanel { Dock=DockStyle.Fill,WrapContents=false };
+            var detailsButton=Button("Änderungen ansehen",false);detailsButton.Width=200;detailsButton.Dock=DockStyle.None;detailsButton.Click+=delegate{tabs.SelectedIndex=1;};
+            var export=Button("Übersicht als TXT speichern",false);export.Width=235;export.Dock=DockStyle.None;
+            export.Click+=delegate{using(var dialog=new SaveFileDialog { Filter="Textdatei (*.txt)|*.txt",FileName="DirtTown-Alle-Aenderungen-1.3.2.txt" }){if(dialog.ShowDialog(this)==DialogResult.OK)File.WriteAllText(dialog.FileName,document.FullText,new UTF8Encoding(true));}};
+            links.Controls.Add(detailsButton);links.Controls.Add(export);
+            links.Controls.Add(new Label { Text="Spiel vor dem Einbau schließen. Multiplayer: gleiche Fahrzeugdaten auf beiden PCs.",AutoSize=true,Margin=new Padding(10,6,0,0),ForeColor=Ink,Font=new Font("Segoe UI",8.5F) });
+            bottom.Controls.Add(links,0,3);
+            categories.SelectedIndex=0;FillGrid(technical,document.Technical,"");
+            timer.Interval=2000;timer.Tick+=delegate{if(!busy)UpdateState();};timer.Start();
+            FormClosed+=delegate{timer.Dispose();};FormClosing+=delegate(object sender,FormClosingEventArgs e){if(busy)e.Cancel=true;};
             UpdateState();
         }
-        private void AddLabel(string text, int x, int y, int width, int height, float size, bool bold)
+        private TabPage Page(string title)
+        { var page=new TabPage(title){BackColor=Canvas,ForeColor=Ink,Padding=new Padding(10)};tabs.TabPages.Add(page);return page; }
+        private TextBox ReadingBox(string text)
+        { return new TextBox { Multiline=true,ReadOnly=true,ScrollBars=ScrollBars.Vertical,Dock=DockStyle.Fill,Text=text.Replace("\r\n","\n").Replace("\n",Environment.NewLine),BackColor=PanelColor,ForeColor=Ink,BorderStyle=BorderStyle.None,Font=new Font("Segoe UI",10F) }; }
+        private void ConfigureFilter(TextBox box,string hint)
+        { box.Dock=DockStyle.Fill;box.BackColor=PanelColor;box.ForeColor=Ink;box.AccessibleName=hint;box.Margin=new Padding(0,2,0,6); }
+        private Control FilterRow(TextBox box)
         {
-            Controls.Add(new Label { Text = text, Location = new Point(x,y), Size = new Size(width,height),
-                Font = new Font("Segoe UI", size, bold ? FontStyle.Bold : FontStyle.Regular), ForeColor = Color.White });
+            var row=new TableLayoutPanel{Dock=DockStyle.Fill,ColumnCount=2,RowCount=1};
+            row.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,62));row.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
+            row.Controls.Add(new Label{Text="Suchen:",Dock=DockStyle.Fill,TextAlign=ContentAlignment.MiddleLeft,ForeColor=Ink},0,0);
+            row.Controls.Add(box,1,0);return row;
         }
-        private void Style(Button b, string text, int x, int y, int width, int height, bool primary)
+        private void ConfigureGrid(DataGridView grid)
         {
-            b.Text = text; b.Location = new Point(x,y); b.Size = new Size(width,height); b.FlatStyle = FlatStyle.Flat;
-            b.FlatAppearance.BorderColor = Color.FromArgb(128, 132, 119); b.UseVisualStyleBackColor = false;
-            b.BackColor = primary ? Color.FromArgb(239,177,64) : Color.FromArgb(39,47,45);
-            b.ForeColor = primary ? Color.FromArgb(25,30,30) : Color.White;
-            b.Font = new Font("Segoe UI", 10, primary ? FontStyle.Bold : FontStyle.Regular); b.Cursor = Cursors.Hand;
+            grid.Dock=DockStyle.Fill;grid.ReadOnly=true;grid.AllowUserToAddRows=grid.AllowUserToDeleteRows=grid.AllowUserToResizeRows=false;
+            grid.MultiSelect=false;grid.SelectionMode=DataGridViewSelectionMode.FullRowSelect;grid.RowHeadersVisible=false;
+            grid.AutoSizeColumnsMode=DataGridViewAutoSizeColumnsMode.Fill;grid.AutoSizeRowsMode=DataGridViewAutoSizeRowsMode.AllCells;
+            grid.BackgroundColor=PanelColor;grid.BorderStyle=BorderStyle.None;grid.EnableHeadersVisualStyles=false;
+            grid.ColumnHeadersDefaultCellStyle.BackColor=Color.FromArgb(53,63,61);grid.ColumnHeadersDefaultCellStyle.ForeColor=Ink;
+            grid.DefaultCellStyle.BackColor=PanelColor;grid.DefaultCellStyle.ForeColor=Ink;
+            grid.DefaultCellStyle.SelectionBackColor=Color.FromArgb(87,92,65);grid.DefaultCellStyle.SelectionForeColor=Color.White;
+            grid.DefaultCellStyle.WrapMode=DataGridViewTriState.True;grid.GridColor=Color.FromArgb(68,76,73);
+            foreach(string header in new[]{"Änderung / Parameter","Original","Im Paket","Erklärung"})grid.Columns.Add(header,header);
+            grid.Columns[0].FillWeight=29;grid.Columns[1].FillWeight=17;grid.Columns[2].FillWeight=17;grid.Columns[3].FillWeight=37;
         }
-        private Button MakeButton(string text, int x, int y, int width, int height, bool primary)
-        { var b = new Button(); Style(b,text,x,y,width,height,primary); Controls.Add(b); return b; }
+        private void FillGrid(DataGridView grid,IEnumerable<DetailRow> rows,string search)
+        {
+            grid.SuspendLayout();grid.Rows.Clear();
+            foreach(var row in rows) {
+                if(!String.IsNullOrWhiteSpace(search) && ((row.Setting??"")+" "+row.Before+" "+row.After+" "+row.Note).IndexOf(search,StringComparison.OrdinalIgnoreCase)<0)continue;
+                int index=grid.Rows.Add(Short(row.Setting,120),Short(row.Before,110),Short(row.After,110),Short(row.Note,220));
+                grid.Rows[index].Tag=row;
+            }
+            grid.ResumeLayout();
+        }
+        private string Short(string value,int length)
+        { value=value??"";return value.Length<=length?value:value.Substring(0,length)+" …"; }
+        private void ShowSection()
+        { var section=categories.SelectedItem as DetailSection;if(section==null)return;intro.Text=section.Intro;FillGrid(changes,section.Rows,filter.Text); }
+        private Button Button(string text,bool primary)
+        { var button=new Button();Style(button,text,primary);return button; }
+        private void Style(Button b,string text,bool primary)
+        {
+            b.Text=text;b.Dock=DockStyle.Fill;b.Height=29;b.FlatStyle=FlatStyle.Flat;b.FlatAppearance.BorderColor=Color.FromArgb(128,132,119);
+            b.UseVisualStyleBackColor=false;b.BackColor=primary?Color.FromArgb(239,177,64):Color.FromArgb(39,47,45);b.ForeColor=primary?Canvas:Ink;
+            b.Font=new Font("Segoe UI",10,primary?FontStyle.Bold:FontStyle.Regular);b.Cursor=Cursors.Hand;b.Margin=new Padding(0,2,8,2);
+        }
         private void UpdateState()
         {
-            install.Enabled = restore.Enabled = false;
-            if (!File.Exists(Path.Combine(folder.Text, "data.pack"))) { status.Text = "Bitte den passenden Spielordner auswaehlen."; return; }
-            try
-            {
-                Core.EnsureGameClosed(); install.Enabled = true;
-                restore.Enabled = true;
-                status.Text = "Bereit fuer den neuen Build; Original wird vor dem Einbau gesichert.";
-            }
-            catch (Exception ex) { status.Text = ex.Message; }
+            install.Enabled=restore.Enabled=false;
+            if(!File.Exists(Path.Combine(folder.Text,"data.pack"))){status.Text="Ordner auswählen zum Installieren. Alle Änderungsdetails sind bereits lesbar.";return;}
+            try{Core.EnsureGameClosed();install.Enabled=restore.Enabled=true;status.Text="Bereit. Installer-Anzeige 1.3.2; Fahrzeugdaten unverändert gegenüber 1.3.1.";}
+            catch(Exception ex){status.Text=ex.Message;}
         }
         private async Task Perform(bool undo)
         {
-            busy = true; UseWaitCursor = true; install.Enabled = restore.Enabled = start.Enabled = false;
-            status.Text = undo ? "Originaldateien werden wiederhergestellt ..." : "Sicherung und Einbau laufen ...";
-            string game = folder.Text;
-            try
-            {
-                string result = await Task.Run(() => undo ? Core.Restore(game, Core.EnsureGameClosed) : Core.Install(game, Core.EnsureGameClosed, true));
-                MessageBox.Show(this, result, "Dirt Town Komplettpaket", MessageBoxButtons.OK, MessageBoxIcon.Information);
-            }
-            catch (Exception ex) { MessageBox.Show(this, ex.Message, "Vorgang gestoppt", MessageBoxButtons.OK, MessageBoxIcon.Information); }
-            finally { busy = false; UseWaitCursor = false; start.Enabled = true; UpdateState(); }
+            busy=true;UseWaitCursor=true;install.Enabled=restore.Enabled=start.Enabled=false;
+            status.Text=undo?"Originaldateien werden wiederhergestellt …":"Sicherung und Einbau laufen …";string game=folder.Text;
+            try{string result=await Task.Run(()=>undo?Core.Restore(game,Core.EnsureGameClosed):Core.Install(game,Core.EnsureGameClosed,true));MessageBox.Show(this,result,"Dirt Town Komplettpaket",MessageBoxButtons.OK,MessageBoxIcon.Information);}
+            catch(Exception ex){MessageBox.Show(this,ex.Message,"Vorgang gestoppt",MessageBoxButtons.OK,MessageBoxIcon.Information);}
+            finally{busy=false;UseWaitCursor=false;start.Enabled=true;UpdateState();}
+        }
+        public void SelectDetailPreview() { tabs.SelectedIndex=1;categories.SelectedIndex=1; }
+        public int CheckUi(string output)
+        {
+            var log=new List<string>();
+            try{
+                if(tabs.TabPages.Count!=4 || categories.Items.Count<8)throw new Exception("Bereiche fehlen.");
+                categories.SelectedIndex=1;int count=changes.Rows.Count;if(count==0)throw new Exception("Keine Detailwerte.");
+                filter.Text="dieser_begriff_existiert_nicht";if(changes.Rows.Count!=0)throw new Exception("Filter greift nicht.");
+                filter.Clear();if(changes.Rows.Count!=count)throw new Exception("Filter setzt Werte nicht zurück.");
+                categories.SelectedIndex=0;
+                if(technical.Rows.Count!=document.Technical.Length)throw new Exception("Wertevergleich unvollständig.");
+                technicalFilter.Text="blast.radius";if(technical.Rows.Count!=1)throw new Exception("Dynamitvergleich nicht auffindbar.");technicalFilter.Clear();
+                if(document.FullText.Length<5000 || !document.FullText.Contains("25") || !document.Overview.Contains("1.3.1"))throw new Exception("Export/Versionshinweis unvollständig.");
+                log.Add("PASS: Vier Tabs, alle Fahrzeugbereiche, Original-/Paketwerte, Suchfilter und vollständiger Rohwertevergleich.");
+                log.Add("PASS: Detailansicht und Exporttext verfügbar, Fahrzeugstand 1.3.1 ausdrücklich angezeigt.");
+                ShowInTaskbar=false;StartPosition=FormStartPosition.Manual;Location=new Point(-30000,-30000);Show();Application.DoEvents();
+                foreach(Control c in new Control[]{folder,install,restore,start,tabs})if(c.Width<=0 || c.Height<=0)throw new Exception("Bedienelement unsichtbar.");
+                log.Add("PASS: WinForms-Layout erstellt; Ordnerfeld, Installations-, Wiederherstellungs- und Startschaltfläche vorhanden.");
+                File.WriteAllLines(output,log,new UTF8Encoding(true));Close();return 0;
+            }catch(Exception ex){log.Add("FAIL: "+ex);File.WriteAllLines(output,log,new UTF8Encoding(true));return 1;}
         }
     }
 
@@ -478,8 +599,10 @@ namespace CompleteModpack
             Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false);
             using (var form = new SetupForm())
             {
-                if (args.Length == 2 && args[0] == "--preview")
+                if (args.Length == 2 && args[0] == "--ui-check") return form.CheckUi(args[1]);
+                if (args.Length == 2 && (args[0] == "--preview" || args[0] == "--preview-details"))
                 {
+                    if (args[0] == "--preview-details") form.SelectDetailPreview();
                     form.ShowInTaskbar = false; form.StartPosition = FormStartPosition.Manual; form.Location = new Point(-30000,-30000);
                     form.Show(); Application.DoEvents();
                     using (var image = new Bitmap(form.Width,form.Height)) { form.DrawToBitmap(image,new Rectangle(0,0,image.Width,image.Height)); image.Save(args[1]); }
