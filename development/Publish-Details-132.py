@@ -45,7 +45,7 @@ assert '/codepage:65001' in source.read('Build-Setup.ps1').decode()
 work=Path(os.environ['GITHUB_WORKSPACE'])
 assert source.read('Setup.cs')==(work/'src/Setup.cs').read_bytes()
 assert source.read('Aenderungen.json')==(root/'Aenderungen.json').read_bytes()
-assert (work/'src/resources/ModManifest.json').read_bytes()==(root/'ModManifest.json').read_bytes()
+assert json.loads((work/'src/resources/ModManifest.json').read_text(encoding='utf-8-sig'))==spec  # Git text line endings may differ; embedded raw hash checked above
 old=(work/'src/Setup-1.3.1.cs.txt').read_text()
 new=source.read('Setup.cs').decode().replace('\r\n','\n')
 assert old[old.index('    internal static class Core'):old.index('    internal sealed class SetupForm')]==new[new.index('    internal static class Core'):new.index('    public sealed class DetailRow')]
