@@ -1,0 +1,39 @@
+name: Update supplied vehicle files for build 27290801
+on:
+  push:
+    branches: [codex/vehicle-update-27290801]
+    paths: [.github/workflows/inspect-27290801.yml]
+jobs:
+  cancel_old:
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: write
+    steps:
+      - name: Stop abandoned bootstrap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/Raicoon/DirtTown-Fahrzeug-Modpack/actions/runs/48748552384/cancel || true
+  update:
+    runs-on: windows-2022
+    permissions:
+      contents: write
+    timeout-minutes: 85
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Inspect supplied archive and build reviewed vehicle package
+        shell: pwsh
+        run: ./development/Analyze-Input.ps1
+      - name: Retain only mod installer and validation records
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: DirtTown-vehicle-update-27290801
+          if-no-files-found: error
+          retention-days: 30
+          path: ${{ runner.temp }}/DirtTownUpdate/dist/*
