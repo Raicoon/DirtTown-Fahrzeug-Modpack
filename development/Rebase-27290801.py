@@ -98,7 +98,9 @@ def main():
   else:
    if model=='excavator':
     old=excavator.layout(previous.read(prefix+'.mesh'));new=excavator.layout(native)
-    assert new[7][new[-1][31][0]][0]=='bucket' and new[-1][31][1:]==old[-1][31][1:]
+    assert new[7][new[-1][31][0]][0]=='bucket' and new[-1][31][1]==old[-1][31][1] and new[-1][31][3]==old[-1][31][3]
+    np,_=excavator.components(native,new[-1][31],new[5],new[6]);op,_=excavator.components(previous.read(prefix+'.mesh'),old[-1][31],old[5],old[6])
+    assert sorted(tuple(round(v,5) for v in p) for p in np.values())==sorted(tuple(round(v,5) for v in p) for p in op.values()),'Excavator mount geometry changed'
    mesh,report,_=excavator.mesh(native,model)
   reports[model]={**validate_mesh(native,mesh),**report}
   h=fnv(mesh);oldh=fnv(native)
