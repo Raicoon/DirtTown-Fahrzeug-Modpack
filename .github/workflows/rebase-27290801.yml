@@ -1,0 +1,27 @@
+name: Rebase vehicle pack on build 27290801
+on:
+  push:
+    branches: [codex/vehicle-update-27290801]
+    paths: [.github/workflows/rebase-27290801.yml]
+permissions:
+  contents: read
+jobs:
+  rebase:
+    runs-on: windows-2022
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Receive protected input and build in isolated runner
+        shell: pwsh
+        run: ./development/Remote-Worker.ps1
+      - name: Retain only redistributable mod deliverables
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: DirtTown-vehicle-update-27290801
+          if-no-files-found: error
+          retention-days: 30
+          path: ${{ runner.temp }}/DirtTownUpdate/dist/*
