@@ -53,7 +53,7 @@ def main():
   a=at(native[name],path);b=at(configs[name],path)
   if scale!=1:a=a*scale;b=b*scale
   before=decimal(a)+((' '+unit) if unit else '');after=decimal(b)+((' '+unit) if unit else '')
-  if isinstance(a,(int,float)) and isinstance(b,(int,float)) and a and not math.isclose(a,b,rel_tol=1e-10,abs_tol=1e-10):
+  if isinstance(a,(int,float)) and isinstance(b,(int,float)) and a>0 and not math.isclose(a,b,rel_tol=1e-10,abs_tol=1e-10):
    pct=(b/a-1)*100
    note=(('+' if pct>0 else '')+decimal(round(pct,4))+' %. '+note).strip()
   sec['Rows'].append({'Setting':title,'Before':before,'After':after,'Note':note or 'Originalwert beibehalten.'})
