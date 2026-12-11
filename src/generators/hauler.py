@@ -17,8 +17,9 @@ STAGING=ROOT/'replacement-staging'
 GAME=Path(r'E:\SteamLibrary\steamapps\common\Dirt Town')
 BASE_HASH='4172841f02239c8f90a875fdd7547849835b3cded0634b587725ad384c495004'
 EXE_HASH='2c00bcf74f0c00ba3afa26fb5290cf8ffe9e77e64d12885ad0e3b2d5cff731ee'
-WIDTH=1.12
-LENGTH=1.25/WIDTH
+# Keep the factory fore/aft unloading envelope. Gain capacity through width only.
+WIDTH=1.25
+LENGTH=1.0
 TRACK=1.10
 DROP=0.12
 FILES=['machines/hauler.coarse','machines/hauler.mesh','machines/hauler.toml','machines/hauler.walk.toml']
