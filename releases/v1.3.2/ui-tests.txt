@@ -1,0 +1,3 @@
+PASS: Vier Tabs, alle Fahrzeugbereiche, Original-/Paketwerte, Suchfilter und vollständiger Rohwertevergleich.
+PASS: Detailansicht und Exporttext verfügbar, Fahrzeugstand 1.3.1 ausdrücklich angezeigt.
+PASS: WinForms-Layout erstellt; Ordnerfeld, Installations-, Wiederherstellungs- und Startschaltfläche vorhanden.

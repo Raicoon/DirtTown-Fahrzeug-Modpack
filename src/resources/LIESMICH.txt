@@ -1,12 +1,551 @@
-Dirt Town Fahrzeug-Komplettpaket 1.3.1
-Fuer Steam-Build 27290801 / 0.2.0 5c25db8fe242.
-Spiel speichern und vollstaendig beenden. EXE starten, Spielordner pruefen und Alles installieren / aktualisieren anklicken.
-Die Originaldatei wird vor dem Einbau gesichert. Original wiederherstellen setzt exakt diesen Steam-Build zurueck.
-Alle Spieler benoetigen dasselbe Spiel und dasselbe Fahrzeugpaket.
-Enthaelt keine Geradeaushilfe und keine Aenderung der Tastenbelegung.
-Radlader-Hubwinkel 65 Grad, groessere Schaufeln, Leistungs- und Stabilitaetswerte sowie Dynamit-Radius +50 Prozent bleiben enthalten.
-Bagger nutzt das aktuelle Modell und den neuen absetzbaren Tiltrotator. Native Steuerungsverbesserungen bleiben erhalten.
-Automatisch geprueft: Archiv, Modelle, Seiten-Daten, Installation und exakte Wiederherstellung.
-Fahren, Beladen, Kippen, Sprengen und Mehrspielerbetrieb wurden fuer diesen Build nicht im Spiel getestet.
+ALLE ÄNDERUNGEN DIREKT IN DER EXE
 
-Muldenkipper-Korrektur: etwa 25 Prozent mehr Muldenvolumen durch Breite. Laenge, Hoehe und Laengspositionen der Heckklappe entsprechen wieder dem Original. Vollstaendige Entleerung im Spiel noch zu pruefen.
+Installer-Version 1.3.2 · Fahrzeugdaten 1.3.1
+Passend für Dirt Town Steam-Build 27290801.
+
+Diese EXE zeigt jetzt alle Fahrzeugänderungen ausführlich. Die Fahrzeugdaten sind gegenüber 1.3.1 unverändert.
+
+BULLDOZER
+Größerer Fahrzeugkörper, Schild 5,10 × 2,00 m, 450 kW und 900 kN; stärkere Hydraulik und angepasster Kettengrip.
+
+MULDENKIPPER
+225 kW, 210 kN, breitere Spur und abgestimmte Aufhängung. Mulde: 25 % mehr nominelles Volumen durch zusätzliche Breite; Länge und Heckklappenpositionen wie beim Original.
+
+GROSSER RADLADER
+25 % mehr Motorleistung, 40 % stärkere Hub-/Kipphydraulik, größere Schaufeln, mehr Heckgewicht und 65° oberer Arm-Hubwinkel.
+
+BAGGER UND ANBAUGERÄTE
+25 % mehr Motor- und Pumpenleistung, 35 % stärkere Armhydraulik, 15 % breitere Ketten, niedrigere Schwerpunktparameter. Vergrößerte Schaufeln und Löffel; Felsgreifer-Baugruppe +20 %.
+
+DYNAMIT
+Sprengradius 2 → 3 m; weitere Erd-/Kraterradien ebenfalls +50 %.
+
+So findest du die Details:
+• Fahrzeuge im Detail: lesbare Original-/Paketwerte mit Erklärungen.
+• Vollständiger Wertevergleich: alle geänderten TOML-Werte, einschließlich der technischen Geometrie- und Kollisionsdaten.
+• Versionen & Prüfungen: Verlauf, geprüfter Umfang und Liste der Paketdateien.
+• Übersicht als TXT speichern: die lesbare Gesamtübersicht zum Weitergeben.
+
+Deine persönliche Tastenbelegung bleibt erhalten. Keine automatische Geradeaushilfe enthalten.
+Die Muldenentleerung und das Fahrverhalten dieser Fahrzeugdaten sind noch nicht im Spiel bestätigt.
+
+
+BULLDOZER
+Größeres Fahrzeug und Schild, mehr Schub und Hydraulikkraft. Keine automatische Geradeauskorrektur.
+Fahrzeugmodell
+  Original: 100 %
+  Im Paket: 108 %
+  Fahrzeugkörper in den drei Abmessungen um 8 % vergrößert; Schild separat angepasst.
+Schildbreite
+  Original: 4,08 m
+  Im Paket: 5,1 m
+  +25 %.
+Schildhöhe
+  Original: 1,263 m
+  Im Paket: 2 m
+  +58,3531 %.
+Schildstärke
+  Original: 0,1 m
+  Im Paket: 0,108 m
+  +8 %.
+Maximaler seitlicher Schildwinkel
+  Original: 24 °
+  Im Paket: 24 °
+  Voller Winkel bleibt erhalten.
+Motorleistung
+  Original: 150 kW
+  Im Paket: 450 kW
+  +200 %.
+Zug-/Schubkraft
+  Original: 390 kN
+  Im Paket: 900 kN
+  +130,7692 %. Konfigurierter Höchstwert, keine Messung der bewegten Erdmasse.
+Massenparameter Fahrzeugkörper
+  Original: 16714 kg
+  Im Paket: 27500 kg
+  +64,5327 %.
+Massenparameter Schildrahmen
+  Original: 1200 kg
+  Im Paket: 1512 kg
+  +26 %.
+Massenparameter Schild
+  Original: 1256 kg
+  Im Paket: 2685 kg
+  +113,7739 %.
+Hubkraft Schild
+  Original: 180 kN
+  Im Paket: 405 kN
+  +125 %.
+Kraft zum Neigen des Schilds
+  Original: 140 kN
+  Im Paket: 315 kN
+  +125 %.
+Kraft zum seitlichen Kippen
+  Original: 120 kN
+  Im Paket: 270 kN
+  +125 %.
+Kettengrip in Fahrtrichtung
+  Original: 2,25 Spielwert
+  Im Paket: 3,6 Spielwert
+  +60 %.
+Seitlicher Kettengrip
+  Original: 1 Spielwert
+  Im Paket: 2,4 Spielwert
+  +140 %. Mehr Grip ist keine automatische Lenkkorrektur.
+Lenkgeschwindigkeit
+  Original: 0,28 Spielwert
+  Im Paket: 0,34 Spielwert
+  +21,4286 %.
+Drehen auf der Stelle
+  Original: 0,44 Spielwert
+  Im Paket: 0,57 Spielwert
+  +29,5455 %.
+
+MULDENKIPPER
+Stand 1.3.1: mehr Muldenvolumen durch Breite; Länge und Heckklappenpositionen wieder wie beim Original. Entleerung im Spiel noch nicht bestätigt.
+Muldenform / nominelles Volumen
+  Original: Original
+  Im Paket: Breite +25 %, Länge/Höhe original
+  Etwa 25 % mehr geometrisches Volumen. Keine Zusage einer bestimmten zusätzlichen Nutzlast.
+Motorleistung
+  Original: 170 kW
+  Im Paket: 225 kW
+  +32,3529 %.
+Zugkraft
+  Original: 150 kN
+  Im Paket: 210 kN
+  +40 %.
+Halbe Bodenbreite der Mulde
+  Original: 0,7 m
+  Im Paket: 0,875 m
+  +25 %. Doppelter Wert entspricht der gesamten Bodenbreite.
+Halbe obere Muldenbreite
+  Original: 1,3 m
+  Im Paket: 1,625 m
+  +25 %.
+Vordere Muldenbegrenzung
+  Original: 3,58 m
+  Im Paket: 3,58 m
+  Ursprüngliche Länge wiederhergestellt.
+Beginn des Auslaufbereichs
+  Original: -0,45 m
+  Im Paket: -0,45 m
+  Originalwert beibehalten.
+Hintere Auslaufkante
+  Original: -1,2 m
+  Im Paket: -1,2 m
+  Originalwert beibehalten.
+Neigung der vorderen Muldenwand
+  Original: 11,7 °
+  Im Paket: 11,7 °
+  Originalwert beibehalten.
+Maximaler Kippwinkel der Mulde
+  Original: 56 °
+  Im Paket: 56 °
+  Originalwert; keine steilere Hubbewegung hinzugefügt.
+Kraft des Kippantriebs
+  Original: 300 kN
+  Im Paket: 400 kN
+  +33,3333 %.
+Kippgeschwindigkeit
+  Original: 0,25 Spielwert
+  Im Paket: 0,22 Spielwert
+  -12 %.
+Massenparameter Mulde
+  Original: 3000 kg
+  Im Paket: 3750 kg
+  +25 %.
+Masse vorderer Fahrzeugkörper
+  Original: 9000 kg
+  Im Paket: 10000 kg
+  +11,1111 %.
+Masse hinterer Fahrzeugkörper
+  Original: 5500 kg
+  Im Paket: 6500 kg
+  +18,1818 %.
+Spurweite
+  Original: 2,18 m
+  Im Paket: 2,398 m
+  +10 %.
+Reifenbreite
+  Original: 0,6 m
+  Im Paket: 0,66 m
+  +10 %.
+Vertikale Achsposition
+  Original: -0,2613 m
+  Im Paket: -0,1413 m
+  Aufhängung um 0,12 m versetzt. Kein gemessener Schwerpunktwert.
+Vertikale Pendelachsposition
+  Original: -0,43 m
+  Im Paket: -0,31 m
+  Aufhängung um 0,12 m versetzt.
+Federungsfrequenz
+  Original: 2,2 Hz
+  Im Paket: 2,5 Hz
+  +13,6364 %.
+Federungsdämpfung
+  Original: 0,6 Spielwert
+  Im Paket: 0,85 Spielwert
+  +41,6667 %.
+Reifenfederungsfrequenz
+  Original: 2,2 Hz
+  Im Paket: 2,5 Hz
+  +13,6364 %.
+Reifendämpfung
+  Original: 0,6 Spielwert
+  Im Paket: 0,85 Spielwert
+  +41,6667 %.
+Lenkgeschwindigkeit
+  Original: 0,6 Spielwert
+  Im Paket: 0,45 Spielwert
+  -25 %.
+Rollwinkel der Gelenkverbindung
+  Original: 15 °
+  Im Paket: 12 °
+  -20 %. Begrenzt die Gelenkbewegung, garantiert keinen Schutz vor Umkippen.
+
+GROSSER RADLADER
+Mehr Leistung, größere Standardschaufel und höherer oberer Hubwinkel. Zusätzliche Heckmasse und breitere Spur verbessern die konfigurierte Standfestigkeit.
+Standardschaufel: Abmessungen / Volumen
+  Original: 100 % / 100 %
+  Im Paket: 108 % / ca. 125,97 %
+  Arbeitsbereich der Schaufel um 8 % je Richtung vergrößert. Befestigungsbereiche gezielt beibehalten.
+Motorleistung
+  Original: 194 kW
+  Im Paket: 242,5 kW
+  +25 %.
+Zugkraft
+  Original: 243 kN
+  Im Paket: 303,75 kN
+  +25 %.
+Hubkraft des Arms
+  Original: 278,6 kN
+  Im Paket: 390,04 kN
+  +40 %.
+Kippkraft der Schaufel
+  Original: 343,7 kN
+  Im Paket: 481,18 kN
+  +40 %.
+Oberer Hubwinkel des Arms
+  Original: 43,925 °
+  Im Paket: 65 °
+  +47,9795 %. Seit Version 1.2.2 enthalten. Keine Verlängerung des Arms.
+Armlänge
+  Original: 3,140561 m
+  Im Paket: 3,140561 m
+  Originalwert beibehalten.
+Hintere Fahrzeugmasse
+  Original: 15280 kg
+  Im Paket: 19100 kg
+  +25 %.
+Hinterer Schwerpunktparameter
+  Original: -1,353 m
+  Im Paket: -1,48 m
+  Gewichtsschwerpunkt des hinteren Körpers weiter nach hinten gesetzt.
+Spurweite
+  Original: 2,266 m
+  Im Paket: 2,4926 m
+  +10 %.
+Reifenbreite
+  Original: 0,66 m
+  Im Paket: 0,726 m
+  +10 %.
+Vertikale Achsposition
+  Original: -0,2981 m
+  Im Paket: -0,1781 m
+  Um 0,12 m versetzt.
+Vertikale Radnabenposition
+  Original: -0,4642 m
+  Im Paket: -0,3442 m
+  Um 0,12 m versetzt.
+Reifendämpfung
+  Original: 0,6 Spielwert
+  Im Paket: 0,85 Spielwert
+  +41,6667 %.
+Lenkgeschwindigkeit
+  Original: 0,9 Spielwert
+  Im Paket: 0,7 Spielwert
+  -22,2222 %.
+Rollwinkel der Gelenkverbindung
+  Original: 13 °
+  Im Paket: 10 °
+  -23,0769 %. Kein gemessener globaler Kippgrenzwinkel.
+Massenparameter Standardschaufel
+  Original: 1670 kg
+  Im Paket: 2104 kg
+  +25,988 %.
+
+BAGGER
+Mehr Motor- und Pumpenleistung, stärkere Hydraulik, verbreiterte Ketten und niedrigere konfigurierte Schwerpunktpositionen. Neue Spielmodellteile bleiben erhalten.
+Motorleistung
+  Original: 299 kW
+  Im Paket: 373,75 kW
+  +25 %.
+Zugkraft
+  Original: 1230 kN
+  Im Paket: 1537,5 kN
+  +25 %.
+Hydraulikpumpenleistung
+  Original: 161 kW
+  Im Paket: 201,25 kW
+  +25 %.
+Kraft Hauptarm
+  Original: 131,44 kN
+  Im Paket: 177,444 kN
+  +35 %.
+Kraft vorderer Arm
+  Original: 97,648 kN
+  Im Paket: 131,8248 kN
+  +35 %.
+Kraft Schaufelantrieb
+  Original: 191,7 kN
+  Im Paket: 258,795 kN
+  +35 %.
+Massenparameter Unterwagen
+  Original: 31500 kg
+  Im Paket: 34650 kg
+  +10 %.
+Schwerpunktparameter Unterwagen (Höhe)
+  Original: -0,279 m
+  Im Paket: -0,479 m
+  Um 0,20 m nach unten gesetzt.
+Schwerpunktparameter Oberwagen (Höhe)
+  Original: 1,1253 m
+  Im Paket: 0,8253 m
+  -26,6596 %. Um 0,30 m nach unten gesetzt.
+Schwerpunktparameter Oberwagen (Längsrichtung)
+  Original: -1,5066 m
+  Im Paket: -1,7066 m
+  Um 0,20 m nach hinten gesetzt.
+Kettenabstand von der Fahrzeugmitte
+  Original: 1,2741 m
+  Im Paket: 1,465215 m
+  +15 %. Ketten und zugehörige Unterwagenteile 15 % breiter.
+Breite der Laufrollen / Ketteneinheit
+  Original: 0,93 m
+  Im Paket: 1,0695 m
+  +15 %.
+Bewegungsrate des Hauptarms
+  Original: 0,269 Spielwert
+  Im Paket: 0,2152 Spielwert
+  -20 %. Bestehende langsamere Armreaktion beibehalten.
+Anlaufzeit des Arms
+  Original: 0,15 s
+  Im Paket: 0,25 s
+  +66,6667 %. Hydraulik-Abstimmung; keine Änderung persönlicher Tastenbelegungen.
+
+SCHAUFELN & LÖFFEL
+Arbeits- und Ladegeometrie vergrößert. Geometrisches Volumen und tatsächlich transportierbare Masse sind verschiedene Größen.
+Bagger: Standardschaufel – Arbeitsbereich
+  Original: Original
+  Im Paket: Abmessungen +8 % je Richtung
+  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+Bagger: Standardschaufel – Massenparameter
+  Original: 800 kg
+  Im Paket: 1008 kg
+  +26 %.
+Bagger: Planierlöffel – Arbeitsbereich
+  Original: Original
+  Im Paket: Abmessungen +8 % je Richtung
+  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+Bagger: Planierlöffel – Massenparameter
+  Original: 1226 kg
+  Im Paket: 1544 kg
+  +25,938 %.
+Bagger: Felsschaufel – Arbeitsbereich
+  Original: Original
+  Im Paket: Abmessungen +8 % je Richtung
+  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+Bagger: Felsschaufel – Massenparameter
+  Original: 800 kg
+  Im Paket: 1008 kg
+  +26 %.
+Radlader: Standardschaufel – Arbeitsbereich
+  Original: Original
+  Im Paket: Abmessungen +8 % je Richtung
+  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+Radlader: Standardschaufel – Massenparameter
+  Original: 1670 kg
+  Im Paket: 2104 kg
+  +25,988 %.
+Radlader: Planierlöffel – Arbeitsbereich
+  Original: Original
+  Im Paket: Abmessungen +8 % je Richtung
+  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+Radlader: Planierlöffel – Massenparameter
+  Original: 1860 kg
+  Im Paket: 2343 kg
+  +25,9677 %.
+Radlader: Felsschaufel – Arbeitsbereich
+  Original: Original
+  Im Paket: Abmessungen +8 % je Richtung
+  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+Radlader: Felsschaufel – Massenparameter
+  Original: 1670 kg
+  Im Paket: 2104 kg
+  +25,988 %.
+
+FELSGREIFER
+Bewegliche Greiferbaugruppe um 20 % vergrößert; Gelenke und Hydraulikzylinder passend dazu angepasst. Stationärer Montagebereich bleibt erhalten.
+Bewegliche Baugruppe
+  Original: 100 %
+  Im Paket: 120 %
+  Betrifft Rotor und Greiferbacken; keine Vergrößerung des festen Montageblocks.
+Arbeitsbreite
+  Original: 1,15 m
+  Im Paket: 1,38 m
+  +20 %.
+Massenparameter Rotor
+  Original: 400 kg
+  Im Paket: 691 kg
+  +72,75 %.
+Massenparameter Greiferbacke A
+  Original: 350 kg
+  Im Paket: 605 kg
+  +72,8571 %.
+Massenparameter Greiferbacke B
+  Original: 250 kg
+  Im Paket: 432 kg
+  +72,8 %.
+Massenparameter Fangelement
+  Original: 200 kg
+  Im Paket: 346 kg
+  +73 %.
+
+DYNAMIT
+Die vier konfigurierten Wirkungsradien sind gegenüber dem aktuellen Steam-Original um 50 % größer. Sonstige Sprengparameter bleiben bestehen.
+Sprengradius
+  Original: 2 m
+  Im Paket: 3 m
+  +50 %.
+Kraterradius
+  Original: 3 m
+  Im Paket: 4,5 m
+  +50 %.
+Erd-Wirkungsradius
+  Original: 2,5 m
+  Im Paket: 3,75 m
+  +50 %.
+Fels-/Erd-Wirkungsradius
+  Original: 1,5 m
+  Im Paket: 2,25 m
+  +50 %.
+
+KOMPATIBILITÄT & BEDIENUNG
+Das Paket ersetzt die bestehenden Fahrzeuge. Installer 1.3.2 erweitert nur die Anzeige; die eingebauten Fahrzeugdaten entsprechen exakt Version 1.3.1.
+Unterstütztes Spiel
+  Original: Steam-Original
+  Im Paket: Build 27290801 / 0.2.0 5c25db8fe242
+  Andere Spielexe/Archive werden abgelehnt.
+Persönliche Tastenbelegung
+  Original: Deine Einstellungen
+  Im Paket: Unverändert
+  Kein Tastatur-, Maus- oder Controller-Preset enthalten.
+Automatische Geradeauskorrektur
+  Original: Nicht Bestandteil des Originals
+  Im Paket: Nicht enthalten
+  Der entfernte Bulldozer-Helfer wird nicht mitinstalliert.
+Original wiederherstellen
+  Original: Steam-Build 27290801
+  Im Paket: Exakt derselbe Original-Build
+  Buildbezogene Sicherung und Prüfsummen; kein Zurücksetzen auf einen älteren Spielbuild.
+Multiplayer
+  Original: Gleiche Spielversion erforderlich
+  Im Paket: Zusätzlich gleiche Fahrzeugdaten auf beiden PCs
+  Version 1.3.2 enthält dieselben Fahrzeugdaten wie 1.3.1.
+Aktuelles Baggermodell
+  Original: Neuer Tiltrotator / neue Kupplung
+  Im Paket: Aktuelle Spielteile bleiben erhalten
+  Native Steuerungs- und Modellkorrekturen des Spielupdates werden weiterverwendet.
+
+VERSIONSVERLAUF
+
+1.3.2 – Ausführliche Anzeige im Installer
+Neue Übersicht, Fahrzeugbereiche mit Original-/Paketwerten, Suchfilter, vollständiger Konfigurationsvergleich und TXT-Export.
+Fahrzeug-Payload und Original-Wiederherstellung unverändert gegenüber 1.3.1.
+
+1.3.1 – Muldenkipper: Entladegeometrie
+Vorherige Verlängerung von ca. 11,6 % entfernt. Mulde stattdessen 25 % breiter; ursprüngliche Länge, Höhe und Längspositionen der Heckklappe wiederhergestellt.
+Ziel: mögliche Klemmstellen durch die Verlängerung beseitigen. Vollständige Entleerung im Spiel noch nicht bestätigt.
+
+1.3.0 – Anpassung an Steam-Build 27290801
+Fahrzeugmodelle und Kollisionsdaten auf den aktuellen Spielstand übertragen. Neues Baggermodell mit absetzbarem Tiltrotator, native Kupplung und neue Spielkorrekturen beibehalten.
+Neue Muldenkipper-Modellansteuerung an die breiteren Pendelachsbefestigungen angepasst.
+
+1.2.3 – Bulldozer-Kettengrip
+Seitlicher Grip von 1,0 auf 2,4 erhöht. Das war eine Grip-Anpassung; keine automatische Geradeauskorrektur.
+
+1.2.2 – Radlader-Hubhöhe
+Oberen Arm-Hubwinkel von 43,925° auf 65° angehoben. Armlänge unverändert.
+
+1.2.1 – Reines Fahrzeug-Komplettpaket
+Persönliche Steuerungs-/Preset-Funktionen aus dem Fahrzeuginstaller entfernt. Bestehende Fahrzeug- und Werkzeug-Upgrades zusammengefasst.
+
+Frühere Fahrzeug-Upgrades
+Bulldozer vergrößert und verstärkt; Muldenkipper mit größerer Mulde und Stabilitätsabstimmung; großer Radlader sowie Bagger und Werkzeuge verstärkt/vergrößert; Dynamit-Radien auf +50 % angehoben.
+
+Der experimentelle separate Geradeaus-Helfer wurde entfernt und ist in diesem Paket nicht enthalten.
+
+
+PRÜFUNGEN UND GRENZEN
+
+Neu für Installer 1.3.2 geprüft:
+• Anzeige und Suchfilter auf einem entfernten Windows-Buildrechner.
+• Übersicht, Detailbereiche, Rohwertevergleich und vollständiger TXT-Exporttext.
+• Eingebettetes Fahrzeug-Payload ZIP und Manifest byte-identisch zu 1.3.1.
+• Installations-/Wiederherstellungslogik als Quelltext identisch zu 1.3.1.
+
+Für den unveränderten Fahrzeugstand 1.3.1 zuvor geprüft:
+• Installation auf isolierter Kopie des Steam-Originals.
+• Tatsächliches Upgrade von 1.3.0, wiederholte Installation und exakte Original-Wiederherstellung.
+• Archivintegrität, Modell-/Kollisionsbezüge und unveränderte andere Fahrzeugressourcen.
+• Schutz bei laufendem Spiel, offenen Steam-Updates, Dateisperren und unbekannten Dateien.
+
+Noch nicht bestätigt:
+• Vollständiges Entleeren der Mulde im Spiel.
+• Tatsächliche Nutzlast, bewegte Erdmasse und beladene Kippgrenzen.
+• Fahr-, Lade-, Spreng- und Zwei-PC-Mehrspielertests.
+
+Volumenangaben beschreiben Geometrie. Mehr Volumen garantiert nicht dieselbe prozentuale Steigerung der transportierbaren Masse.
+Schwerpunkt-/Stabilitätswerte sind Konfigurationsänderungen; sie verhindern nicht jedes Umkippen.
+
+DATEIEN IM FAHRZEUGPAKET (36)
+machines/dozer.coarse — 1121116 Bytes
+machines/dozer.mesh — 7388896 Bytes
+machines/dozer.toml — 6321 Bytes
+machines/dozer.walk.toml — 264788 Bytes
+machines/dozer_rig.toml — 19885 Bytes
+machines/excavator.coarse — 2197984 Bytes
+machines/excavator.excavator_bucket.walk.toml — 30750 Bytes
+machines/excavator.mesh — 11336344 Bytes
+machines/excavator.toml — 33779 Bytes
+machines/excavator.walk.toml — 233980 Bytes
+machines/hauler.coarse — 1327004 Bytes
+machines/hauler.mesh — 8180148 Bytes
+machines/hauler.toml — 5389 Bytes
+machines/hauler.walk.toml — 267074 Bytes
+machines/hauler_rig.toml — 1093 Bytes
+machines/large_loader.bucket.walk.toml — 21395 Bytes
+machines/large_loader.coarse — 1478236 Bytes
+machines/large_loader.mesh — 8306912 Bytes
+machines/large_loader.toml — 12985 Bytes
+machines/large_loader.walk.toml — 149779 Bytes
+machines/loader_planing_bucket.coarse — 37532 Bytes
+machines/loader_planing_bucket.mesh — 114224 Bytes
+machines/loader_planing_bucket.toml — 3413 Bytes
+machines/loader_rock_bucket.coarse — 58088 Bytes
+machines/loader_rock_bucket.mesh — 435120 Bytes
+machines/loader_rock_bucket.toml — 8106 Bytes
+machines/planing_bucket.coarse — 25460 Bytes
+machines/planing_bucket.mesh — 212752 Bytes
+machines/planing_bucket.toml — 3648 Bytes
+machines/rock_bucket.coarse — 67364 Bytes
+machines/rock_bucket.mesh — 455104 Bytes
+machines/rock_bucket.toml — 5661 Bytes
+machines/rock_claw.coarse — 79388 Bytes
+machines/rock_claw.mesh — 423880 Bytes
+machines/rock_claw.toml — 8921 Bytes
+rock.toml — 1142 Bytes
+
+Zielarchiv SHA-256:
+7a14e458ba2c1a69ffa6c0796419840e1fb8aaac59ca562b6f0b01683e0f502d

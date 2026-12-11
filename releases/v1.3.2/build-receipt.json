@@ -1,0 +1,15 @@
+{
+  "build_run": 48759658314,
+  "build_commit": "70a3c449f62a66330449353343693646e275934d",
+  "artifact_id": 16511150524,
+  "artifact_sha256": "b1aaede0febe6a903c31a27fb6b18d797c041ea87d9f47efcd25fffe31884606",
+  "installer_sha256": "e98cb38618d95b32d55c1f96fdbb4da583b22aab6f6a7cb1f48940b45f1655f7",
+  "installer_version": "1.3.2",
+  "vehicle_data_version": "1.3.1",
+  "new_gameplay_changes": false,
+  "ui_tests": "PASS",
+  "install_restore_core_identical": true,
+  "payload_and_manifest_identical": true,
+  "installation_tests_rerun": false,
+  "live_gameplay_tested": false
+}

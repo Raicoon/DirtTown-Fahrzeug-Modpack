@@ -1,0 +1,18 @@
+{
+  "installer_version": "1.3.2",
+  "vehicle_data_version": "1.3.1",
+  "game_build": "27290801",
+  "installer_sha256": "e98cb38618d95b32d55c1f96fdbb4da583b22aab6f6a7cb1f48940b45f1655f7",
+  "installer_size": 14481920,
+  "payload_zip_sha256": "9738df4afa0ed7c56ca35fb8404c72ae5f40fb432f059e4bae02ff79d9d6350a",
+  "manifest_sha256": "d1532d8f4aac982cfce6daa0a794baae3ee47395996332ea3dcc08addf53f7db",
+  "target_archive_sha256": "7a14e458ba2c1a69ffa6c0796419840e1fb8aaac59ca562b6f0b01683e0f502d",
+  "install_restore_core_identical": true,
+  "payload_and_manifest_identical": true,
+  "curated_sections": 8,
+  "curated_rows": 101,
+  "technical_changed_values": 1604,
+  "ui_tests": "PASS",
+  "new_gameplay_changes": false,
+  "installation_tests": "unchanged vehicle/core tests previously passed in 1.3.1; not rerun without private game fixture"
+}

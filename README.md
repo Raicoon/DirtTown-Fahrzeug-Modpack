@@ -2,11 +2,17 @@
 
 Vehicle and attachment upgrades for Dirt Town, packaged in a Windows installer.
 
-**Current package: 1.3.1 — Steam Build 27290801 (0.2.0 5c25db8fe242).**
+**Current installer: 1.3.2 · Vehicle data: 1.3.1 · Steam Build 27290801 (0.2.0 5c25db8fe242).**
 
-[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.1/DirtTown-Komplettpaket-1.3.1-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.1)
+[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.2/DirtTown-Komplettpaket-1.3.2-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.2)
 
 The 1.3.1 hauler correction restores the original bed length and tailgate positions; the extra bed volume now comes from width. Actual unloading still needs an in-game check.
+
+## Read every change inside the EXE
+
+Open the installer to view four German tabs: overview, vehicle details, full configuration comparison, and version history/checks. The details show original and upgraded values with explanations: 101 summary entries and 1,604 technical configuration changes. Both detail tables are searchable; the overview can be saved as a text file.
+
+Installer 1.3.2 contains exactly the same vehicle data as 1.3.1. Existing 1.3.1 users do not need to reinstall just to read the details. This is an interface/documentation update.
 
 ## Included upgrades
 
@@ -28,7 +34,7 @@ The package replaces the existing vehicles and attachments. The automatic bulldo
 4. Click **Alles installieren / aktualisieren**.
 5. Start the game.
 
-Both multiplayer players need the same game build and package version. If the installer reports an unknown archive, verify the game's files through Steam first.
+Both multiplayer players need the same game build and vehicle data version (1.3.1 in installer 1.3.2). If the installer reports an unknown archive, verify the game's files through Steam first.
 
 ## Restore the original
 
@@ -38,7 +44,7 @@ Old installers target older builds and should not be used to restore this update
 
 ## Tested scope
 
-Automatic checks cover installation, repeated installation, exact restoration, archive integrity, mesh and collision references, and preservation of unrelated resources.
+The new installer interface, filters, detail data and export text passed automated checks. The vehicle payload, manifest and install/restore core were verified unchanged from 1.3.1. Installation, upgrade, repeated installation, exact restoration, archive integrity and model/collision checks previously passed for that unchanged vehicle/core version; those tests were not rerun for this interface-only release.
 
 This compatibility update has not been tested inside the game or on two multiplayer PCs. Bucket capacity increases describe geometric volume, not measured payload mass. Revised stability settings do not prevent every rollover.
 
