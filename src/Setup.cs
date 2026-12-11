@@ -435,10 +435,10 @@ namespace CompleteModpack
             header.Controls.Add(new Label { Text="Installer 1.3.2  |  Fahrzeugdaten 1.3.1  |  Steam-Build 27290801",
                 Location=new Point(0,43),AutoSize=true,ForeColor=Ink });
             shell.Controls.Add(header,0,0);
-            tabs.Dock=DockStyle.Fill;tabs.DrawMode=TabDrawMode.OwnerDrawFixed;tabs.SizeMode=TabSizeMode.Fixed;tabs.ItemSize=new Size(225,34);
-            tabs.DrawItem+=delegate(object sender,DrawItemEventArgs e){using(var brush=new SolidBrush(e.Index==tabs.SelectedIndex?Color.FromArgb(65,75,65):PanelColor))e.Graphics.FillRectangle(brush,e.Bounds);TextRenderer.DrawText(e.Graphics,tabs.TabPages[e.Index].Text,new Font("Segoe UI",9F),e.Bounds,Ink,TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter);};
+            tabs.Dock=DockStyle.Fill;tabs.Font=new Font("Segoe UI",9F);tabs.DrawMode=TabDrawMode.OwnerDrawFixed;tabs.SizeMode=TabSizeMode.Fixed;tabs.ItemSize=new Size(225,34);
+            tabs.DrawItem+=delegate(object sender,DrawItemEventArgs e){using(var brush=new SolidBrush(e.Index==tabs.SelectedIndex?Color.FromArgb(65,75,65):PanelColor))e.Graphics.FillRectangle(brush,e.Bounds);TextRenderer.DrawText(e.Graphics,tabs.TabPages[e.Index].Text,tabs.Font,e.Bounds,Ink,TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter);};
             shell.Controls.Add(tabs,0,1);
-            var overview=Page("Übersicht"), detailPage=Page("Fahrzeuge im Detail"), technicalPage=Page("Vollständiger Wertevergleich"), history=Page("Versionen & Prüfungen");
+            TabPage overview=Page("Übersicht"), detailPage=Page("Fahrzeuge im Detail"), technicalPage=Page("Vollständiger Wertevergleich"), history=Page("Versionen & Prüfungen");
             var overviewBox=ReadingBox(document.Overview);overviewBox.Font=new Font("Segoe UI",11F);overview.Controls.Add(overviewBox);
             var split = new SplitContainer { Dock=DockStyle.Fill, FixedPanel=FixedPanel.Panel1, Size=new Size(1060,450), SplitterDistance=215, BackColor=Canvas };
             detailPage.Controls.Add(split);
