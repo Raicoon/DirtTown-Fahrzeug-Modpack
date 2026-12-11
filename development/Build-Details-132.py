@@ -281,5 +281,7 @@ DATEIEN IM FAHRZEUGPAKET (36)
  (dist/'SHA256SUMS.txt').write_text(result['installer_sha256']+'  '+installer.name+'\n')
  # Preview contains only the isolated runner UI, no private user desktop or game.
  summary={'status':'success','result':result,'overview_png_base64':base64.b64encode((dist/'Installer-Uebersicht.png').read_bytes()).decode(),'details_png_base64':base64.b64encode((dist/'Installer-Details.png').read_bytes()).decode()}
- api('contents/development/details-build-result.json','PUT',{'message':'Record detailed installer validation and isolated UI previews','branch':'codex/detailed-installer','content':base64.b64encode(json.dumps(summary).encode()).decode()})
+ report_path='contents/development/details-build-result.json'
+ current_report=api(report_path+'?ref=codex%2Fdetailed-installer')
+ api(report_path,'PUT',{'message':'Record detailed installer validation and isolated UI previews','branch':'codex/detailed-installer','sha':current_report['sha'],'content':base64.b64encode(json.dumps(summary).encode()).decode()})
 if __name__=='__main__':main()
