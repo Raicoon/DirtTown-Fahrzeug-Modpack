@@ -1,4 +1,4 @@
-Dirt Town Fahrzeug-Komplettpaket 1.3.0
+Dirt Town Fahrzeug-Komplettpaket 1.3.1
 Fuer Steam-Build 27290801 / 0.2.0 5c25db8fe242.
 Spiel speichern und vollstaendig beenden. EXE starten, Spielordner pruefen und Alles installieren / aktualisieren anklicken.
 Die Originaldatei wird vor dem Einbau gesichert. Original wiederherstellen setzt exakt diesen Steam-Build zurueck.
@@ -8,3 +8,5 @@ Radlader-Hubwinkel 65 Grad, groessere Schaufeln, Leistungs- und Stabilitaetswert
 Bagger nutzt das aktuelle Modell und den neuen absetzbaren Tiltrotator. Native Steuerungsverbesserungen bleiben erhalten.
 Automatisch geprueft: Archiv, Modelle, Seiten-Daten, Installation und exakte Wiederherstellung.
 Fahren, Beladen, Kippen, Sprengen und Mehrspielerbetrieb wurden fuer diesen Build nicht im Spiel getestet.
+
+Muldenkipper-Korrektur: etwa 25 Prozent mehr Muldenvolumen durch Breite. Laenge, Hoehe und Laengspositionen der Heckklappe entsprechen wieder dem Original. Vollstaendige Entleerung im Spiel noch zu pruefen.

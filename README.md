@@ -2,9 +2,11 @@
 
 Vehicle and attachment upgrades for Dirt Town, packaged in a Windows installer.
 
-**Current package: 1.3.0 — Steam Build 27290801 (0.2.0 5c25db8fe242).**
+**Current package: 1.3.1 — Steam Build 27290801 (0.2.0 5c25db8fe242).**
 
-[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.0/DirtTown-Komplettpaket-1.3.0-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.0)
+[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.1/DirtTown-Komplettpaket-1.3.1-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.1)
+
+The 1.3.1 hauler correction restores the original bed length and tailgate positions; the extra bed volume now comes from width. Actual unloading still needs an in-game check.
 
 ## Included upgrades
 

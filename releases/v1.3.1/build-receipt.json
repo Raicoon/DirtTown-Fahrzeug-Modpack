@@ -1,0 +1,7 @@
+{
+  "build_run": 48755091661,
+  "artifact_id": 16505847051,
+  "artifact_sha256": "542ffc58bf61e591d07d9f8b37613d8773127a22f08bda45f6198b81663bdf48",
+  "installer_sha256": "ec358a70808dfba0719fe4ce54f560aa3d12ee9afd6f8d18341c661aad555c0f",
+  "live_unloading_tested": false
+}

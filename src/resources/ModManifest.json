@@ -1,15 +1,16 @@
 {
   "Id": "tk-complete-modpack",
-  "Version": "1.3.0",
+  "Version": "1.3.1",
   "GameBuild": "27290801",
   "SuggestedGameDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Dirt Town",
   "ExeSha256": "669f09a3627b38e7ca06119b6f39a6220142ea0dd7d417cf2765d531291c73e1",
   "OriginalPackSha256": "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28",
-  "ModdedPackSha256": "b47463a75192c309d02469bcba624c3c616c4a8f0d41d77e0e598b52f2c20446",
+  "ModdedPackSha256": "7a14e458ba2c1a69ffa6c0796419840e1fb8aaac59ca562b6f0b01683e0f502d",
   "OriginalPackSize": 308908078,
   "OriginalHeaderBase64": "RElHUN4CL3YfImIYU77ERO95Fl0nv/lo",
   "AcceptedPackSha256": [
-    "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28"
+    "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28",
+    "b47463a75192c309d02469bcba624c3c616c4a8f0d41d77e0e598b52f2c20446"
   ],
   "Components": [
     {
@@ -92,22 +93,22 @@
     {
       "Name": "machines/hauler.coarse",
       "Size": 1327004,
-      "Sha256": "dd40f7a376d49eec424e636219451658d99d22ff4b19f591d0706b7da5ea9700"
+      "Sha256": "976f8e868db790b648bb699935dadab8cc34e2d52a9584f664f71075fc27a2d4"
     },
     {
       "Name": "machines/hauler.mesh",
       "Size": 8180148,
-      "Sha256": "e5a4fd94365c4f5555b1894a436ac80cb80183799165a6a00cb1204569485f67"
+      "Sha256": "d395fc0fa65d902dff6c8206c48fe450f0bcd49d43cca7982a9424e3f6d72f9a"
     },
     {
       "Name": "machines/hauler.toml",
-      "Size": 5556,
-      "Sha256": "981cbb5e58801176f577dcdd68c35c0d76f2c68652dc57434e91eb86becb5267"
+      "Size": 5389,
+      "Sha256": "f9a0160d30712ce4faf937212c6e2561b5ac3850b1ce64cc837b650d6cbc4de7"
     },
     {
       "Name": "machines/hauler.walk.toml",
-      "Size": 323215,
-      "Sha256": "4d63bf3f0a90799e641167acbee2980b2d78abac4ebc20637bb737d3bb76db28"
+      "Size": 267074,
+      "Sha256": "b34b847d5b5ab03f0fd888e77e11c336ab173d11b6cdf6db3da80d979815c17a"
     },
     {
       "Name": "machines/hauler_rig.toml",
@@ -220,6 +221,6 @@
       "Sha256": "9695eb09d294b3b68a31eddad43218c18b313d65b3dff75f62fb907304149529"
     }
   ],
-  "PreviousPackSha256": null,
+  "PreviousPackSha256": "b47463a75192c309d02469bcba624c3c616c4a8f0d41d77e0e598b52f2c20446",
   "LegacyPackSha256": null
 }

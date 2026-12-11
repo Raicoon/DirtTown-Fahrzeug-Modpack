@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town Komplettpaket")]
-[assembly: AssemblyVersion("1.3.0.0")]
+[assembly: AssemblyVersion("1.3.1.0")]
 
 namespace CompleteModpack
 {
@@ -304,8 +304,8 @@ namespace CompleteModpack
         {
             game=Path.GetFullPath(game);ensureClosed();CheckGame(game);
             string pack=Path.Combine(game,"data.pack"),current=Hash(pack);
-            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.3.0 ist bereits installiert.";
-            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Bitte zuerst das aktuelle Steam-Original dieses Builds herstellen. Alte Archive werden nicht uebernommen.");
+            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.3.1 ist bereits installiert.";
+            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das aktuelle Steam-Original und Fahrzeugpaket 1.3.0 dieses Builds.");
             string temporary=Path.Combine(game,".tk-complete-"+Guid.NewGuid().ToString("N")+".tmp");
             string canonical=Path.Combine(game,".tk-base-"+Guid.NewGuid().ToString("N")+".tmp");
             try
@@ -320,7 +320,7 @@ namespace CompleteModpack
                 File.Replace(temporary,pack,null,true);ValidateModifiedArchive(pack);
             }
             finally { if(File.Exists(temporary)) File.Delete(temporary);if(File.Exists(canonical)) File.Delete(canonical); }
-            return "Komplettes Fahrzeugpaket 1.3.0 installiert. Deine Tastenbelegung bleibt unveraendert.";
+            return "Komplettes Fahrzeugpaket 1.3.1 installiert. Deine Tastenbelegung bleibt unveraendert.";
         }
         private static void ReconstructOriginal(string source, string destination)
         {
@@ -376,7 +376,7 @@ namespace CompleteModpack
         private bool busy;
         public SetupForm()
         {
-            Text = "Dirt Town - Komplettpaket 1.3.0";
+            Text = "Dirt Town - Komplettpaket 1.3.1";
             ClientSize = new Size(720, 470);
             AutoScaleMode = AutoScaleMode.Dpi;
             Font = new Font("Segoe UI", 10F);
@@ -386,7 +386,7 @@ namespace CompleteModpack
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             AddLabel("DIRT TOWN KOMPLETTPAKET", 28, 22, 660, 40, 23, true);
-            AddLabel("Version 1.3.0 - Fahrzeuge / Steam-Build 27290801", 30, 73, 660, 28, 12, false);
+            AddLabel("Version 1.3.1 - Fahrzeuge / Steam-Build 27290801", 30, 73, 660, 28, 12, false);
             AddLabel("Bulldozer, Muldenkipper, Radlader und Bagger\nAlle groesseren Schaufeln und Felsgreifer\nDynamit-Radius +50 % (2 -> 3 Meter)", 30, 118, 660, 94, 15, true);
             AddLabel("Spielordner", 30, 228, 660, 24, 10, false);
             folder.Text = Core.FindGameDirectory();

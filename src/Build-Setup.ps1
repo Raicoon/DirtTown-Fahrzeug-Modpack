@@ -1,6 +1,6 @@
 param(
     [string]$ResourceDirectory = (Join-Path $PSScriptRoot 'resources'),
-    [string]$Output = (Join-Path (Split-Path $PSScriptRoot -Parent) 'dist\DirtTown-Komplettpaket-1.3.0-Setup.exe')
+    [string]$Output = (Join-Path (Split-Path $PSScriptRoot -Parent) 'dist\DirtTown-Komplettpaket-1.3.1-Setup.exe')
 )
 $ErrorActionPreference = 'Stop'
 foreach ($resource in @('Payload.zip','ModManifest.json','LIESMICH.txt','Sources.zip')) {

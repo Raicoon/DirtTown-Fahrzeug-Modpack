@@ -81,6 +81,14 @@ namespace CompleteModpack
                 Assert(!Core.IsAccepted("0646eafd932afa9cebf4f38b8f9bfad05d5a93ff68cb1c0d64356f3f862b1163"),"Old vanilla accepted");
                 Assert(!Core.IsAccepted("79441cd3e8f7c22be9b83db0980e79e80f0deb1f78792c0fdfa5c08a1b485521"),"Old mod accepted");
                 note("PASS: Previous-build original and mod archives rejected; no old-build downgrade.");
+                File.Copy(Path.Combine(baseDir,"dirttown.exe"),exe,true);
+                File.Copy(sources[0]["previous"],pack,true);
+                Assert(Core.Hash(pack)==Core.Spec.PreviousPackSha256,"Previous fixture mismatch");
+                Core.Install(game,delegate{},false);
+                Assert(Core.Hash(pack)==Core.Spec.ModdedPackSha256,"1.3.0 upgrade failed");
+                Core.Restore(game,delegate{});
+                Assert(Core.Hash(pack)==Core.Spec.OriginalPackSha256,"Upgrade restore failed");
+                note("PASS: Actual 1.3.0 -> 1.3.1 upgrade and exact vanilla restoration.");
                 foreach(var binding in bindingSnapshots) Assert(File.Exists(binding.Key) && File.ReadAllBytes(binding.Key).SequenceEqual(binding.Value),"Live key bindings changed");
                 note("PASS: All install/restore/upgrade operations leave actual local key bindings byte-identical.");
                 note("ALL TESTS PASSED. Only isolated copies modified. Native key bindings are preserved. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.");

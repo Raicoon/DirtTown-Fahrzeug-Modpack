@@ -1,0 +1,9 @@
+PASS: Vanilla build 27290801 -> exact canonical mod archive; exact vanilla backup; repeated install; exact restore/repeat; running-game guard.
+PASS: Build-specific backups leave older backups untouched; original reconstructed even when current-build backup is missing.
+PASS: Corrupt backup, pending Steam update, locked destination, changed EXE and unknown archive rejected without altering game archive.
+PASS: Concurrent EXE update detected immediately before archive replacement; temporary files cleaned.
+PASS: External Steam library discovery, including spaces and escaped paths.
+PASS: Previous-build original and mod archives rejected; no old-build downgrade.
+PASS: Actual 1.3.0 -> 1.3.1 upgrade and exact vanilla restoration.
+PASS: All install/restore/upgrade operations leave actual local key bindings byte-identical.
+ALL TESTS PASSED. Only isolated copies modified. Native key bindings are preserved. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.
