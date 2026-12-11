@@ -1,71 +1,47 @@
 # Dirt Town Vehicle Upgrade Pack
 
-An unofficial vehicle, attachment and dynamite upgrade pack, bundled into one Windows installer.
+Vehicle and attachment upgrades for Dirt Town, packaged in a Windows installer.
 
-**Current package: 1.2.1 · Supported game: Steam Build 27184849 · Pre-release**
+**Current package: 1.3.0 — Steam Build 27290801 (0.2.0 5c25db8fe242).**
 
-## Download
-
-[Download version 1.2.1](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.2.1)
-
-Download **DirtTown-Komplettpaket-1.2.1-Setup.exe** from the release assets. The single installer contains the complete package. Previous individual installers are not required. The installer interface is in German.
-
-## Compatibility check - 2026-12-09
-
-The installation checked on December 9 uses **Steam Build 27184849**. This package supports that exact game EXE and archive. Other builds and unknown archives are rejected.
-
-**Steam file verification can remove archive-based mods.** If the upgrades disappear after verification, finish Steam's operation, close the game and reinstall this package. Both multiplayer PCs need the same package.
-
-[Download the installer directly](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.2.1/DirtTown-Komplettpaket-1.2.1-Setup.exe)
-
-**Vehicle package only:** installation and restoration preserve all keyboard, mouse, controller and joystick bindings. No control preset or control reset is included.
+[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.0/DirtTown-Komplettpaket-1.3.0-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.0)
 
 ## Included upgrades
 
-| Vehicle or tool | Changes |
-|---|---|
-| Bulldozer | Enlarged vehicle, 5.10 m × 2.00 m blade, 450 kW engine power, 900 kN tractive force and stronger hydraulics |
-| Dump truck | 25% larger bed geometry, 225 kW engine power, wider track and revised chassis settings |
-| Large wheel loader | 25% more engine power, approximately 26% larger standard bucket geometry, stronger hydraulics and revised stability settings |
-| Excavator | 25% more engine and pump power, 15% wider tracks, lower configured center-of-mass positions and stronger hydraulics |
-| Excavator standard, grading and rock buckets | Approximately 26% larger working/loading geometry |
-| Wheel-loader grading and rock buckets | Approximately 26% larger working/loading geometry |
-| Rock claw | 20% larger moving working assembly, including matching joints and hydraulic cylinder geometry |
-| Dynamite | 50% larger blast radius: 2 → 3 m, with related crater and soil radii increased accordingly |
+- Larger, stronger bulldozer with a 5.10 × 2.00 m blade.
+- More powerful dump truck with approximately 25% larger bed geometry and a wider stance.
+- Large wheel loader with 25% more engine power, larger buckets, stronger hydraulics and a 65° upper arm limit.
+- Excavator with 25% more engine and pump power, wider tracks and lower configured center-of-mass positions.
+- Larger excavator and wheel-loader working buckets, with mounting geometry retained.
+- A 20% larger rock-claw moving assembly.
+- A 50% larger dynamite blast radius, increased from 2 to 3 m.
 
-## What changed in 1.2.1
+The package replaces the existing vehicles and attachments. The automatic bulldozer heading helper has been removed. Personal keyboard, mouse and controller bindings are preserved.
 
-Publishes the current vehicle package without any control-preset installation or reset. Includes all prior vehicle, attachment and dynamite upgrades and the latest excavator boom response: 20% slower maximum main-boom movement and a gentler hydraulic ramp-up, with engine/pump power and forces retained.
+## Install
 
-Supports the original archive and upgrades directly from package 1.1.0. The vehicle archive from 1.2.0 is already current. All 732 resources outside the 35 modified resources remain unchanged, including native input/layout files. [Read the full patch notes](CHANGELOG.md).
+1. Fully update Dirt Town through Steam, save and close the game.
+2. Download and run the installer linked above.
+3. Confirm the detected game folder.
+4. Click **Alles installieren / aktualisieren**.
+5. Start the game.
 
-## Installation or update from 1.0.0
+Both multiplayer players need the same game build and package version. If the installer reports an unknown archive, verify the game's files through Steam first.
 
-1. Save your progress and completely close Dirt Town.
-2. Finish the Steam update to **Build 27184849**. If an older mod archive remains, use **Properties → Installed Files → Verify integrity of game files** and let it finish first.
-3. Run **DirtTown-Komplettpaket-1.2.1-Setup.exe** from release 1.2.1.
-4. Check the detected game folder and click **“Alles installieren / aktualisieren”** — Install all / update.
-5. Restart Dirt Town.
+## Restore the original
 
-The installer checks the exact game EXE and archive. Other game builds, unknown modified archives and unfinished Steam updates are rejected. No additional mod loader or Python installation is required. The EXE contains the payload and own installer/generator source code; it does not contain a complete game archive.
+Close the game, run the same installer and choose its original-restoration option. The installer restores the exact original for **Build 27290801**, using a build-specific backup and checksum validation.
 
-## Multiplayer
+Old installers target older builds and should not be used to restore this update.
 
-Both players must use the same game build and install package **1.2.1**, then restart the game. The package is not automatically transferred when joining the host.
+## Tested scope
 
-## Backup and original restoration
+Automatic checks cover installation, repeated installation, exact restoration, archive integrity, mesh and collision references, and preservation of unrelated resources.
 
-The installer backs up this build's original archive and existing local saves under **TK-Komplettpaket-Backup-27184849** in the game folder. Backups from earlier game builds are kept separately.
+This compatibility update has not been tested inside the game or on two multiplayer PCs. Bucket capacity increases describe geometric volume, not measured payload mass. Revised stability settings do not prevent every rollover.
 
-**“Original wiederherstellen”** restores the exact original archive for Build 27184849, including when its backup is missing. Personal saves and control bindings are retained. Saved changes to the game world are not undone.
+## Source and build
 
-## Testing status
+The release installer embeds its modified resource payload and source archive. A separate source ZIP and validation records are attached to the release. Full original game archives, original game executables and private saves are not distributed.
 
-Archive readback, geometry/topology checks, preservation of unmodified resources, installation, exact backup/restoration, repeated operations, pending-update protection, game-build checks and relevant failure paths were tested on isolated copies.
-
-**Pre-release:** in-game driving, loading, rollover, attachment, blasting and two-PC multiplayer tests have not been performed for this build. Bucket capacity figures describe geometric volume, not measured payload mass. Revised stability settings do not prevent tipping.
-
-## Disclaimer
-
-This is an unofficial community modification, not an official update from the Dirt Town developers. The download contains no private saves or personal control bindings.
-
+This is an unofficial community mod and is not affiliated with Skyturns.

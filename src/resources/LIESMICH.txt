@@ -1,68 +1,10 @@
-DIRT TOWN FAHRZEUG-KOMPLETTPAKET 1.2.1 - BUILD 27184849
-
-
-
-Alle aktuellen Fahrzeug-, Schaufel-, Greifer- und Dynamit-Umbauten.
-
-KEINE AENDERUNG DER TASTENBELEGUNG: Tastatur, Maus, Controller, Joystick,
-
-Kamerabelegung und Maus-Einstellungen bleiben unveraendert.
-
-Keine Einrichtung und kein Zuruecksetzen einer Steuerung enthalten.
-
-
-
-1. Im Spiel speichern und Dirt Town vollstaendig beenden.
-
-2. Diese EXE oeffnen, Spielordner pruefen.
-
-3. Alles installieren / aktualisieren anklicken.
-
-4. Spiel neu starten. Beide Spieler installieren dieses Paket.
-
-
-
-Unterstuetzt Steam-Build 27184849 mit Original oder Paket 1.1.0.
-
-Der Fahrzeugstand aus 1.2.0 ist bereits aktuell und bleibt erhalten.
-
-Bei einem anderen Build erst ein passendes Paket abwarten.
-
-
-
-Enthaelt Bulldozer, Muldenkipper, grossen Radlader, Bagger, groessere
-
-Schaufeln und Felsgreifer sowie Dynamit-Radius +50 Prozent.
-
-Aktuelle Baggerhydraulik: Hauptarm maximal 20 Prozent langsamer,
-
-sanfterer Anlauf; Motor-/Pumpenleistung und Kraefte bleiben erhalten.
-
-
-
-Original wiederherstellen setzt nur das Spielarchiv dieses Builds zurueck.
-
-Spielstaende und Tastenbelegung bleiben erhalten. Sicherung im Spielordner:
-
-TK-Komplettpaket-Backup-27184849. Aeltere Build-Sicherungen bleiben erhalten.
-
-Eine zuvor separat installierte Tastenbelegung wird nicht rueckgaengig gemacht.
-
-
-
-Installation, Upgrade, Sicherung und exakte Wiederherstellung auf Kopien
-
-geprueft. Tastenbelegung dabei bytegenau erhalten. Noch keine neuen
-
-Fahr-/Lade-/Kipp-/Spreng- oder Zwei-PC-Mehrspielertests durchgefuehrt.
-
-Volumenangaben bezeichnen Geometrie, keine gemessenen Ladungstonnen.
-
-
-
-Kein vollstaendiges Spielarchiv, keine privaten Einstellungen oder
-
-Spielstaende im Download. Kein weiterer Modloader oder Python erforderlich.
-
-Eigene Installer-Quelltexte sind eingebettet.
-
+Dirt Town Fahrzeug-Komplettpaket 1.3.0
+Fuer Steam-Build 27290801 / 0.2.0 5c25db8fe242.
+Spiel speichern und vollstaendig beenden. EXE starten, Spielordner pruefen und Alles installieren / aktualisieren anklicken.
+Die Originaldatei wird vor dem Einbau gesichert. Original wiederherstellen setzt exakt diesen Steam-Build zurueck.
+Alle Spieler benoetigen dasselbe Spiel und dasselbe Fahrzeugpaket.
+Enthaelt keine Geradeaushilfe und keine Aenderung der Tastenbelegung.
+Radlader-Hubwinkel 65 Grad, groessere Schaufeln, Leistungs- und Stabilitaetswerte sowie Dynamit-Radius +50 Prozent bleiben enthalten.
+Bagger nutzt das aktuelle Modell und den neuen absetzbaren Tiltrotator. Native Steuerungsverbesserungen bleiben erhalten.
+Automatisch geprueft: Archiv, Modelle, Seiten-Daten, Installation und exakte Wiederherstellung.
+Fahren, Beladen, Kippen, Sprengen und Mehrspielerbetrieb wurden fuer diesen Build nicht im Spiel getestet.

@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town Komplettpaket")]
-[assembly: AssemblyVersion("1.2.1.0")]
+[assembly: AssemblyVersion("1.3.0.0")]
 
 namespace CompleteModpack
 {
@@ -54,7 +54,7 @@ namespace CompleteModpack
     {
         public static readonly Manifest Spec = LoadManifest();
         private static readonly byte[] Key = FromHex("df022f76cac10a0a53bec444b6d5165d27bff9685ee55d3fecd6f75a13d27a8a");
-        private static readonly string[] Allowed = { "machines/dozer.coarse", "machines/dozer.mesh", "machines/dozer.toml", "machines/dozer.walk.toml", "machines/dozer_rig.toml", "machines/excavator.coarse", "machines/excavator.excavator_bucket.walk.toml", "machines/excavator.mesh", "machines/excavator.toml", "machines/excavator.walk.toml", "machines/hauler.coarse", "machines/hauler.mesh", "machines/hauler.toml", "machines/hauler.walk.toml", "machines/large_loader.bucket.walk.toml", "machines/large_loader.coarse", "machines/large_loader.mesh", "machines/large_loader.toml", "machines/large_loader.walk.toml", "machines/loader_planing_bucket.coarse", "machines/loader_planing_bucket.mesh", "machines/loader_planing_bucket.toml", "machines/loader_rock_bucket.coarse", "machines/loader_rock_bucket.mesh", "machines/loader_rock_bucket.toml", "machines/planing_bucket.coarse", "machines/planing_bucket.mesh", "machines/planing_bucket.toml", "machines/rock_bucket.coarse", "machines/rock_bucket.mesh", "machines/rock_bucket.toml", "machines/rock_claw.coarse", "machines/rock_claw.mesh", "machines/rock_claw.toml", "rock.toml" };
+        private static readonly string[] Allowed = { "machines/dozer.coarse", "machines/dozer.mesh", "machines/dozer.toml", "machines/dozer.walk.toml", "machines/dozer_rig.toml", "machines/excavator.coarse", "machines/excavator.excavator_bucket.walk.toml", "machines/excavator.mesh", "machines/excavator.toml", "machines/excavator.walk.toml", "machines/hauler.coarse", "machines/hauler.mesh", "machines/hauler_rig.toml", "machines/hauler.toml", "machines/hauler.walk.toml", "machines/large_loader.bucket.walk.toml", "machines/large_loader.coarse", "machines/large_loader.mesh", "machines/large_loader.toml", "machines/large_loader.walk.toml", "machines/loader_planing_bucket.coarse", "machines/loader_planing_bucket.mesh", "machines/loader_planing_bucket.toml", "machines/loader_rock_bucket.coarse", "machines/loader_rock_bucket.mesh", "machines/loader_rock_bucket.toml", "machines/planing_bucket.coarse", "machines/planing_bucket.mesh", "machines/planing_bucket.toml", "machines/rock_bucket.coarse", "machines/rock_bucket.mesh", "machines/rock_bucket.toml", "machines/rock_claw.coarse", "machines/rock_claw.mesh", "machines/rock_claw.toml", "rock.toml" };
 
         private static Manifest LoadManifest()
         {
@@ -62,7 +62,7 @@ namespace CompleteModpack
             using (var reader = new StreamReader(stream, Encoding.UTF8))
             {
                 Manifest result = new JavaScriptSerializer().Deserialize<Manifest>(reader.ReadToEnd());
-                if (result.Id != "tk-complete-modpack" || result.Files == null || result.Files.Length != 35 || result.AcceptedPackSha256 == null || result.OriginalPackSize < 24 || Convert.FromBase64String(result.OriginalHeaderBase64).Length != 24)
+                if (result.Id != "tk-complete-modpack" || result.Files == null || result.Files.Length != 36 || result.AcceptedPackSha256 == null || result.OriginalPackSize < 24 || Convert.FromBase64String(result.OriginalHeaderBase64).Length != 24)
                     throw new InvalidDataException("Die eingebauten Mod-Daten sind unvollstaendig.");
                 return result;
             }
@@ -98,7 +98,7 @@ namespace CompleteModpack
         }
         public static string BackupDirectory(string game)
         {
-            return Path.Combine(Path.GetFullPath(game), "TK-Komplettpaket-Backup-27184849");
+            return Path.Combine(Path.GetFullPath(game), "TK-Komplettpaket-Backup-27290801");
         }
         public static string OriginalBackup(string game)
         {
@@ -304,8 +304,8 @@ namespace CompleteModpack
         {
             game=Path.GetFullPath(game);ensureClosed();CheckGame(game);
             string pack=Path.Combine(game,"data.pack"),current=Hash(pack);
-            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.2.1 ist bereits installiert.";
-            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das Original und Version 1.1.0 dieses Builds.");
+            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.3.0 ist bereits installiert.";
+            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Bitte zuerst das aktuelle Steam-Original dieses Builds herstellen. Alte Archive werden nicht uebernommen.");
             string temporary=Path.Combine(game,".tk-complete-"+Guid.NewGuid().ToString("N")+".tmp");
             string canonical=Path.Combine(game,".tk-base-"+Guid.NewGuid().ToString("N")+".tmp");
             try
@@ -320,7 +320,7 @@ namespace CompleteModpack
                 File.Replace(temporary,pack,null,true);ValidateModifiedArchive(pack);
             }
             finally { if(File.Exists(temporary)) File.Delete(temporary);if(File.Exists(canonical)) File.Delete(canonical); }
-            return "Komplettes Fahrzeugpaket 1.2.1 installiert. Deine Tastenbelegung bleibt unveraendert.";
+            return "Komplettes Fahrzeugpaket 1.3.0 installiert. Deine Tastenbelegung bleibt unveraendert.";
         }
         private static void ReconstructOriginal(string source, string destination)
         {
@@ -376,7 +376,7 @@ namespace CompleteModpack
         private bool busy;
         public SetupForm()
         {
-            Text = "Dirt Town - Komplettpaket 1.2.1";
+            Text = "Dirt Town - Komplettpaket 1.3.0";
             ClientSize = new Size(720, 470);
             AutoScaleMode = AutoScaleMode.Dpi;
             Font = new Font("Segoe UI", 10F);
@@ -386,7 +386,7 @@ namespace CompleteModpack
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             AddLabel("DIRT TOWN KOMPLETTPAKET", 28, 22, 660, 40, 23, true);
-            AddLabel("Version 1.2.1 - Fahrzeuge / Steam-Build 27184849", 30, 73, 660, 28, 12, false);
+            AddLabel("Version 1.3.0 - Fahrzeuge / Steam-Build 27290801", 30, 73, 660, 28, 12, false);
             AddLabel("Bulldozer, Muldenkipper, Radlader und Bagger\nAlle groesseren Schaufeln und Felsgreifer\nDynamit-Radius +50 % (2 -> 3 Meter)", 30, 118, 660, 94, 15, true);
             AddLabel("Spielordner", 30, 228, 660, 24, 10, false);
             folder.Text = Core.FindGameDirectory();

@@ -37,7 +37,7 @@ namespace CompleteModpack
                 Assert(Core.Hash(pack)==Core.Spec.ModdedPackSha256,"Guard modified archive");
                 Core.Restore(game,delegate{}); Core.Restore(game,delegate{});
                 Assert(Core.Hash(pack)==Core.Spec.OriginalPackSha256,"Exact original restoration/repeat failed");
-                note("PASS: Vanilla build 27184849 -> exact canonical mod archive; exact vanilla backup; repeated install; exact restore/repeat; running-game guard.");
+                note("PASS: Vanilla build 27290801 -> exact canonical mod archive; exact vanilla backup; repeated install; exact restore/repeat; running-game guard.");
                 // Old backups must not interfere with the new build's backup.
                 string oldBackupDir=Path.Combine(game,"TK-Komplettpaket-Backup"); Directory.CreateDirectory(oldBackupDir);
                 string oldBackup=Path.Combine(oldBackupDir,"data.before-complete.pack"); File.WriteAllText(oldBackup,"synthetic previous-build backup");
@@ -78,12 +78,9 @@ namespace CompleteModpack
                 Assert(Core.FindGameDirectory(new[]{steam},"missing")==external,"Steam discovery failed");
                 note("PASS: External Steam library discovery, including spaces and escaped paths.");
                 File.Copy(Path.Combine(baseDir,"dirttown.exe"),exe,true);
-                string previous=Path.GetFullPath(Path.Combine(arguments[0],"..","..","DirtTownUpdate","replacement-staging","data.pack"));
-                File.Copy(previous,pack,true);Assert(Core.Hash(pack)==Core.Spec.PreviousPackSha256,"Previous-version fixture mismatch");
-                Core.Install(game,delegate{},false);
-                Assert(Core.Hash(pack)==Core.Spec.ModdedPackSha256 && Core.Hash(backup)==Core.Spec.OriginalPackSha256,"1.1.0 -> 1.2.1 upgrade failed");
-                Core.Restore(game,delegate{});Assert(Core.Hash(pack)==Core.Spec.OriginalPackSha256,"Upgrade restore failed");
-                note("PASS: Upgrade from actual 1.1.0 archive and exact original restoration.");
+                Assert(!Core.IsAccepted("0646eafd932afa9cebf4f38b8f9bfad05d5a93ff68cb1c0d64356f3f862b1163"),"Old vanilla accepted");
+                Assert(!Core.IsAccepted("79441cd3e8f7c22be9b83db0980e79e80f0deb1f78792c0fdfa5c08a1b485521"),"Old mod accepted");
+                note("PASS: Previous-build original and mod archives rejected; no old-build downgrade.");
                 foreach(var binding in bindingSnapshots) Assert(File.Exists(binding.Key) && File.ReadAllBytes(binding.Key).SequenceEqual(binding.Value),"Live key bindings changed");
                 note("PASS: All install/restore/upgrade operations leave actual local key bindings byte-identical.");
                 note("ALL TESTS PASSED. Only isolated copies modified. Native key bindings are preserved. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.");

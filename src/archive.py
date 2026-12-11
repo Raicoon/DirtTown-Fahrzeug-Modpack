@@ -20,8 +20,8 @@ class Entry:
 def key_from_executable(path: Path) -> bytes:
     import hashlib
     data=path.read_bytes()
-    if hashlib.sha256(data).hexdigest() != '7de2c8575898322ab337147cba25dfff372b83295862123b93fe945a0c8ca140':
-        raise ValueError('This reader supports Steam build 27184849 only.')
+    if hashlib.sha256(data).hexdigest() not in {'7de2c8575898322ab337147cba25dfff372b83295862123b93fe945a0c8ca140', '669f09a3627b38e7ca06119b6f39a6220142ea0dd7d417cf2765d531291c73e1'}:
+        raise ValueError('This reader supports the inspected Steam builds 27184849 and 27290801 only.')
     key=bytes.fromhex('df022f76cac10a0a53bec444b6d5165d27bff9685ee55d3fecd6f75a13d27a8a')
     if data.count(key)!=1: raise ValueError('Archive key layout mismatch')
     return key

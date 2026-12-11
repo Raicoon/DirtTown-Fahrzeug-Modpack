@@ -1,0 +1,225 @@
+{
+  "Id": "tk-complete-modpack",
+  "Version": "1.3.0",
+  "GameBuild": "27290801",
+  "SuggestedGameDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Dirt Town",
+  "ExeSha256": "669f09a3627b38e7ca06119b6f39a6220142ea0dd7d417cf2765d531291c73e1",
+  "OriginalPackSha256": "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28",
+  "ModdedPackSha256": "b47463a75192c309d02469bcba624c3c616c4a8f0d41d77e0e598b52f2c20446",
+  "OriginalPackSize": 308908078,
+  "OriginalHeaderBase64": "RElHUN4CL3YfImIYU77ERO95Fl0nv/lo",
+  "AcceptedPackSha256": [
+    "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28"
+  ],
+  "Components": [
+    {
+      "package": "DirtTown-Bulldozer-Schubkraft",
+      "version": "1.2.0",
+      "files": 5
+    },
+    {
+      "package": "DirtTown-Muldenkipper",
+      "version": "1.0.0",
+      "files": 4
+    },
+    {
+      "package": "DirtTown-Radlader",
+      "version": "1.0.0",
+      "files": 5
+    },
+    {
+      "package": "DirtTown-Bagger-Anbaugeraete",
+      "version": "1.0.0",
+      "files": 20
+    },
+    {
+      "package": "DirtTown-Dynamit-Radius-50",
+      "version": "1.1.0",
+      "files": 1
+    }
+  ],
+  "Files": [
+    {
+      "Name": "machines/dozer.coarse",
+      "Size": 1121116,
+      "Sha256": "bdcb348cc4e599e8850abd83312994c458bf359cb33d6a927091334588564111"
+    },
+    {
+      "Name": "machines/dozer.mesh",
+      "Size": 7388896,
+      "Sha256": "253d2f4c22431edd593c333e040dea7bd9792d2c2aae943126db52ceb643e0c9"
+    },
+    {
+      "Name": "machines/dozer.toml",
+      "Size": 6321,
+      "Sha256": "6c711bd6699d3942ef5a2ab87ae508f959cd76ca888356e93aae10575b321c7e"
+    },
+    {
+      "Name": "machines/dozer.walk.toml",
+      "Size": 264788,
+      "Sha256": "86e0a10ff8a5b037427bae053800698c2bad09748e1f1cc6445036cba4dbfd6e"
+    },
+    {
+      "Name": "machines/dozer_rig.toml",
+      "Size": 19885,
+      "Sha256": "aaebb43bfb69682bc6395b10dcce6cd91d2690a223ea9f44ae6b9b42ac94b280"
+    },
+    {
+      "Name": "machines/excavator.coarse",
+      "Size": 2197984,
+      "Sha256": "cf5a4e50d5c6fbbfdbe39b6969ddb6970b330899c8f98e97f3050a266cf1190e"
+    },
+    {
+      "Name": "machines/excavator.excavator_bucket.walk.toml",
+      "Size": 30750,
+      "Sha256": "41c0a8e244e3029cc9071c2a89face64994f21dbdd53885e5465f7fbf8b960ea"
+    },
+    {
+      "Name": "machines/excavator.mesh",
+      "Size": 11336344,
+      "Sha256": "ab6d5486ddef4a7f25fcefb9d32202f363dfd74a864cc0b24a4fa1fbc7b7f27c"
+    },
+    {
+      "Name": "machines/excavator.toml",
+      "Size": 33779,
+      "Sha256": "9737fb240459752305cec9a9e52ee87f21325f3083c715eebfd3489afefa3df0"
+    },
+    {
+      "Name": "machines/excavator.walk.toml",
+      "Size": 233980,
+      "Sha256": "2a13c40cd7fa42c6b4eca110814c5352c4536e6b96b3c32659c282fa1acb3f81"
+    },
+    {
+      "Name": "machines/hauler.coarse",
+      "Size": 1327004,
+      "Sha256": "dd40f7a376d49eec424e636219451658d99d22ff4b19f591d0706b7da5ea9700"
+    },
+    {
+      "Name": "machines/hauler.mesh",
+      "Size": 8180148,
+      "Sha256": "e5a4fd94365c4f5555b1894a436ac80cb80183799165a6a00cb1204569485f67"
+    },
+    {
+      "Name": "machines/hauler.toml",
+      "Size": 5556,
+      "Sha256": "981cbb5e58801176f577dcdd68c35c0d76f2c68652dc57434e91eb86becb5267"
+    },
+    {
+      "Name": "machines/hauler.walk.toml",
+      "Size": 323215,
+      "Sha256": "4d63bf3f0a90799e641167acbee2980b2d78abac4ebc20637bb737d3bb76db28"
+    },
+    {
+      "Name": "machines/hauler_rig.toml",
+      "Size": 1093,
+      "Sha256": "a304ba51c9fda6f909e48ccb562c1b2b935ddb946238202de85f87a5ca3a7115"
+    },
+    {
+      "Name": "machines/large_loader.bucket.walk.toml",
+      "Size": 21395,
+      "Sha256": "3e4d240589808fe55b31d10290e5a8066113c607711ffefc6c0835c97388b934"
+    },
+    {
+      "Name": "machines/large_loader.coarse",
+      "Size": 1478236,
+      "Sha256": "13c3c7b5651044a0d2436aa6555ac11b40bfbbb37fe6c01e0ccaabf197ca8385"
+    },
+    {
+      "Name": "machines/large_loader.mesh",
+      "Size": 8306912,
+      "Sha256": "be565517e15f782ecd221f29a278a63770ec76e9f34b268d164164d7df9c3a7b"
+    },
+    {
+      "Name": "machines/large_loader.toml",
+      "Size": 12985,
+      "Sha256": "e956f7716d7ad2bce434d651331d9b3911a56d9d8b22b27fff673aca611281d7"
+    },
+    {
+      "Name": "machines/large_loader.walk.toml",
+      "Size": 149779,
+      "Sha256": "850aef2848532d62d5cb4f280cc9c72e73c1e30f6b3501f514f5f2e46bcacb7b"
+    },
+    {
+      "Name": "machines/loader_planing_bucket.coarse",
+      "Size": 37532,
+      "Sha256": "7d9e3b0e8f782202a786fa9bfcc53caaa08b02ca3594bdddaa5cb06de17a5fab"
+    },
+    {
+      "Name": "machines/loader_planing_bucket.mesh",
+      "Size": 114224,
+      "Sha256": "c77f78c998a9c042bce08a1a33bbb7ce763e14ab9f4fe1186b9c5c6435de48b5"
+    },
+    {
+      "Name": "machines/loader_planing_bucket.toml",
+      "Size": 3413,
+      "Sha256": "58767fe2f471d32fb3307605f93f4ac26b393c6709a17c4eff0d23d381f0deff"
+    },
+    {
+      "Name": "machines/loader_rock_bucket.coarse",
+      "Size": 58088,
+      "Sha256": "552374f6193c77a7059889775a0dfa38eb43908c852335eeebaf8926fe91b2bc"
+    },
+    {
+      "Name": "machines/loader_rock_bucket.mesh",
+      "Size": 435120,
+      "Sha256": "21a2fdf4c62a4890b71be45dfd5c28264335542461ba3a4c8f6c708c3b33594a"
+    },
+    {
+      "Name": "machines/loader_rock_bucket.toml",
+      "Size": 8106,
+      "Sha256": "a2d6127a5de58db2cdbb50345657159d07fab4541971ad66ebbb26d737c343e1"
+    },
+    {
+      "Name": "machines/planing_bucket.coarse",
+      "Size": 25460,
+      "Sha256": "839894549770814b7a939f067d0b53e74ce7c27024afce679b3096038c329482"
+    },
+    {
+      "Name": "machines/planing_bucket.mesh",
+      "Size": 212752,
+      "Sha256": "da6c6c8faa8a5cbd953b21f850f7fe92d2a90f77423812f0882432b5223ec892"
+    },
+    {
+      "Name": "machines/planing_bucket.toml",
+      "Size": 3648,
+      "Sha256": "f2ac3b70aefcdb9211b633a9f0f6e677aa1aa1d698c16800932ef6cf7cf6c5af"
+    },
+    {
+      "Name": "machines/rock_bucket.coarse",
+      "Size": 67364,
+      "Sha256": "8d19013f9f01ea31b38741e349187aedfc18dc8d4436a3271057177104ff8786"
+    },
+    {
+      "Name": "machines/rock_bucket.mesh",
+      "Size": 455104,
+      "Sha256": "e8a045b880261504a20f71a7f55877d155a040fe8208e62372ddd4fc49854392"
+    },
+    {
+      "Name": "machines/rock_bucket.toml",
+      "Size": 5661,
+      "Sha256": "3153595bfe222c9272c0378ecb45769c563f91fc26d33fb2f97a4a7bff2a7040"
+    },
+    {
+      "Name": "machines/rock_claw.coarse",
+      "Size": 79388,
+      "Sha256": "9b6a2d3a8d69fec2b19a1d795cd69457ec03e71c321b4995c29b8e75d038ed7c"
+    },
+    {
+      "Name": "machines/rock_claw.mesh",
+      "Size": 423880,
+      "Sha256": "aabbfb9e405ad326f7f766cf2b1e248f1a545762bfac2721394967331807265c"
+    },
+    {
+      "Name": "machines/rock_claw.toml",
+      "Size": 8921,
+      "Sha256": "aa81d42f3add3657f42de8371e83be0aeaf8cd28d9e6690d0e0c6f90370b3401"
+    },
+    {
+      "Name": "rock.toml",
+      "Size": 1142,
+      "Sha256": "9695eb09d294b3b68a31eddad43218c18b313d65b3dff75f62fb907304149529"
+    }
+  ],
+  "PreviousPackSha256": null,
+  "LegacyPackSha256": null
+}
