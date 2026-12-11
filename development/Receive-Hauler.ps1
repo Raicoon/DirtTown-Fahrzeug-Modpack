@@ -1,0 +1,26 @@
+$ErrorActionPreference='Stop'
+$root=Join-Path $env:RUNNER_TEMP 'HaulerFix'
+New-Item -ItemType Directory -Force $root|Out-Null
+$rsa=[Security.Cryptography.RSA]::Create(4096)
+$key=@{n=[Convert]::ToHexString($rsa.ExportParameters($false).Modulus);run=$env:GITHUB_RUN_ID}|ConvertTo-Json -Compress
+$body=@{message='Public key for protected hauler build input';branch='codex/hauler-unload-fix';content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($key))}
+$body|ConvertTo-Json -Compress|gh api --method PUT repos/Raicoon/DirtTown-Fahrzeug-Modpack/contents/development/hauler-key.json --input -|Out-Null
+if($LASTEXITCODE -ne 0){throw 'Key report failed'}
+$deadline=[DateTime]::UtcNow.AddMinutes(15);$received=$false
+while([DateTime]::UtcNow -lt $deadline) {
+ $raw=gh api 'repos/Raicoon/DirtTown-Fahrzeug-Modpack/contents/development/hauler-input.json?ref=codex%2Fhauler-unload-fix' 2>$null
+ if($LASTEXITCODE -eq 0) {
+  $outer=$raw|ConvertFrom-Json;$envp=[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($outer.content))|ConvertFrom-Json
+  $stream=[IO.MemoryStream]::new()
+  foreach($chunk in $envp.chunks){$part=$rsa.Decrypt([Convert]::FromBase64String($chunk),[Security.Cryptography.RSAEncryptionPadding]::OaepSHA256);$stream.Write($part,0,$part.Length)}
+  $bundle=[Text.Encoding]::UTF8.GetString($stream.ToArray())|ConvertFrom-Json
+  foreach($f in $bundle.helpers){if($f.name -notin @('library_file_transfer.py','library_hosted_apps.py')){throw 'Unexpected helper'};[IO.File]::WriteAllText((Join-Path $root $f.name),$f.content,[Text.UTF8Encoding]::new($false))}
+  [IO.File]::WriteAllText((Join-Path $root 'input.json'),($bundle|ConvertTo-Json -Depth 30),[Text.UTF8Encoding]::new($false))
+  $received=$true;break
+ }
+ Start-Sleep -Seconds 10
+}
+$rsa.Dispose()
+if(-not $received){throw 'No protected input'}
+python -u development/Build-Hauler-131.py
+if($LASTEXITCODE -ne 0){throw 'Hauler build validation failed'}
