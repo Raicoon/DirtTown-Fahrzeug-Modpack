@@ -1,0 +1,44 @@
+name: Build native Cat D11
+on:
+  push:
+    branches: [codex/cat-d11-native]
+    paths: ['native/cat-d11/**','.github/workflows/cat-d11.yml']
+permissions:
+  contents: write
+jobs:
+  model:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install bpy==4.3.0 numpy Pillow
+      - name: Generate original model and native files
+        run: |
+          python native/cat-d11/generate.py
+          cp native/cat-d11/d_eleven.toml out/raicoon_cat_d11/
+          cp native/cat-d11/mod.toml out/raicoon_cat_d11/
+          cp native/cat-d11/d_eleven.luau out/raicoon_cat_d11/
+      - name: Render actual payload
+        run: python native/cat-d11/render.py
+      - name: Publish progress views to development branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,subprocess,base64,os
+          repo=os.environ["GITHUB_REPOSITORY"];branch=os.environ["GITHUB_REF_NAME"]
+          for name in ["front","rear"]:
+              path="native/cat-d11/progress/"+name+".json"
+              old=subprocess.run(["gh","api",f"repos/{repo}/contents/{path}?ref={branch}"],capture_output=True,text=True)
+              body=dict(message="Update actual D11 model preview [skip ci]",branch=branch,content=base64.b64encode(open(f"out/preview-{name}.json","rb").read()).decode())
+              if old.returncode==0:body["sha"]=json.loads(old.stdout)["sha"]
+              subprocess.run(["gh","api","--method","PUT",f"repos/{repo}/contents/{path}","--input","-"],input=json.dumps(body),text=True,check=True,stdout=subprocess.DEVNULL)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cat-d11-model
+          path: out/
+          retention-days: 7
