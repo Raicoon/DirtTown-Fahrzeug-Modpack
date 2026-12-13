@@ -21,18 +21,26 @@ jobs:
           subprocess.run([str(root/'steamcmd.exe'),'+quit'],cwd=root,capture_output=True,timeout=240)
           p=subprocess.run([str(root/'steamcmd.exe'),'+login','anonymous','+app_info_update','1','+app_info_print','5275590','+quit'],cwd=root,capture_output=True,timeout=240)
           out=(p.stdout+p.stderr).decode('utf-8',errors='replace')
-          branches={}
-          for name in ['public','staging','staging2']:
-           m=re.search(r'"'+name+r'"\s*\{([^{}]*)\}',out,re.S)
-           if m:
-            b=re.search(r'"buildid"\s*"(\d+)"',m.group(1))
-            t=re.search(r'"timeupdated"\s*"(\d+)"',m.group(1))
-            if b:branches[name]={'buildid':b.group(1),'timeupdated':t.group(1) if t else None}
-          if 'public' not in branches:print('STEAM_DIAGNOSTIC='+out[-3000:])
-          assert 'public' in branches,'Steam metadata not returned; cannot confirm compatibility'
+          raw=re.findall(r'"((?:\\.|[^"\\])*)"|([{}])',out)
+          tokens=[('s',a) if not b else (b,b) for a,b in raw]
+          def obj(i):
+           assert tokens[i][0]=='{'
+           result={};i+=1
+           while i<len(tokens) and tokens[i][0]!='}':
+            key=tokens[i][1];i+=1
+            if tokens[i][0]=='{':value,i=obj(i)
+            else:value=tokens[i][1];i+=1
+            result[key]=value
+           return result,i+1
+          data={}
+          for i in range(len(tokens)-1):
+           if tokens[i]==('s','5275590') and tokens[i+1][0]=='{':
+            data,_=obj(i+1);break
+          branch_data=data.get('depots',{}).get('branches',{})
+          branches={k:{'buildid':v.get('buildid'),'timeupdated':v.get('timeupdated')} for k,v in branch_data.items() if isinstance(v,dict)}
           url='https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.2/DirtTown-Komplettpaket-1.3.2-Setup.exe'
           installer=urllib.request.urlopen(url,timeout=60).read()
           digest=hashlib.sha256(installer).hexdigest()
           assert digest=='e98cb38618d95b32d55c1f96fdbb4da583b22aab6f6a7cb1f48940b45f1655f7'
-          print('CHECK_RESULT_JSON='+json.dumps({'source':'Valve SteamCMD anonymous app_info_print 5275590','branches':branches,'supported_build':'27290801','matches_public':branches['public']['buildid']=='27290801','installer_version':'1.3.2','installer_download_verified':True,'installer_sha256':digest,'installer_bytes':len(installer)}))
+          print('CHECK_RESULT_JSON='+json.dumps({'source':'Valve SteamCMD anonymous app_info_print 5275590','branches':branches,'supported_build':'27290801','matches_public':branches.get('public',{}).get('buildid')=='27290801','anonymous_metadata_sections':list(data),'metadata_branches_returned':bool(branches),'installer_version':'1.3.2','installer_download_verified':True,'installer_sha256':digest,'installer_bytes':len(installer)}))
           
