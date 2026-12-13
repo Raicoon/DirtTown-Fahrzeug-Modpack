@@ -2,7 +2,8 @@ name: Build native Cat D11
 on:
   push:
     branches: [codex/cat-d11-native]
-    paths: ['native/cat-d11/**','.github/workflows/cat-d11.yml']
+    paths: ['native/cat-d11/**']
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -68,9 +69,9 @@ jobs:
           $destination = Join-Path $PWD 'out\Cat-D11-0.1.0-Setup.exe'
           $testDestination = Join-Path $PWD 'out\D11InstallerTests.exe'
           $compileArgs = @('/nologo','/codepage:65001','/optimize+',$refs,("/resource:" + $payload + ",payload.zip"),("/resource:" + $hashes + ",payload.sha256"),$source)
-          & $compiler @compileArgs /target:winexe ("/out:" + $destination)
+          & $compiler /target:winexe ("/out:" + $destination) @compileArgs
           if ($LASTEXITCODE -ne 0) { throw 'Installer compile failed' }
-          & $compiler @compileArgs /target:exe ("/out:" + $testDestination)
+          & $compiler /target:exe ("/out:" + $testDestination) @compileArgs
           if ($LASTEXITCODE -ne 0) { throw 'Test host compile failed' }
       - name: Test installation, replacement, rollback and removal
         shell: pwsh
