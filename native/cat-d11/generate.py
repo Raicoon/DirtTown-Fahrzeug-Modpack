@@ -33,7 +33,7 @@ def local(i,p):
     r,t=world(i);return r.T@(v(p)-t)
 def face(i,pts,color=YELLOW,slot=10):
     pts=[v(p) for p in pts]
-    normal=np.cross(pts[1]-pts[0],pts[2]-pts[0])
+    normal=sum((np.cross(a,b) for a,b in zip(pts,pts[1:]+pts[:1])),np.zeros(3))
     if np.linalg.norm(normal)<1e-10: return
     nodes[i]["faces"].append((pts,unit(normal),color,slot))
 def box(i,c,size,color=YELLOW,slot=10,rot=None):
@@ -93,8 +93,8 @@ def curved_blade(i):
         # Wing end cap. Width remains within blade envelope.
         a=[p(x,y,z) for y,z in profile]
         b=[p(x,y,z,True) for y,z in reversed(profile)]
-        if x>0:face(i,a+b,YELLOW)
-        else:face(i,list(reversed(a+b)),YELLOW)
+        if x>0:face(i,list(reversed(a+b)),YELLOW)
+        else:face(i,a+b,YELLOW)
         # Closed side plates between curved back and straight leading edge.
         inner=x-.07 if x>0 else x+.07
         for (y,z),(yy,zz) in zip(profile,profile[1:]):
@@ -271,6 +271,39 @@ def hull_model():
                     box(n,(0,r*math.sin(a),r*math.cos(a)),(.52,.11,.11),STEEL)
             rig_wheels.append(dict(node=nodes[n]["name"],side=side,radius_m=r))
     return path,length
+def triangulate(pts,normal):
+    # Ear clipping preserves concave blade-end and ripper cap polygons.
+    drop=int(np.argmax(np.abs(normal)));xy=[np.delete(p,drop) for p in pts]
+    def cross(a,b,c):return float(np.cross(b-a,c-a))
+    area=sum(float(np.cross(xy[j],xy[(j+1)%len(xy)])) for j in range(len(xy)))
+    sign=1 if area>0 else -1
+    remaining=list(range(len(pts)));tri=[]
+    while len(remaining)>3:
+        found=False
+        for k,b in enumerate(remaining):
+            a=remaining[k-1];c=remaining[(k+1)%len(remaining)]
+            if cross(xy[a],xy[b],xy[c])*sign<=1e-10:continue
+            occupied=False
+            for other in remaining:
+                if other in (a,b,c):continue
+                q=xy[other]
+                if all(t>=-1e-10 for t in (cross(xy[a],xy[b],q)*sign,
+                       cross(xy[b],xy[c],q)*sign,cross(xy[c],xy[a],q)*sign)):
+                    occupied=True;break
+            if occupied:continue
+            tri.append((a,b,c));remaining.pop(k);found=True;break
+        if not found:
+            # Remove collinear outline points; do not emit a zero-area triangle.
+            for k,b in enumerate(remaining):
+                a=remaining[k-1];c=remaining[(k+1)%len(remaining)]
+                if abs(cross(xy[a],xy[b],xy[c]))<1e-9:
+                    remaining.pop(k);found=True;break
+            if not found:raise ValueError("Non-simple polygon cannot be triangulated")
+    if len(remaining)==3:
+        a,b,c=remaining
+        if abs(cross(xy[a],xy[b],xy[c]))>1e-10:tri.append(tuple(remaining))
+    return tri
+
 def mesh_write(path):
     verts=[];indices=[];ranges=[]
     for ni,n in enumerate(nodes):
@@ -280,7 +313,11 @@ def mesh_write(path):
                 if ss!=slot:continue
                 first=len(verts)-base
                 verts.extend([(*p,*normal,*color) for p in pts])
-                for j in range(1,len(pts)-1):indices.extend([first,first+j,first+j+1])
+                for tri in triangulate(pts,normal):
+                    a,b,c=[pts[j] for j in tri]
+                    if np.dot(np.cross(b-a,c-a),normal)<=1e-12:
+                        raise ValueError("Invalid generated triangle in "+n["name"])
+                    indices.extend(first+j for j in tri)
             ranges.append((ni,slot,start,len(indices)-start,base))
     with path.open("wb") as f:
         f.write(struct.pack("<4sIIIII",b"DIGM",2,len(nodes),len(ranges),len(verts),len(indices)))

@@ -50,7 +50,7 @@ def main():
             ids=[base+k for k in idx[j:j+3]]
             ok("Vertex indices in bounds",all(0<=k<nv for k in ids))
             xyz=np.array([vertices[k][:3] for k in ids]);normal=np.array(vertices[ids[0]][3:6])
-            ok("Finite nondegenerate outward triangle",np.isfinite(xyz).all() and np.dot(np.cross(xyz[1]-xyz[0],xyz[2]-xyz[0]),normal)>1e-12)
+            ok("Finite nondegenerate outward triangle in "+nodes[node]["name"]+" at "+str(j),np.isfinite(xyz).all() and np.dot(np.cross(xyz[1]-xyz[0],xyz[2]-xyz[0]),normal)>1e-12)
             R,T=worlds[node];points.extend(xyz@R.T+T);triangles+=1
         if points:
             arr=np.array(points);name=nodes[node]["name"]
