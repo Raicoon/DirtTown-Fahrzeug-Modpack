@@ -1,0 +1,24 @@
+name: Publish native Cat D11 test release
+on:
+  push:
+    branches: [codex/cat-d11-native]
+    paths: ['tools/publish_cat_d11.py','.github/workflows/publish-cat-d11.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: publish-cat-d11-0.1.0
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify pinned hosted build and publish test release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          D11_BUILD_RUN: '49159730220'
+          D11_BUILD_SHA: '6963c0a8b99ca7d2748722df61e6fee406ac989f'
+          D11_ARTIFACT_DIGEST: 'sha256:b0ca17cc057401683c144bfddeb28e6c040aaef963dbbd595953c33d970ce90f'
+        run: python tools/publish_cat_d11.py
