@@ -62,9 +62,15 @@ jobs:
         run: |
           $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
           $refs = '/reference:System.Windows.Forms.dll,System.Drawing.dll,System.IO.Compression.dll,System.IO.Compression.FileSystem.dll'
-          & $compiler /nologo /codepage:65001 /optimize+ /target:winexe /out:out/Cat-D11-0.1.0-Setup.exe $refs /resource:out/payload.zip,payload.zip /resource:out/payload.sha256,payload.sha256 native/cat-d11/Installer.cs
+          $source = (Resolve-Path -LiteralPath 'native\cat-d11\Installer.cs').ProviderPath
+          $payload = (Resolve-Path -LiteralPath 'out\payload.zip').ProviderPath
+          $hashes = (Resolve-Path -LiteralPath 'out\payload.sha256').ProviderPath
+          $destination = Join-Path $PWD 'out\Cat-D11-0.1.0-Setup.exe'
+          $testDestination = Join-Path $PWD 'out\D11InstallerTests.exe'
+          $compileArgs = @('/nologo','/codepage:65001','/optimize+',$refs,("/resource:" + $payload + ",payload.zip"),("/resource:" + $hashes + ",payload.sha256"),$source)
+          & $compiler @compileArgs /target:winexe ("/out:" + $destination)
           if ($LASTEXITCODE -ne 0) { throw 'Installer compile failed' }
-          & $compiler /nologo /codepage:65001 /optimize+ /target:exe /out:out/D11InstallerTests.exe $refs /resource:out/payload.zip,payload.zip /resource:out/payload.sha256,payload.sha256 native/cat-d11/Installer.cs
+          & $compiler @compileArgs /target:exe ("/out:" + $testDestination)
           if ($LASTEXITCODE -ne 0) { throw 'Test host compile failed' }
       - name: Test installation, replacement, rollback and removal
         shell: pwsh
