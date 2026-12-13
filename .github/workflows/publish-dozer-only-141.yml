@@ -1,0 +1,19 @@
+name: Publish bulldozer-only 1.4.1
+on:
+  push:
+    branches: [codex/dozer-only-141]
+    paths: [.github/workflows/publish-dozer-only-141.yml]
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 development/Publish-Dozer-Only-141.py
