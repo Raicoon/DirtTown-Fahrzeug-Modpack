@@ -54,7 +54,10 @@ def main():
             R,T=worlds[node];points.extend(xyz@R.T+T);triangles+=1
         if points:
             arr=np.array(points);name=nodes[node]["name"]
-            bounds[name]=[arr.min(0).tolist(),arr.max(0).tolist()]
+            low,high=arr.min(0),arr.max(0)
+            if name in bounds:
+                low=np.minimum(low,bounds[name][0]);high=np.maximum(high,bounds[name][1])
+            bounds[name]=[low.tolist(),high.tolist()]
     lo,hi=np.array(bounds["blade"])
     ok("Rendered blade envelope is exactly 6.34 m",abs((hi-lo)[0]-6.34)<1e-5)
     ok("Rendered blade height is 2.70 m",abs((hi-lo)[1]-2.70)<1e-5)
