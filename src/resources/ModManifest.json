@@ -1,15 +1,16 @@
 {
   "Id": "tk-dozer-only",
-  "Version": "1.4.1",
+  "Version": "1.4.2",
   "GameBuild": "27290801",
   "SuggestedGameDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Dirt Town",
   "ExeSha256": "669f09a3627b38e7ca06119b6f39a6220142ea0dd7d417cf2765d531291c73e1",
   "OriginalPackSha256": "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28",
-  "ModdedPackSha256": "21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d",
+  "ModdedPackSha256": "7bdbbe1a3911413926eb93e2a3caf0bfe6b6fbe626b940e2b80c249a581a2f65",
   "OriginalPackSize": 308908078,
   "OriginalHeaderBase64": "RElHUN4CL3YfImIYU77ERO95Fl0nv/lo",
   "AcceptedPackSha256": [
     "5e8abf264947f3e25e741cf5937c1a087e21cb69e4c560aa150173dbacf9fe28",
+    "21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d",
     "f60694e46f83401f4a431f94c9dbf0a0d2a85f4e32aa76c9c8ba7d0bd96c3369",
     "7a14e458ba2c1a69ffa6c0796419840e1fb8aaac59ca562b6f0b01683e0f502d",
     "b47463a75192c309d02469bcba624c3c616c4a8f0d41d77e0e598b52f2c20446"
@@ -17,7 +18,7 @@
   "Components": [
     {
       "package": "DirtTown-Nur-Bulldozer",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "files": 5
     }
   ],
@@ -25,22 +26,22 @@
     {
       "Name": "machines/dozer.coarse",
       "Size": 1121116,
-      "Sha256": "c7a4e48c00cb4f732845d3efda641fbb39cb073326d65cc10284c68f5c03bf37"
+      "Sha256": "14ee49c8c79099f23f47a8a5fee6322e96060f3052c74bcf273fc799c0abf018"
     },
     {
       "Name": "machines/dozer.mesh",
       "Size": 7388896,
-      "Sha256": "c0385cf65e5b3134111b5c698aa66c340aeee34758328ce07c07d79799682f68"
+      "Sha256": "41727fd4f77a607def0b7db2da139d132770dc96baa4eb6fd70c5a201e77ae95"
     },
     {
       "Name": "machines/dozer.toml",
-      "Size": 6310,
-      "Sha256": "505ebe1fb7fd60a195a5d3cf1dcfcbe3a7d5982a4ef1db566f15d4a99b4007a7"
+      "Size": 6318,
+      "Sha256": "e6727783d5384eaf7372bb27376707fe69be08bf2d487aeb71c3458fe280343f"
     },
     {
       "Name": "machines/dozer.walk.toml",
-      "Size": 278940,
-      "Sha256": "4ea57d3be12a16684b3fe26843533d1db8befd8428c4f0565f2189b63470a51c"
+      "Size": 284206,
+      "Sha256": "4ce31f5d4c9f49d0a66e0468f0ebba9f175ae09ebd36846b1047501cc2162ebb"
     },
     {
       "Name": "machines/dozer_rig.toml",
@@ -48,6 +49,6 @@
       "Sha256": "aaebb43bfb69682bc6395b10dcce6cd91d2690a223ea9f44ae6b9b42ac94b280"
     }
   ],
-  "PreviousPackSha256": "f60694e46f83401f4a431f94c9dbf0a0d2a85f4e32aa76c9c8ba7d0bd96c3369",
+  "PreviousPackSha256": "21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d",
   "LegacyPackSha256": "7a14e458ba2c1a69ffa6c0796419840e1fb8aaac59ca562b6f0b01683e0f502d"
 }

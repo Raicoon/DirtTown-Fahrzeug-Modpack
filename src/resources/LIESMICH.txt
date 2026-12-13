@@ -1,48 +1,48 @@
-NUR BULLDOZER – VERSION 1.4.1
+NUR BULLDOZER – VERSION 1.4.2
 Für Dirt Town Steam-Build 27290801.
 
-Nur der Bulldozer wird verändert:
-• Motorleistung 810 kW, maximale Zug-/Schubkraft 1620 kN.
-• Schild 7,00 m breit und 2,50 m hoch.
-• Breitere Ketten bei unveränderter Masse; Wirkung auf Einsinken noch im Spiel prüfen.
+NEU GEGENÜBER 1.4.1:
+• Motorleistung von 810 auf 1050 kW angehoben.
+• Schild in Breite, Höhe und Tiefe um 20 % verkleinert.
+• Neue Arbeitsbreite 5,60 m; konfigurierte Höhe 2,00 m.
+• Unterste Modell-Schneidkante bleibt auf derselben Höhe.
+• Die breiteren Ketten, die maximale Zugkraft von 1620 kN und die übrigen Bulldozer-Einstellungen bleiben erhalten.
 
 ALLE ANDEREN SPIELDATEN BLEIBEN ORIGINAL:
-Muldenkipper, großer Radlader, Bagger, sämtliche anderen Schaufeln/Löffel, Felsgreifer und Dynamit sind auf Standard dieses Steam-Builds.
-
-Bei einer vorhandenen Komplettpaket-Installation stellt dieser Installer zunächst die geprüfte Originalbasis her und baut anschließend ausschließlich die fünf Bulldozer-Dateien ein. So verschwinden auch die früheren Fahrzeug- und Dynamit-Upgrades aus dem Spielarchiv.
+Muldenkipper, großer Radlader, Bagger, alle anderen Anbaugeräte und Dynamit sind Standard für diesen Steam-Build. Nur fünf Bulldozer-Dateien werden eingebaut.
 
 Persönliche Tastenbelegung und Spielstände bleiben erhalten. Keine automatische Geradeaushilfe.
 Original wiederherstellen setzt auch den Bulldozer auf die originale Steam-Version zurück.
 
-Die Detailseiten zeigen beim Bulldozer die Mod-Werte und bei den übrigen Fahrzeugen die identischen Originalwerte.
+Die Wirkung auf Schubleistung, Einsinken und Fahrverhalten muss im Spiel geprüft werden.
 
 
 BULLDOZER
-NUR DER BULLDOZER IST MODIFIZIERT: 810 kW, 1620 kN, Schild 7,00 × 2,50 m, 30 % breitere Ketten als im früheren Paket bis 1.3.2.
+NUR DER BULLDOZER IST MODIFIZIERT: 1050 kW, 1620 kN, Schild 5,60 × 2,00 m. Breitere Ketten und übrige Bulldozer-Einstellungen aus 1.4.1 bleiben erhalten.
 Fahrzeugmodell
   Original: 100 %
   In dieser Version: 108 %
   Fahrzeugkörper in den drei Abmessungen um 8 % vergrößert; Schild separat angepasst.
 Schildbreite
   Original: 4,08 m
-  In dieser Version: 7 m
-  Vorher im Paket: 5,10 m. Jetzt 7,00 m; Modell, Kollisionshüllen und Arbeitsbreite passend geändert.
+  In dieser Version: 5,6 m
+  Gegenüber 1.4.1: 7,00 → 5,60 m (-20 %). Modell, Kollisionshüllen und Arbeitsbreite angepasst.
 Schildhöhe
   Original: 1,263 m
-  In dieser Version: 2,5 m
-  Vorher im Paket: 2,00 m. Vergrößerung nach oben; unterste Modell-Schneidkante bleibt auf derselben Höhe.
+  In dieser Version: 2 m
+  Gegenüber 1.4.1: 2,50 → 2,00 m (-20 %). Unterste Modell-Schneidkante bleibt auf derselben Höhe.
 Schildstärke
   Original: 0,1 m
-  In dieser Version: 0,108 m
-  +8 %.
+  In dieser Version: 0,0864 m
+  Schild-Arbeitsgeometrie in allen drei Abmessungen mit Faktor 0,8 verkleinert; Anlenkung bleibt unverändert.
 Maximaler seitlicher Schildwinkel
   Original: 24 °
   In dieser Version: 24 °
   Voller Winkel bleibt erhalten.
 Motorleistung
   Original: 150 kW
-  In dieser Version: 810 kW
-  Vorher im Paket: 450 kW; zusätzlich +80 %.
+  In dieser Version: 1050 kW
+  Gegenüber 1.4.1: 810 → 1050 kW (+240 kW / +29,63 %). Maximale Zugkraft bleibt 1620 kN.
 Zug-/Schubkraft
   Original: 390 kN
   In dieser Version: 1620 kN
@@ -427,7 +427,7 @@ Fels-/Erd-Wirkungsradius
   Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 
 KOMPATIBILITÄT & BEDIENUNG
-Nur Bulldozer 1.4.1. Alle anderen Archivdaten entsprechen dem Original dieses Steam-Builds.
+Nur Bulldozer 1.4.2. Alle anderen Archivdaten entsprechen dem Original dieses Steam-Builds.
 Unterstütztes Spiel
   Original: Steam-Original
   In dieser Version: Build 27290801 / 0.2.0 5c25db8fe242
@@ -447,13 +447,16 @@ Original wiederherstellen
 Multiplayer
   Original: Gleiche Spielversion erforderlich
   In dieser Version: Zusätzlich gleiche Fahrzeugdaten auf beiden PCs
-  Beide Spieler benötigen dieselbe Nur-Bulldozer-Version 1.4.1.
+  Beide Spieler benötigen dieselbe Nur-Bulldozer-Version 1.4.2.
 Aktuelles Baggermodell
   Original: Neuer Tiltrotator / neue Kupplung
   In dieser Version: Aktuelle Spielteile bleiben erhalten
   Native Steuerungs- und Modellkorrekturen des Spielupdates werden weiterverwendet.
 
 VERSIONSVERLAUF
+
+1.4.2 – Kleineres Schild und 1050 kW
+Schild-Arbeitsgeometrie gegenüber 1.4.1 einheitlich mit Faktor 0,8 verkleinert: Arbeitsbreite 5,60 m, konfigurierte Höhe 2,00 m. Schneidkantenhöhe im Modell erhalten. Motorleistung 1050 kW; Ketten, Masse, maximale Zugkraft und übrige Einstellungen unverändert. Alle anderen Fahrzeuge und Dynamit bleiben Standard.
 
 1.4.1 – Nur Bulldozer; alles andere Standard
 Nur fünf Bulldozer-Dateien im Payload. Alle übrigen 818 Archivressourcen entsprechen dem Steam-Original, einschließlich aller anderen Fahrzeuge und Dynamit. Konvertiert bekannte Komplettpakete dieses Builds ohne deren andere Upgrades zu behalten.
@@ -488,11 +491,12 @@ Bulldozer vergrößert und verstärkt; Muldenkipper mit größerer Mulde und Sta
 
 Der experimentelle separate Geradeaus-Helfer wurde entfernt und ist in diesem Paket nicht enthalten.
 
-PRÜFUNGEN 1.4.1
+PRÜFUNGEN 1.4.2
 
-Fünf Bulldozer-Payload-Dateien byte-identisch zur Bulldozer-Ausführung aus 1.4.0.
-Alle anderen 818 Ressourcen gegen die echte native Basis geprüft; Originalzustand einschließlich Fahrzeuge, Anbaugeräte und rock.toml/Dynamit bestätigt.
-Installation, echte Konvertierung vom Komplettpaket 1.4.0, Wiederholung, exakte Original-Wiederherstellung und Schutzprüfungen auf isolierten Kopien geprüft.
+Schild-Geometrie in allen drei Abmessungen mit Faktor 0,8 geprüft. Modellbreite 5,60 m und gleiche unterste Schneidkantenhöhe bestätigt. Alle anderen Modellknoten und Vertices, Normalen, Topologie und Material-/Lackbezüge unverändert. Schild-Kollisionshüllen, Profil, Bergungspunkte und LOD-Referenz gemeinsam angepasst.
+1050 kW Motorleistung; Ketten-/Radparameter, maximale Zugkraft, Masse, Hydraulik, Bodenwerte und Animationsrig unverändert.
+Alle anderen 818 Ressourcen gegen die echte native Basis geprüft; Originalzustand einschließlich Fahrzeuge und Dynamit bestätigt.
+Installation, echte Aktualisierung von Nur Bulldozer 1.4.1, Wiederholung, exakte Original-Wiederherstellung und Schutzprüfungen auf isolierten Kopien geprüft.
 UI-Suche, Detaildaten und TXT-Inhalt geprüft.
 
 Nicht im Spiel geprüft: Einsinken, Spurtiefe, tatsächliche Schubleistung und Zwei-PC-Mehrspieler.
@@ -505,4 +509,4 @@ machines/dozer.walk.toml
 machines/dozer_rig.toml
 
 Zielarchiv SHA-256:
-21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d
+7bdbbe1a3911413926eb93e2a3caf0bfe6b6fbe626b940e2b80c249a581a2f65

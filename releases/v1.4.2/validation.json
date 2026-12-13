@@ -1,0 +1,53 @@
+{
+  "version": "1.4.2",
+  "scope": "bulldozer only; all other archive resources native",
+  "game_build": "27290801",
+  "installer_sha256": "736d7bc953c0e6fab4c83b7bae3d5ea797828abcda523e3b99015698df39327e",
+  "installer_size": 2843648,
+  "target_sha256": "7bdbbe1a3911413926eb93e2a3caf0bfe6b6fbe626b940e2b80c249a581a2f65",
+  "previous_pack_sha256": "21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d",
+  "payload_names": [
+    "machines/dozer.coarse",
+    "machines/dozer.mesh",
+    "machines/dozer.toml",
+    "machines/dozer.walk.toml",
+    "machines/dozer_rig.toml"
+  ],
+  "payload_files": 5,
+  "changed_vs_1_4_1": [
+    "machines/dozer.coarse",
+    "machines/dozer.mesh",
+    "machines/dozer.toml",
+    "machines/dozer.walk.toml"
+  ],
+  "non_dozer_native_resources": 818,
+  "dynamite_native": true,
+  "all_other_vehicles_native": true,
+  "power_kw": 1050,
+  "rimpull_kn": 1620,
+  "blade_width_m": 5.6,
+  "blade_height_m": 2,
+  "blade_thickness_m": 0.08640000000000002,
+  "tracks_and_wheels_unchanged": true,
+  "mass_and_hydraulics_unchanged": true,
+  "animation_rig_unchanged": true,
+  "model": {
+    "blade_width_before_m": 7.0,
+    "blade_width_after_m": 5.599999904632568,
+    "scale_xyz": [
+      0.8,
+      0.8,
+      0.8
+    ],
+    "cutting_edge_z_before": -0.1632126998156309,
+    "cutting_edge_z_after": -0.16321268789470178,
+    "non_blade_nodes_and_vertices_identical": true,
+    "normals_topology_materials_paint_identical": true,
+    "parts": 556,
+    "vertices": 167733
+  },
+  "installer_tests": "PASS",
+  "ui_tests": "PASS",
+  "ui_utf8_text_checked": true,
+  "live_gameplay_tested": false
+}

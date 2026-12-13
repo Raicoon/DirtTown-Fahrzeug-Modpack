@@ -1,0 +1,15 @@
+{
+  "build_run": 49140875375,
+  "artifact_id": 16687687488,
+  "artifact_sha256": "c943df32d7afaf32fa39f3ddf7a3593c708b5575f30513784a8893eae1ced630",
+  "installer_sha256": "736d7bc953c0e6fab4c83b7bae3d5ea797828abcda523e3b99015698df39327e",
+  "version": "1.4.2",
+  "scope": "bulldozer only",
+  "payload_files": 5,
+  "non_dozer_resources_native": 818,
+  "previous_dozer_only_upgrade_tested": true,
+  "power_kw": 1050,
+  "blade_width_m": 5.6,
+  "blade_height_m": 2,
+  "live_gameplay_tested": false
+}

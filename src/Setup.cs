@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town Nur Bulldozer")]
-[assembly: AssemblyVersion("1.4.1.0")]
+[assembly: AssemblyVersion("1.4.2.0")]
 
 namespace CompleteModpack
 {
@@ -304,8 +304,8 @@ namespace CompleteModpack
         {
             game=Path.GetFullPath(game);ensureClosed();CheckGame(game);
             string pack=Path.Combine(game,"data.pack"),current=Hash(pack);
-            if(current==Spec.ModdedPackSha256) return "Das Nur-Bulldozer-Paket 1.4.1 ist bereits installiert.";
-            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das aktuelle Steam-Original und bekannte Fahrzeugpakete bis 1.4.0 dieses Builds.");
+            if(current==Spec.ModdedPackSha256) return "Das Nur-Bulldozer-Paket 1.4.2 ist bereits installiert.";
+            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das aktuelle Steam-Original und bekannte Fahrzeugpakete bis 1.4.1 dieses Builds.");
             string temporary=Path.Combine(game,".tk-complete-"+Guid.NewGuid().ToString("N")+".tmp");
             string canonical=Path.Combine(game,".tk-base-"+Guid.NewGuid().ToString("N")+".tmp");
             try
@@ -320,7 +320,7 @@ namespace CompleteModpack
                 File.Replace(temporary,pack,null,true);ValidateModifiedArchive(pack);
             }
             finally { if(File.Exists(temporary)) File.Delete(temporary);if(File.Exists(canonical)) File.Delete(canonical); }
-            return "Nur Bulldozer 1.4.1 installiert. Alle anderen Archivdaten sind original. Deine Tastenbelegung bleibt unveraendert.";
+            return "Nur Bulldozer 1.4.2 installiert. Alle anderen Archivdaten sind original. Deine Tastenbelegung bleibt unveraendert.";
         }
         private static void ReconstructOriginal(string source, string destination)
         {
@@ -418,7 +418,7 @@ namespace CompleteModpack
 
         public SetupForm()
         {
-            Text = "Dirt Town - Nur Bulldozer / Installer 1.4.1";
+            Text = "Dirt Town - Nur Bulldozer / Installer 1.4.2";
             ClientSize = new Size(1120,790); MinimumSize = new Size(980,710);
             AutoScaleMode = AutoScaleMode.Dpi; Font = new Font("Segoe UI",10F);
             BackColor = Canvas; ForeColor = Ink; StartPosition = FormStartPosition.CenterScreen;
@@ -432,7 +432,7 @@ namespace CompleteModpack
             var header = new Panel { Dock=DockStyle.Fill };
             heading.Location=new Point(0,0); heading.Size=new Size(1070,38); heading.Anchor=AnchorStyles.Top|AnchorStyles.Left|AnchorStyles.Right;
             header.Controls.Add(heading);
-            header.Controls.Add(new Label { Text="Installer 1.4.1  |  Fahrzeugdaten 1.4.1  |  Steam-Build 27290801",
+            header.Controls.Add(new Label { Text="Installer 1.4.2  |  Fahrzeugdaten 1.4.2  |  Steam-Build 27290801",
                 Location=new Point(0,43),AutoSize=true,ForeColor=Ink });
             shell.Controls.Add(header,0,0);
             tabs.Dock=DockStyle.Fill;tabs.Font=new Font("Segoe UI",9F);tabs.DrawMode=TabDrawMode.OwnerDrawFixed;tabs.SizeMode=TabSizeMode.Fixed;tabs.ItemSize=new Size(225,34);
@@ -495,7 +495,7 @@ namespace CompleteModpack
             var links=new FlowLayoutPanel { Dock=DockStyle.Fill,WrapContents=false };
             var detailsButton=Button("Änderungen ansehen",false);detailsButton.Width=200;detailsButton.Dock=DockStyle.None;detailsButton.Click+=delegate{tabs.SelectedIndex=1;};
             var export=Button("Übersicht als TXT speichern",false);export.Width=235;export.Dock=DockStyle.None;
-            export.Click+=delegate{using(var dialog=new SaveFileDialog { Filter="Textdatei (*.txt)|*.txt",FileName="DirtTown-Alle-Aenderungen-1.4.1.txt" }){if(dialog.ShowDialog(this)==DialogResult.OK)File.WriteAllText(dialog.FileName,document.FullText,new UTF8Encoding(true));}};
+            export.Click+=delegate{using(var dialog=new SaveFileDialog { Filter="Textdatei (*.txt)|*.txt",FileName="DirtTown-Alle-Aenderungen-1.4.2.txt" }){if(dialog.ShowDialog(this)==DialogResult.OK)File.WriteAllText(dialog.FileName,document.FullText,new UTF8Encoding(true));}};
             links.Controls.Add(detailsButton);links.Controls.Add(export);
             links.Controls.Add(new Label { Text="Spiel vor dem Einbau schließen. Multiplayer: gleiche Fahrzeugdaten auf beiden PCs.",AutoSize=true,Margin=new Padding(10,6,0,0),ForeColor=Ink,Font=new Font("Segoe UI",8.5F) });
             bottom.Controls.Add(links,0,3);
@@ -556,7 +556,7 @@ namespace CompleteModpack
         {
             install.Enabled=restore.Enabled=false;
             if(!File.Exists(Path.Combine(folder.Text,"data.pack"))){status.Text="Ordner auswählen zum Installieren. Alle Änderungsdetails sind bereits lesbar.";return;}
-            try{Core.EnsureGameClosed();install.Enabled=restore.Enabled=true;status.Text="Bereit: Nur Bulldozer 1.4.1. Alle anderen Fahrzeugdaten werden auf Original gesetzt.";}
+            try{Core.EnsureGameClosed();install.Enabled=restore.Enabled=true;status.Text="Bereit: Nur Bulldozer 1.4.2. Alle anderen Fahrzeugdaten werden auf Original gesetzt.";}
             catch(Exception ex){status.Text=ex.Message;}
         }
         private async Task Perform(bool undo)
@@ -579,9 +579,9 @@ namespace CompleteModpack
                 categories.SelectedIndex=0;
                 if(technical.Rows.Count!=document.Technical.Length)throw new Exception("Wertevergleich unvollständig.");
                 technicalFilter.Text="drive.power";if(technical.Rows.Count!=1)throw new Exception("Motorleistungsvergleich nicht auffindbar.");technicalFilter.Clear();
-                if(document.FullText.Length<5000 || !document.FullText.Contains("25") || !document.Overview.Contains("1.4.1"))throw new Exception("Export/Versionshinweis unvollständig.");
+                if(document.FullText.Length<5000 || !document.FullText.Contains("25") || !document.Overview.Contains("1.4.2"))throw new Exception("Export/Versionshinweis unvollständig.");
                 log.Add("PASS: Vier Tabs, alle Fahrzeugbereiche, Original-/Paketwerte, Suchfilter und vollständiger Rohwertevergleich.");
-                log.Add("PASS: Detailansicht und Exporttext verfügbar, Fahrzeugstand 1.4.1 ausdrücklich angezeigt.");
+                log.Add("PASS: Detailansicht und Exporttext verfügbar, Fahrzeugstand 1.4.2 ausdrücklich angezeigt.");
                 ShowInTaskbar=false;StartPosition=FormStartPosition.Manual;Location=new Point(-30000,-30000);Show();Application.DoEvents();
                 foreach(Control c in new Control[]{folder,install,restore,start,tabs})if(c.Width<=0 || c.Height<=0)throw new Exception("Bedienelement unsichtbar.");
                 log.Add("PASS: WinForms-Layout erstellt; Ordnerfeld, Installations-, Wiederherstellungs- und Startschaltfläche vorhanden.");

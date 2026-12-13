@@ -85,10 +85,10 @@ namespace CompleteModpack
                 File.Copy(sources[0]["previous"],pack,true);
                 Assert(Core.Hash(pack)==Core.Spec.PreviousPackSha256,"Previous fixture mismatch");
                 Core.Install(game,delegate{},false);
-                Assert(Core.Hash(pack)==Core.Spec.ModdedPackSha256,"Full-pack conversion failed");
+                Assert(Core.Hash(pack)==Core.Spec.ModdedPackSha256,"Previous dozer-pack upgrade failed");
                 Core.Restore(game,delegate{});
                 Assert(Core.Hash(pack)==Core.Spec.OriginalPackSha256,"Upgrade restore failed");
-                note("PASS: Actual Complete pack 1.4.0 -> dozer-only 1.4.1 upgrade and exact vanilla restoration.");
+                note("PASS: Actual Dozer-only 1.4.1 -> dozer-only 1.4.2 upgrade and exact vanilla restoration.");
                 foreach(var binding in bindingSnapshots) Assert(File.Exists(binding.Key) && File.ReadAllBytes(binding.Key).SequenceEqual(binding.Value),"Live key bindings changed");
                 note("PASS: All install/restore/upgrade operations leave actual local key bindings byte-identical.");
                 note("ALL TESTS PASSED. Only isolated copies modified. Native key bindings are preserved. No live-game, driving, loading, rollover, blasting or two-PC multiplayer test performed.");

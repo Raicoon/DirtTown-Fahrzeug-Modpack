@@ -1,0 +1,3274 @@
+[
+  {
+    "name": "achievements.toml",
+    "sha256": "288a84c8d8a25fa1c21e84bf409cd07fbb4903ff4e5b3c75556d268b93741f7d"
+  },
+  {
+    "name": "audio.toml",
+    "sha256": "0b2560e49898d1a409a79452c809d7cddf0d3217da9b9e5663b8e4ef6ecb0cc1"
+  },
+  {
+    "name": "avatar.toml",
+    "sha256": "2ab2cf5690a8f4cb40678f8343cae073857f53067fe036c1bc04017cf6fd7ad5"
+  },
+  {
+    "name": "avatar/bare_body.png",
+    "sha256": "6758c9fd5c9207fe264e3c3a0a5c56c4b1360eb3ec09f3eba0d0233623cc8a20"
+  },
+  {
+    "name": "avatar/bare_body.skin",
+    "sha256": "a1798f8392b48f9b26bea87edf4896295d3f49346f10db65f5380ed577ffd911"
+  },
+  {
+    "name": "avatar/beanie.png",
+    "sha256": "789162b0fa7b8c201e49673bc19f884ee0d6196d81ccfce9b815392f0235b8d0"
+  },
+  {
+    "name": "avatar/beanie.skin",
+    "sha256": "ef87b883d0521aa12faecc900540fc8fad0ceca385a4e7121fab2a5f9ddf889f"
+  },
+  {
+    "name": "avatar/beanie_black.png",
+    "sha256": "4e8fb369b24ce509416cfcf2f5e62a1c12b2f65632be3af894b96898ca7f00d7"
+  },
+  {
+    "name": "avatar/beanie_charcoal.png",
+    "sha256": "a1e97b3fe4146093ee59ffeb0c5750fcbc65ba36a2c82eabec2624bd96151f2d"
+  },
+  {
+    "name": "avatar/beanie_navy.png",
+    "sha256": "23e8ec0225ae2efa8a876bfa62935d137b93b12c978e44bb1a5253692262df5d"
+  },
+  {
+    "name": "avatar/boots.png",
+    "sha256": "a5eb8a132741a8916ac2325ac8fa47225e5b86fb50de423c1b024f95bd0d9b49"
+  },
+  {
+    "name": "avatar/boots.skin",
+    "sha256": "cd78b08bdbebc9666aa569b3cca9966f999fcd5e3ed3136c9bc8a51939bc57f8"
+  },
+  {
+    "name": "avatar/flannel.png",
+    "sha256": "8953c2722e86a894a50d568760a52e82d56ecfd36f9b5e91a4c122836f5ba6ef"
+  },
+  {
+    "name": "avatar/flannel.skin",
+    "sha256": "2b193bb13f61d818bc5abbf0be02f9204e80f2accf157caa0f1c3f19acbbd6a7"
+  },
+  {
+    "name": "avatar/flannel_green.png",
+    "sha256": "3bad5b4e600b6e5d98d0c47a7d08a426215d8c590d179d031a3a040104c56637"
+  },
+  {
+    "name": "avatar/flannel_white.png",
+    "sha256": "d1699703a268e541d91ba1320871c5e06815f3d77925257caace64761226ac4a"
+  },
+  {
+    "name": "avatar/goggles.png",
+    "sha256": "2df7a088bc7b4e6cb8a9de73e3a3526326c5ba0aff010d01ae162b57092c84b0"
+  },
+  {
+    "name": "avatar/goggles.skin",
+    "sha256": "ba0ba83c3dcf023ce2a0481e942256e8c7705dd8730dcb4968387ae50333cba7"
+  },
+  {
+    "name": "avatar/goggles_winter.png",
+    "sha256": "3bc76a8957c9e38110e1b7924df57f389127095843e671237d778ead1b694210"
+  },
+  {
+    "name": "avatar/goggles_winter.skin",
+    "sha256": "39b063e1dd12a30c3212ed234e16009a5b6bec5764d6fe0003a2c0baad07f343"
+  },
+  {
+    "name": "avatar/hair.png",
+    "sha256": "b0ea22b86ffbeb6b0e912fefda761311052961aad181ec909e33ea0e7d8a7c81"
+  },
+  {
+    "name": "avatar/hair.skin",
+    "sha256": "119dec1d02620fca577630cc4241665946f0c3411dd205a88edf76c08334f488"
+  },
+  {
+    "name": "avatar/hoodie.png",
+    "sha256": "9caa94843b8924dc6e9eff3de4c9eb7eee57b190a656e0140a8b9498b1d9d12e"
+  },
+  {
+    "name": "avatar/hoodie.skin",
+    "sha256": "73c3dfb61f089223bf2b9aefe3e471a4196cd4a16d2f0791b6bc7aa8aa72fc4e"
+  },
+  {
+    "name": "avatar/pants.png",
+    "sha256": "d153704a0a705f9aed17ab7733cacb4ed6348f70f368948ccd948f53936ad11b"
+  },
+  {
+    "name": "avatar/pants.skin",
+    "sha256": "34ceb04cd4e15aa55dafa53a156b8e5fc7e75206f8b2f09843c45ba5e26aa4f7"
+  },
+  {
+    "name": "avatar/parka.png",
+    "sha256": "c8d9d30d8059f8403463c7e653c1776a4c01cfecf566cd8dbb3dd4e1a25fbe76"
+  },
+  {
+    "name": "avatar/parka.skin",
+    "sha256": "2a107dd136f868b074721359310c22862fafb30ca2013886b2e1afc13d8cb889"
+  },
+  {
+    "name": "avatar/puffer.png",
+    "sha256": "c5c9eb32dd85f1ea90544ace3aceb6e93629b3b07e7be6e381a380d465acb90c"
+  },
+  {
+    "name": "avatar/puffer.skin",
+    "sha256": "d5adcd890bc93067044a008d0a22cddac68a148362c4ba2e490610f534cdd596"
+  },
+  {
+    "name": "avatar/puffer_blue.png",
+    "sha256": "1365b960fb102bd0491fa357fbf33e1130de412aada2a70f12166db965699f0d"
+  },
+  {
+    "name": "avatar/puffer_yellow.png",
+    "sha256": "116d1b1e2b209aa21e2875fa313ac64701858a0459e52bd98b09547980e75618"
+  },
+  {
+    "name": "avatar/shorts.png",
+    "sha256": "3504a1df24514e71e6bf8acc54486c695ee3de32af357b5fefcc2ddcd9d3421d"
+  },
+  {
+    "name": "avatar/shorts.skin",
+    "sha256": "60728977db429c336c1ca40f95247eaedd1d6092b90a22414bbc34c5b144cd42"
+  },
+  {
+    "name": "avatar/tanktop.png",
+    "sha256": "24245b8bc7c0dca3ff35aa7780171269d38ad76c454b776d11a7233554a9e808"
+  },
+  {
+    "name": "avatar/tanktop.skin",
+    "sha256": "d103169b67da1343fda34137afab812527ff1abce41801edbfa4138140ea6106"
+  },
+  {
+    "name": "avatar/thermal.png",
+    "sha256": "5e1358b40d7548d3a9fc45c71e9dc07f24bd67590c7a5fef3b701a67ea3179a5"
+  },
+  {
+    "name": "avatar/thermal.skin",
+    "sha256": "6d94730d343a499f1106bb8e3624712dc33b90eabfd604f3e07b6ef7e980ea71"
+  },
+  {
+    "name": "bindings.toml",
+    "sha256": "b3fd0107dba6dc6f3cd3993ce35463e909c1f14a558594f4ed6fe5785812fb27"
+  },
+  {
+    "name": "brushes/001_hills.png",
+    "sha256": "cfd7948a2c6be24e04adb70262b96903f1168cd642553d7cf04090af8cd53c59"
+  },
+  {
+    "name": "brushes/002_hills.png",
+    "sha256": "2c58057c7a432b41c42bfcf6c3b7ec18333c0c1aa180d2b126f609832e686901"
+  },
+  {
+    "name": "brushes/003_hills.png",
+    "sha256": "27200710cd81f93b92618ce8dff9f9a7a99670f74a077cc9376dc7da9307bc07"
+  },
+  {
+    "name": "brushes/004_hills.png",
+    "sha256": "cb948de37afac4e1ce54700dd4e74829b04c6caecc089e705f953ef2a5234821"
+  },
+  {
+    "name": "brushes/005_ridged.png",
+    "sha256": "b833a40b2f63d7614151de90aec13bc113a96cc136397da711e02766fc4dbf56"
+  },
+  {
+    "name": "brushes/006_ridged.png",
+    "sha256": "d91b40e289faed908ee54ea5c818f005a8d4075a6af723027083924d582f1895"
+  },
+  {
+    "name": "brushes/007_ridged.png",
+    "sha256": "af81fe7c29be51498e6941d3933a61938ec57d5cc981fe1cfee0753ae205ff6d"
+  },
+  {
+    "name": "brushes/008_ridged.png",
+    "sha256": "8daf0bb20ab83a34ef5ee3daf020992e63e574565051175c121da133381f219d"
+  },
+  {
+    "name": "brushes/009_plateaus.png",
+    "sha256": "b8a17a50991a66a0c13ec10880bb35603a591894c81050ebff64dbf7599b748a"
+  },
+  {
+    "name": "brushes/010_plateaus.png",
+    "sha256": "949dba23662854a32bc1325c61353f04628656c35371ac00f10c295c87076936"
+  },
+  {
+    "name": "brushes/011_plateaus.png",
+    "sha256": "25e14c3fe87524ccf866163673bc17046309c624e79a7d752167e5d4b5d606ca"
+  },
+  {
+    "name": "brushes/012_plateaus.png",
+    "sha256": "3e84cc2214b2344913ac9d5deee665cd32b2e388678b7a3510eb340a7c4879ff"
+  },
+  {
+    "name": "brushes/013_plateaus_talus.png",
+    "sha256": "f25cfb09dc9681d8e177122e96e4621efaf0e670e83f4db39ac872ee6c8e3116"
+  },
+  {
+    "name": "brushes/014_plateaus_talus.png",
+    "sha256": "c58f62743744feddc81835e9cd6518b00c571ab941b97564c91426bcec37d931"
+  },
+  {
+    "name": "brushes/015_plateaus_talus.png",
+    "sha256": "19561c760fa4cc42207eed997572e0ca16008cc21707717fcc9da769cbc7f570"
+  },
+  {
+    "name": "brushes/016_plateaus_talus.png",
+    "sha256": "edb229457403f08f0539a487d809f4320deec7c2ec003f1e606d59a17b63b821"
+  },
+  {
+    "name": "brushes/017_terrace_smooth.png",
+    "sha256": "0f2987f2cef2ac752693c0e5154b6dd5957849e43834f661b71ce85afae64ab6"
+  },
+  {
+    "name": "brushes/018_terrace_smooth.png",
+    "sha256": "560885c869387924440805d906e3ad07f5bb17b56bf1dc62ade3dcf4230bd5c4"
+  },
+  {
+    "name": "brushes/019_terrace_smooth.png",
+    "sha256": "213903d70fe5f82b7e80f9c2e68491686d334918b995541208fdfdf69835054c"
+  },
+  {
+    "name": "brushes/020_terrace_smooth.png",
+    "sha256": "d2595c723accb22247d54c340caba49f4256407313ad873dac098105bbc92791"
+  },
+  {
+    "name": "brushes/badlands_pinnacles.png",
+    "sha256": "c6ac0ba3e5121543048cf4ad5c0668544b81493e84bd187092ba9dac47dfdf69"
+  },
+  {
+    "name": "brushes/badlands_wall.png",
+    "sha256": "d816f479dbd49fce1e655f5ffdd244013c249ffa0da156311cc7e3fc6af48966"
+  },
+  {
+    "name": "brushes/boulder_field.png",
+    "sha256": "4a263d0ff951d015837328fbadaf4c1bd05dd7139d1afb8a330cb1c4d15f4913"
+  },
+  {
+    "name": "brushes/bowl.png",
+    "sha256": "d49720c56785347c2385d6527b87c6f48861addd8b2ff5bd23842c517bc580ea"
+  },
+  {
+    "name": "brushes/brushes.toml",
+    "sha256": "21d4778905d1eb422d292aad859c5c47d6fd29bb07ce40243a8ecc619263c2d9"
+  },
+  {
+    "name": "brushes/cone.png",
+    "sha256": "4815a91dc9f1e927cb291966c413e3e50f4d96eca557f3566788e2596b499c7c"
+  },
+  {
+    "name": "brushes/cotm_cinder_cone.png",
+    "sha256": "954c62e65e33e72943c32e478100474e31c26a9d56c0b826f18531897065e00a"
+  },
+  {
+    "name": "brushes/cotm_lava_rubble.png",
+    "sha256": "c3ddf7257a0034a8d3d1bee4b6534effeb1e7593de332af2cca32a8d0a6ecb01"
+  },
+  {
+    "name": "brushes/crack_branching.png",
+    "sha256": "55b20842aa3fc87fb438c92da207358aabd75bc77f0ad0c04c0c67402e1b08c0"
+  },
+  {
+    "name": "brushes/crack_mudplates.png",
+    "sha256": "ee2b884cf86b72e4093c8cfd1072142e04e40557579016eba0ee2864e1ada297"
+  },
+  {
+    "name": "brushes/dome.png",
+    "sha256": "0fd3e553d32196db38a6490653d35d5513d6a884cb07096fd283db794a43fe04"
+  },
+  {
+    "name": "brushes/gc_river_bend.png",
+    "sha256": "a852a6816bb756fce7e9790d38ac735c3a431612d5dde7b1d2e9c09e80cd864e"
+  },
+  {
+    "name": "brushes/gc_side_canyons.png",
+    "sha256": "1a4121c47abb43836b32f9d62665764fd3521a8fd93b25b62ee91e70d878133f"
+  },
+  {
+    "name": "brushes/ground037_grit.png",
+    "sha256": "9f2ca02c53786178bc2444692d24cd5668a0d358b659513248fb47cb6af771d8"
+  },
+  {
+    "name": "brushes/hard_disc.png",
+    "sha256": "117f9a9a073564cf59be9dcfdfb3b6c365bc304cf0d58086f94f0e6c176c6801"
+  },
+  {
+    "name": "brushes/meteor_crater_pit.png",
+    "sha256": "aa9701d3ea1662eb734dce877491f070eaa64c1eb3e011abd01c91c447e60331"
+  },
+  {
+    "name": "brushes/meteor_crater_ring.png",
+    "sha256": "779ae0ca7f2d494e519a9e0381e2c17909645e5c98e1bc58796b7e5478d5251a"
+  },
+  {
+    "name": "brushes/mono_dome.png",
+    "sha256": "309f7daf0384c7baa6fa1bd90afe71346a3efa11e0c488e2faec6ea0203b90b8"
+  },
+  {
+    "name": "brushes/mono_explosion_crater.png",
+    "sha256": "e3f4d44f9a5afd35728eb3f427478781de7e534b3fe35ae6a8a4226989927dbb"
+  },
+  {
+    "name": "brushes/panum_crater.png",
+    "sha256": "1f1067a18ad3233f96bcff8f7ec37cf623cb01ecdfd9401e5337a615115a06e0"
+  },
+  {
+    "name": "brushes/ridge.png",
+    "sha256": "4f383c0e6fce71f03bbd4eec50e894d1cd7a7c2ac9c13ba9ab1fe8db4cf86407"
+  },
+  {
+    "name": "brushes/ridge_noisy.png",
+    "sha256": "de192d13e647a164281e902559e93c70085e92d880fe22bfdb288b9fa8231f92"
+  },
+  {
+    "name": "brushes/ring.png",
+    "sha256": "9095d4ac7aad05b8506d7cc5079852a35be210272bed64ebd384a90dc1487138"
+  },
+  {
+    "name": "brushes/rock030_cracked_slab.png",
+    "sha256": "443cfc8e6db43545ee18b5db868af6eebc0c1b8f91346418bb3a7393498bd29e"
+  },
+  {
+    "name": "brushes/rock030_rubble.png",
+    "sha256": "0f046df5e3acb4b4b9d89fa5c7b03d814eaef4f888316437dde63251cdc9c760"
+  },
+  {
+    "name": "brushes/rock035_fissure.png",
+    "sha256": "441f77bf933f5d3a11822fe9416771adcac6eaf08d060abbb70699e1285f5c56"
+  },
+  {
+    "name": "brushes/rough_fbm.png",
+    "sha256": "c10b7a8133403ac909157d4028031b19bb58912b65180f082b16912c693e3a78"
+  },
+  {
+    "name": "brushes/saddle.png",
+    "sha256": "165a88b460657c55116c2bed24d45b2d0379118b67d5d07c7e85194725cb18d0"
+  },
+  {
+    "name": "brushes/sand_dunes.png",
+    "sha256": "5456270f51cc0e60095045bc7004d761b78b0bc188e8ef4c2ceae0096829d054"
+  },
+  {
+    "name": "brushes/sand_dunes_field.png",
+    "sha256": "6b10d9128349fdabbab2ebde7875acfc140ad9cec770161e99b5963144f560a8"
+  },
+  {
+    "name": "brushes/scatter_dots.png",
+    "sha256": "e2875193ab64babb5623d2da052936669d10103eb34525afa1a6b94a9fc101a7"
+  },
+  {
+    "name": "brushes/soft.png",
+    "sha256": "3155a22fbf8c5452802b162a74443b578c37a080d4ee8418976afe1dbc7918eb"
+  },
+  {
+    "name": "brushes/sp_crater_apron.png",
+    "sha256": "29e10d2e82a8c36462e42c5cb62e0da3e0febd84646729a5a402114c2ea7e381"
+  },
+  {
+    "name": "brushes/sp_crater_cone.png",
+    "sha256": "eaf9df7e76aac2d41ec19c4a69167d7c01db41ccdb9b1cf271d67d470ca9b698"
+  },
+  {
+    "name": "brushes/splatter_blobs.png",
+    "sha256": "f69841f3f3bb4b5152637860a7fb0139882fced869442daf32e5fa513b2bbd06"
+  },
+  {
+    "name": "brushes/t001_escarpment.png",
+    "sha256": "482aba7b91927259199ed4b7e74de1a7fd1001efa18fd9b05b8dcb57dcc7656b"
+  },
+  {
+    "name": "brushes/t001_gullies.png",
+    "sha256": "bcddd10a6fdf3530b8067ce5ee2ae7c81f1c1e959237a00e23cb51edac79ed1b"
+  },
+  {
+    "name": "brushes/t001_massif.png",
+    "sha256": "34a8306767b638a83484b7bf7719b1a45cec2a40844b0ce31a920014b313407c"
+  },
+  {
+    "name": "brushes/t002_mountain.png",
+    "sha256": "d605c3c03fba2959f2787c0245f8ede9442789bb80d8835cb9f1b6d5c4eebb76"
+  },
+  {
+    "name": "brushes/t002_ridged_slope.png",
+    "sha256": "3d2a686738d2dd1f1b2cb15d950ffc612109197e77e6aed42d773533db5c6f5f"
+  },
+  {
+    "name": "brushes/t002_valley.png",
+    "sha256": "9ad6461d3b981f76a609711419fee243ac92409b0ac53ca0d8561f7db8d30a3c"
+  },
+  {
+    "name": "brushes/t003_cliff.png",
+    "sha256": "8641cbd52ed85af6afc37fc9d02b71dd703bf7875e4b2160381f7865f4984ce5"
+  },
+  {
+    "name": "brushes/t003_mesa.png",
+    "sha256": "54ffda46a3bcec02576d0fe07d7e8c8eaea4b2e560850013a259a7b7e14c3891"
+  },
+  {
+    "name": "brushes/t003_rough.png",
+    "sha256": "8b70880edcccc8b975b07f6d7a8fdc75eca60de5a083af742e2ce06146c1ff69"
+  },
+  {
+    "name": "brushes/t004_drainage.png",
+    "sha256": "4c115522bdb170fc64b3c9440310fe451ba5fd486cfc27cef7c9fc40954e43db"
+  },
+  {
+    "name": "brushes/t004_fan.png",
+    "sha256": "be1dfb1f509ec357d1fc467b47eb60e2efed45bf5aaaf2c2e7db969811bad667"
+  },
+  {
+    "name": "brushes/t004_spur.png",
+    "sha256": "180e87fa3ce8a03cf3a8483554d267987189eda53ab25af81c492c9cf7ff61ed"
+  },
+  {
+    "name": "brushes/t005_crest.png",
+    "sha256": "c23d771b78c59e2fdff1a01d38e2702d0beaa6864d4955fec80c3148f1a2fcfa"
+  },
+  {
+    "name": "brushes/t005_island.png",
+    "sha256": "05575235fe9f26068e54406c29e22d66e1a421b9fb07904d95b46cfd4094077a"
+  },
+  {
+    "name": "brushes/t005_spur.png",
+    "sha256": "4a5e2f606cb7a04d3bd7e0cd8c31a77d4b9d66cec25b2f2cf15020864fd573be"
+  },
+  {
+    "name": "brushes/terrace_steps.png",
+    "sha256": "6ea64e4ad47931d63fb114e776bb45c0691c528fdd138c14c7bc5f97802dfad7"
+  },
+  {
+    "name": "controls.toml",
+    "sha256": "d7ab89dfc9707b87728c66d98fab13cd414aba5fd27cdb2b5c67553611680d35"
+  },
+  {
+    "name": "fonts/CourierPrime-Bold.ttf",
+    "sha256": "ff1f38786c849d1c41fa8e447960abdb2bd75fdfb0cfcdeb524fad65a5af3638"
+  },
+  {
+    "name": "fonts/CourierPrime-Regular.ttf",
+    "sha256": "72f793376f8e2841656bf21d77a5de010f2929bd6956a22ee848ad0c7eb978af"
+  },
+  {
+    "name": "fonts/Cousine-Bold.ttf",
+    "sha256": "17c8a7245156d2253531c9e529474937b09d9f641c5ae7695c5e33f22822eef4"
+  },
+  {
+    "name": "fonts/Cousine-Regular.ttf",
+    "sha256": "1da22250675fc4c42fcf3a9736c44bc0570516105331443b663fd5cfbd1412fe"
+  },
+  {
+    "name": "fonts/NotoSansJP-Regular.otf",
+    "sha256": "dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073"
+  },
+  {
+    "name": "fonts/NotoSansKR-Regular.otf",
+    "sha256": "69975a0ac8472717870aefeab0a4d52739308d90856b9955313b2ad5e0148d68"
+  },
+  {
+    "name": "fonts/NotoSansSC-Regular.otf",
+    "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9"
+  },
+  {
+    "name": "fonts/NotoSansTC-Regular.otf",
+    "sha256": "5bab0cb3c1cf89dde07c4a95a4054b195afbcfe784d69d75c340780712237537"
+  },
+  {
+    "name": "fonts/Roboto-Black.ttf",
+    "sha256": "f5086e3d5cee5de98191817fc917f5138dcbcbd44a1d513062db0ba4dba5b4db"
+  },
+  {
+    "name": "fonts/Roboto-Bold.ttf",
+    "sha256": "24571503140760240924dcd1238f77e7cd0454c0d8b0793990cefa2fad71471f"
+  },
+  {
+    "name": "fonts/Roboto-Medium.ttf",
+    "sha256": "5f4b733aa0214e1610d2870765f9a68b0380b1bfa5a871f0b1eb20e2a86bee59"
+  },
+  {
+    "name": "fonts/Roboto-Regular.ttf",
+    "sha256": "2a4287fab2a5fcccd4276438ef2126bc7d8478cadc5545d228af244045307858"
+  },
+  {
+    "name": "fonts/Roboto3-Bold.ttf",
+    "sha256": "f02bf7a9869c58b9bb61130f55c6b1a489ea85f2ac1de75b3421dcb133bc57f3"
+  },
+  {
+    "name": "fonts/Roboto3-Regular.ttf",
+    "sha256": "867580681a6272f69537e220ae9049f082286daf46c1a4a4d21fa55b2cee89fc"
+  },
+  {
+    "name": "grains.toml",
+    "sha256": "a32ab652faca433fb7bfafaf9bd0bfc3b0a0d6dd691d111cec87116aea619b21"
+  },
+  {
+    "name": "key_layouts.toml",
+    "sha256": "b1f8b562743ffc1b645bad1241471827d3deb243abb68cacb95ef0bee6451e93"
+  },
+  {
+    "name": "lang/bg.toml",
+    "sha256": "1ad52709695af420ca4e2cd918bd5d53358e8b92ed1a418d52d0a5bc0292ffd8"
+  },
+  {
+    "name": "lang/cs.toml",
+    "sha256": "cb6348c2a6b65ff7f384ed47935d1932ee2d4669d51af565e3741567326fe30c"
+  },
+  {
+    "name": "lang/de.toml",
+    "sha256": "8873907aac2d13f9ef923e2df8638ee914ff6c58ca52c34573f473675f2d148f"
+  },
+  {
+    "name": "lang/el.toml",
+    "sha256": "401c16d220c2bde9ec9f532739c35c5133d4d937e7516e1379d79f7c006babfe"
+  },
+  {
+    "name": "lang/es-419.toml",
+    "sha256": "49788e69a27d182ba6927ffa6a2f30521f9e121750b907735dc6b8f3dbc54d4c"
+  },
+  {
+    "name": "lang/es.toml",
+    "sha256": "9848deff474b9a350f8bddf9f8d5a689f1ab74788ed878da1088d78473a1bbc0"
+  },
+  {
+    "name": "lang/fr.toml",
+    "sha256": "a1c7ebe071ef7d0aef7bd922605ec1169169562969fa7954d61fbbba2aaa60aa"
+  },
+  {
+    "name": "lang/hu.toml",
+    "sha256": "20e1c27e9b5aac936d0131dbd983fd217437a4edcf2867e13c457d3617976566"
+  },
+  {
+    "name": "lang/id.toml",
+    "sha256": "8a9cb2f6473dca8324a1b8d5b3f55abff39f82fd2cbdf3b9cd1f4ccd6980f1fe"
+  },
+  {
+    "name": "lang/it.toml",
+    "sha256": "43dbf1f8218b90923ee4ed18cd5828c6c76bbc2d95ef700aa74d93e2f9a6a375"
+  },
+  {
+    "name": "lang/ja.toml",
+    "sha256": "48fc974f90bcd19fe74f5673c310aec86d46d87656d82215c4f9f35815789707"
+  },
+  {
+    "name": "lang/ko.toml",
+    "sha256": "b59871662a00e1546993d1b75e62ede4b7a5d14546cfc8cd9a4b24b5411183e3"
+  },
+  {
+    "name": "lang/ms.toml",
+    "sha256": "143f412f4711f1d1c7766612bbe37c65294038d3cd952d66a2af4a6215f48b6c"
+  },
+  {
+    "name": "lang/nl.toml",
+    "sha256": "6c2bf79c548b1e6af2199973bfc31130d0d437ecaa99941044b697f22f7f77dc"
+  },
+  {
+    "name": "lang/pl.toml",
+    "sha256": "983bb5fd2644ea797697ca8354e185c2ee4844f10f0cf9db14d442f3025364d7"
+  },
+  {
+    "name": "lang/pt-BR.toml",
+    "sha256": "7d829cdcb603a66d8cee12e10459a95a2c8a407e8bd4dfd3581f6afff538bd39"
+  },
+  {
+    "name": "lang/pt.toml",
+    "sha256": "2cddffd37482147849c4b82129466d6576cbf7975dc1fe45ecce3c623744c705"
+  },
+  {
+    "name": "lang/ro.toml",
+    "sha256": "d4153aece7ff3749ddee6ecadacb28b50d5baf363f3a7c942b9f7ee0dd2dee87"
+  },
+  {
+    "name": "lang/ru.toml",
+    "sha256": "187a8a30651643bf5442098cf968b8a55f177530d2ae93d769578da56adfa346"
+  },
+  {
+    "name": "lang/tr.toml",
+    "sha256": "0e0c2a71e470d6490c7a6eeab55aa1b5b2dfdcde20f767182d47d7fe555acd4c"
+  },
+  {
+    "name": "lang/uk.toml",
+    "sha256": "650396608208d973dc4448655e38a99623db12036a45c076124d6cb0cef52c5c"
+  },
+  {
+    "name": "lang/vi.toml",
+    "sha256": "abd49bebd7d5e9ca56fe179f1e7c8e861a06356c3b300744561f84b5eb07c6f6"
+  },
+  {
+    "name": "lang/zh-CN.toml",
+    "sha256": "6912eca0556d64d2e4f425aab07dd941751b8c82e2b49635f8d4ff68a281a01e"
+  },
+  {
+    "name": "lang/zh-TW.toml",
+    "sha256": "5d7d565615d0d111ddb07636a65c9a7d60c799eb9402a9119c9bd78a1148b18a"
+  },
+  {
+    "name": "lashing.toml",
+    "sha256": "aa99aeb67e166be8ce653ba457cf4aea24fdb26b429dece0d354cc6ec451656c"
+  },
+  {
+    "name": "loadout.toml",
+    "sha256": "3ae6cf7eba76034a3848ad0f8c25d0c23ec38bf1b0495b8f15f32cc0481aae5b"
+  },
+  {
+    "name": "look.toml",
+    "sha256": "6de0524c3244f5fc90640aa187472eae3a0968a8d7617bf4c620edc00b04fd98"
+  },
+  {
+    "name": "machines/bale_trailer.toml",
+    "sha256": "9c0007474b4554154eca00e2778cfb79a334d0b654882734b866457ae73d569e"
+  },
+  {
+    "name": "machines/bale_trailer.walk.toml",
+    "sha256": "f80aa3abcc40a1288f6955099ccc42e02f30a6fe7b1477cf6b0a8bb42d142a3f"
+  },
+  {
+    "name": "machines/bandvagn.toml",
+    "sha256": "686020658400d7f3e61a634d73461ac17d8f9a3b479582816ab207bfe99c15f3"
+  },
+  {
+    "name": "machines/bandvagn.walk.toml",
+    "sha256": "47a9d7344c549850ecee14e2be1ed6012e0acfa244aab6d1102a9dfbbf33342b"
+  },
+  {
+    "name": "machines/bandvagn_rig.toml",
+    "sha256": "d8cb4fceeec3aa3130637fe7300d5fa27add77f34aeb2c7115a6100a68234667"
+  },
+  {
+    "name": "machines/binder.coarse",
+    "sha256": "9bbf127b29dde2c932c27b41401b9de7848060d75bc2dd5f74919f5e977ead6a"
+  },
+  {
+    "name": "machines/binder.mesh",
+    "sha256": "5119e42e32ae017d6b81bc4c43f25da067bb2750b78b4e0f13109c17cb1a4ed0"
+  },
+  {
+    "name": "machines/breaker.coarse",
+    "sha256": "9862cd3ff524bfb06c43516ced636e2be6eefea1575d82e3e8b16fa8b81d5875"
+  },
+  {
+    "name": "machines/breaker.mesh",
+    "sha256": "592770e60b34950e61349ab80d4d4ab0847480608e06734bd0ba771a8fc49c50"
+  },
+  {
+    "name": "machines/breaker.toml",
+    "sha256": "80c147ed26260ff8b075a5ba1a7b237720f0e883dc7b7720375b40bd9e629457"
+  },
+  {
+    "name": "machines/compactor.coarse",
+    "sha256": "62933095cc48d8e74fb17fd38268a6edba2fba7e1bcd33e0ba513afafd1f7201"
+  },
+  {
+    "name": "machines/compactor.mesh",
+    "sha256": "95981e4bb4dbc4cb4f2366d6c42d965a3ac7e8e736122f61e270e7836e10a84e"
+  },
+  {
+    "name": "machines/compactor.toml",
+    "sha256": "af6c65ed1126fbb78c16a66e8298eb7aa641f1d567b0f583cca3f078c313256e"
+  },
+  {
+    "name": "machines/dirtbike.coarse",
+    "sha256": "d4c1926bb9ae83d41d74252f722666286d264e7e3d5c4211c9be745d04a2cd10"
+  },
+  {
+    "name": "machines/dirtbike.mesh",
+    "sha256": "60ceff7ee4443e5382928597a9715b28ff0bc471d7091e945e3c838815d21d50"
+  },
+  {
+    "name": "machines/dirtbike.toml",
+    "sha256": "86063f63c119ba28d2ad4a82f3b54804aae4e14c7e05c6d8b5e349fca694bff8"
+  },
+  {
+    "name": "machines/excavator.coarse",
+    "sha256": "5a18e271156f40390eb04d8075763ede1fc7cef16585817e46c00b7c176afeeb"
+  },
+  {
+    "name": "machines/excavator.excavator_bucket.walk.toml",
+    "sha256": "ee7ce8189f168f027605a6b85496bdfaca3d95ce0a6092242612cad9f33da7ee"
+  },
+  {
+    "name": "machines/excavator.mesh",
+    "sha256": "af59fb74758a5e4b4162de3ae8d3a080406f45e66733441ca04cf81ff3cd0a09"
+  },
+  {
+    "name": "machines/excavator.toml",
+    "sha256": "d7f44140758ddee000dee12fd00fc5e91829ace26ad57f57b1d817f0a54072cb"
+  },
+  {
+    "name": "machines/excavator.walk.toml",
+    "sha256": "823f40da506a00ef1b9f95b3b9b040811d06d1fd8554625f283eaad288e414a4"
+  },
+  {
+    "name": "machines/excavator_rig.toml",
+    "sha256": "22c4fcbc945732a79eb7027debbdc448048319b926e79639821e2cf342fbfc3f"
+  },
+  {
+    "name": "machines/feeder.coarse",
+    "sha256": "17b92ea61370bf2be099550a8509110f28c0b24de2b67eb35f7b87e1c4370b4e"
+  },
+  {
+    "name": "machines/feeder.mesh",
+    "sha256": "e11c249f366e6c3bfd4e3364f8bf08298bf21259ae2a930ae16ba053034ee452"
+  },
+  {
+    "name": "machines/feeder.toml",
+    "sha256": "c144498111dfc7e4e21440c257a8e48e2010974b1f4339a76e14088d5930930e"
+  },
+  {
+    "name": "machines/feeder_rig.toml",
+    "sha256": "9d49ebb274edeb526be57e946e7cc627296674bf4a5e88b2c567cfa7916d7e9e"
+  },
+  {
+    "name": "machines/flatrack.toml",
+    "sha256": "41656d95b58cc99355932648538a1cf3edfb66daf4ac10868797cc9d7515a8c7"
+  },
+  {
+    "name": "machines/flatrack.walk.toml",
+    "sha256": "efa10860c66fec7c2e3d033c8f54085e78f2813979bce703b4ee9f93392890bb"
+  },
+  {
+    "name": "machines/forward_station.coarse",
+    "sha256": "107daeef12cc831f68ef49b3fe3ca752bc9b650741c21950fa9e62016732552a"
+  },
+  {
+    "name": "machines/forward_station.mesh",
+    "sha256": "91b5878d7b1b6a8563e3db42d66f16421a3f7e15d6a2dbb595b5572c846f3365"
+  },
+  {
+    "name": "machines/forward_station.toml",
+    "sha256": "3cd0bb8cac1f0a17010a7ca51f55a4fc0114d3b481a6e8434d50f90f9f4e3dda"
+  },
+  {
+    "name": "machines/hauler.coarse",
+    "sha256": "258e21339a047a95d4949ea81014560fd5781e163c894b6a50354a80dccb446e"
+  },
+  {
+    "name": "machines/hauler.mesh",
+    "sha256": "2e728c31cd4937c51c7995eab6530f8c0cb51551c0097a121a7d3b1f8e45c2be"
+  },
+  {
+    "name": "machines/hauler.toml",
+    "sha256": "ce698844d3b82891e6ca62feed6f08ecfdb45dff24f651f88f6e14635f1a086f"
+  },
+  {
+    "name": "machines/hauler.walk.toml",
+    "sha256": "2db8d6ef7ce25f0ed12f3610c750463eefa4ea23db35c7b8f51f4e6c4d783228"
+  },
+  {
+    "name": "machines/hauler_rig.toml",
+    "sha256": "0691670546fdf686318b3329f4b61e86a1ac6b3b05a153bc82b9402d363b18d3"
+  },
+  {
+    "name": "machines/hooklift.coarse",
+    "sha256": "544bb672244a9a05b9ee69a78dead4456fd5395264188ed10db969e7fd432a8c"
+  },
+  {
+    "name": "machines/hooklift.mesh",
+    "sha256": "fdb37dfe9c5b950e333db643f7c2fe7e9cd9a6717411e60e5489ded7977d2e15"
+  },
+  {
+    "name": "machines/hooklift.toml",
+    "sha256": "6f2470cab5f225d974ccb89183c1d8beb4492d0791c6ddaef4965fa7383b8c59"
+  },
+  {
+    "name": "machines/hooklift.walk.toml",
+    "sha256": "5f9ae338f9862d4bd290c17052ff6b2e6a6bb442fc6a7346a0d08f9a678b1b54"
+  },
+  {
+    "name": "machines/large_loader.bucket.walk.toml",
+    "sha256": "7b16c4497687d1fe0b748e7060c4b4c276657e4921f661175ebfbfd0a2637783"
+  },
+  {
+    "name": "machines/large_loader.coarse",
+    "sha256": "722ee17d1b24dea37288b0ce4a4cbba82af72250f037b9a4cbd8e896416a66c1"
+  },
+  {
+    "name": "machines/large_loader.mesh",
+    "sha256": "9afd76d608250da0accc4aa19b03be423f6480a686b8055c91ea99f44d5aab8d"
+  },
+  {
+    "name": "machines/large_loader.toml",
+    "sha256": "815e3f6ff38742f8e756aa3f16039f8176d65cce59c1586b7da7cace357dd78c"
+  },
+  {
+    "name": "machines/large_loader.walk.toml",
+    "sha256": "3fa1aaaef1c1460d1ce38c7ca20a0cef6a9701fb650d63b53a75737fc4f5fa54"
+  },
+  {
+    "name": "machines/loader_planing_bucket.coarse",
+    "sha256": "1f91b8ab3d5df530dd3d7244c39dfa5c05126e8026634a24000aa7689d8ba748"
+  },
+  {
+    "name": "machines/loader_planing_bucket.mesh",
+    "sha256": "1b5a0f19eeacf1b52a70df7659df816cb01d5a5f882f600812fd965658cfff65"
+  },
+  {
+    "name": "machines/loader_planing_bucket.toml",
+    "sha256": "74e5018aad23f21ef2cc68ed4673ed3f3d566ba990f37a5e4d059c24a5da97ba"
+  },
+  {
+    "name": "machines/loader_rock_bucket.coarse",
+    "sha256": "a7337e7bef547f1bdcee527585b31575a8df91aea135701061e4933da7384d22"
+  },
+  {
+    "name": "machines/loader_rock_bucket.mesh",
+    "sha256": "8b9816b3197ba7c7524502afce7c515b984e8ad920a5cdc996d4d63760842a74"
+  },
+  {
+    "name": "machines/loader_rock_bucket.toml",
+    "sha256": "e999197c8be884f0f25fc9d3a3b8947d3cdd359db053350f1c751338b707f3e8"
+  },
+  {
+    "name": "machines/medium_loader.bucket.walk.toml",
+    "sha256": "181ea229fce6047189307bfb8f86e8cbdb84507d6d9d62d2e6a4ae15fcf56c98"
+  },
+  {
+    "name": "machines/medium_loader.flipper.walk.toml",
+    "sha256": "4dbba2c528dcef9ba7b86f321fff46dd60dfdbb650288381223fba058fc18233"
+  },
+  {
+    "name": "machines/medium_loader.forks.walk.toml",
+    "sha256": "40f09e649c014a8f60d6cd6a5d78e449c4d90eab240b088ed5da472cd863373b"
+  },
+  {
+    "name": "machines/medium_loader.plow.walk.toml",
+    "sha256": "86b5501a83bfcb677100bc457b6e2dddbe9fa0134c951916d943b66958475183"
+  },
+  {
+    "name": "machines/medium_loader.toml",
+    "sha256": "e1475b541a17a938797c4084eef13a0ddd374044d050a68820fcecb6f6e42e1d"
+  },
+  {
+    "name": "machines/medium_loader.walk.toml",
+    "sha256": "709435d4f84897fe66d112414d4319fce77e32f592d1bad9ef4f92cfbacb628d"
+  },
+  {
+    "name": "machines/pipe.toml",
+    "sha256": "6e68d6610acc8fdede253688de9222e1d0651243264bd83600910240352b4264"
+  },
+  {
+    "name": "machines/planing_bucket.coarse",
+    "sha256": "8a6a5f3e3d7cb853bace013ec5f49f7d23bb69dac71858cb7a4910e86aa38afd"
+  },
+  {
+    "name": "machines/planing_bucket.mesh",
+    "sha256": "09d42d8170a6e13dbfd523514fe511eee3826e0f4adabded991fe7f8910e71f3"
+  },
+  {
+    "name": "machines/planing_bucket.toml",
+    "sha256": "1b43f77b356186692b97dfec8f8e206cdc1f061e6065d3b90e1a96ef276eaefa"
+  },
+  {
+    "name": "machines/rock_bucket.coarse",
+    "sha256": "db74192a3a7c860322b0398fdb73a1c155318670745c64c26bfa3b6ed335d125"
+  },
+  {
+    "name": "machines/rock_bucket.mesh",
+    "sha256": "1f2155414ba92d6f992fb0bdf8f56dca7add0ef9f8051f2361609e736829f27d"
+  },
+  {
+    "name": "machines/rock_bucket.toml",
+    "sha256": "0051d89c378cba1a94130b552c39e173a65f380f51b344fda4b8ddffb49c7e69"
+  },
+  {
+    "name": "machines/rock_claw.coarse",
+    "sha256": "79e0b46fad06f463b956a1252dae038d402ee58bd3b03dcc70315a906bef4822"
+  },
+  {
+    "name": "machines/rock_claw.mesh",
+    "sha256": "fc55e943aa9995b68ede0b83d81529d3ab162087032874595f551609bccc02e4"
+  },
+  {
+    "name": "machines/rock_claw.toml",
+    "sha256": "523a8a994b776e7372c665f3517d22ef247318ac56eeca6f8182145973429634"
+  },
+  {
+    "name": "machines/screener.coarse",
+    "sha256": "e05c02452855d71d4fb90dd0a186adb47a45e4adc7d0843f1e4a1af4437bb4fb"
+  },
+  {
+    "name": "machines/screener.mesh",
+    "sha256": "b8b4746dfa88c418fb09f73259ca8152d42800d3372ec22de5516d570c883d7e"
+  },
+  {
+    "name": "machines/screener.toml",
+    "sha256": "549dd155f4f008fdb4bada6fac4279f86c946f3f32ee0364dc7815876d7188c8"
+  },
+  {
+    "name": "machines/screener_rig.toml",
+    "sha256": "a752ecb8ec32c32b0b9b4245413c0e619c0cb7db22889d9c5420953fff8c1dc7"
+  },
+  {
+    "name": "machines/snowmobile.toml",
+    "sha256": "8233793ea075a836b4205a7c238c18d216e47386341d269f5bc9beb3a76531b2"
+  },
+  {
+    "name": "machines/tiltrotator.coarse",
+    "sha256": "16c92d73959c9cb009370aa8bec141e5b8710a4edb561b31eb3e4b7f7f3e19b0"
+  },
+  {
+    "name": "machines/tiltrotator.mesh",
+    "sha256": "7cbb836ad0c4a0047907fd3537258016e9702212672a8ea0ec4360d276c55237"
+  },
+  {
+    "name": "machines/tipper.coarse",
+    "sha256": "63a6eedc34e01581afb80c4dac1959cee3b89516938ba18cbcd68e81a5ead7c9"
+  },
+  {
+    "name": "machines/tipper.mesh",
+    "sha256": "6ef7061f4030ccb0bca76d23f4f1850b71feceae17fb0b67c4bc7219671c02aa"
+  },
+  {
+    "name": "machines/tipper.toml",
+    "sha256": "1c3eaf7f326a81a22989282dae651601a4ec5595423ac0c18244bd818f289986"
+  },
+  {
+    "name": "machines/tipper.walk.toml",
+    "sha256": "3c693270f00436171e388ee2c2d2ec39d2554d634ca90ae80630495e7621a5b1"
+  },
+  {
+    "name": "machines/tipping_trailer.toml",
+    "sha256": "7bf5158695802c7567084ac9a242307984064bc3a1a1ad16fbe59d1b08acef3b"
+  },
+  {
+    "name": "machines/tipping_trailer.walk.toml",
+    "sha256": "291cb656d7d2250a8465917067fe93ef45694e680f119bf7b99dbbd46d9edc31"
+  },
+  {
+    "name": "machines/tow_eye.coarse",
+    "sha256": "99f019553ff22e03b45029d6db1268ddd6f6637a7dd2ae5306e4b7c4a6aaa47a"
+  },
+  {
+    "name": "machines/tow_eye.mesh",
+    "sha256": "23f03ec5d45e3f19f22ebba23d8a335feec2b5b82b49c30afd57fd6d5e2fe6fe"
+  },
+  {
+    "name": "machines/trailers.toml",
+    "sha256": "ab04e38bc7beeb8c04d87f84e261e20138d04c4c81897b298750e0c82c743709"
+  },
+  {
+    "name": "machines/truck.coarse",
+    "sha256": "a88c3305bf87e358cead2fa839cb1cc074faa3e1cee7d3c207fc5ae6c6bc74bc"
+  },
+  {
+    "name": "machines/truck.mesh",
+    "sha256": "0b133265e9cc2d9f7baa69ffdae101ff4c1404c649fc9006b19ed5d1d30a84bc"
+  },
+  {
+    "name": "machines/truck.toml",
+    "sha256": "4191edb950c3a06b25ceae077161fd3294b663c81f16499c0874b8bd21e2eceb"
+  },
+  {
+    "name": "machines/truck.walk.toml",
+    "sha256": "faed2fbf180c2add6ad2e2182fdeeb691462214c30ce40d711fad093c7cdf904"
+  },
+  {
+    "name": "machines/wheeled_crusher.coarse",
+    "sha256": "6c4d788c2250bc4e6612561f32e56985abd32a0dc01e6254a50555a106fc1fdb"
+  },
+  {
+    "name": "machines/wheeled_crusher.mesh",
+    "sha256": "559022b6276e347a54ec0bcc6dc3b1cee9c2359326e29c1fcd5c7745ead32bf1"
+  },
+  {
+    "name": "machines/wheeled_crusher.toml",
+    "sha256": "f072336eccb92517ac3eb24f4b686d8cf1fe4def02bcc7e465282267051daebe"
+  },
+  {
+    "name": "machines/wheeled_crusher.walk.toml",
+    "sha256": "0711df256626a09f2bdaa5a050837a5995c9f78552c591b6e6c89024cdf137f4"
+  },
+  {
+    "name": "machines/wheeled_crusher_rig.toml",
+    "sha256": "7557297e753167992fec03398620b26184650cc2a9ae3dd754f992048270e177"
+  },
+  {
+    "name": "machines/winch.coarse",
+    "sha256": "d9708504f955db943feb9f895e80bc1285b24ccf0ebbe331fc7a84927a245535"
+  },
+  {
+    "name": "machines/winch.mesh",
+    "sha256": "ec2457b1b0dedcb915ca078fe7fb3e69efceca744d5dfbf3630253fb24dce82e"
+  },
+  {
+    "name": "materials/materials.toml",
+    "sha256": "86a5aafc32281f201f1b1b9712b5220ebc11b915aaef33b346c499cd6806e8ab"
+  },
+  {
+    "name": "menu.toml",
+    "sha256": "8dfbd19f56e34d2dc8a83bdcedfa9c37b412ae8b8f613f83be6e2222710b3796"
+  },
+  {
+    "name": "net.toml",
+    "sha256": "ccf5070e271583ab8f3fe609b4a9e1765d5a9919dacd528575a8e656a2c9ea64"
+  },
+  {
+    "name": "pad_layouts.toml",
+    "sha256": "34e1ad2f7c083216e3a5ed7e8e4ca5c0b2aef08bc150b6f54ed93a5e286a870c"
+  },
+  {
+    "name": "paints.toml",
+    "sha256": "19747ec7f9ab12d9b85e7777072ece47b1efca009e066c7ff1fa1b30ac68465f"
+  },
+  {
+    "name": "props.toml",
+    "sha256": "e1d50668352c408219605fcd97fc6b565a76a80870df8428dc44fc4a2eca5349"
+  },
+  {
+    "name": "props/bore_hole.mesh",
+    "sha256": "ee1688ff652fde87f8dbe05c21dc78bbbdb5afe127d9e7da7a7f1c6700c801ee"
+  },
+  {
+    "name": "props/dynamite.mesh",
+    "sha256": "8c81a910932c62006e04097832e814fe54a89992d8ac14019b6f80dcf8c03dae"
+  },
+  {
+    "name": "props/photo_camera.mesh",
+    "sha256": "8e451cfb99697445f0772b1d17a626fb221a3b107fdbfe7d99bee1a6830471dc"
+  },
+  {
+    "name": "props/pipes.mesh",
+    "sha256": "97d79fdce695a18affa3fe1956ce2c4fb1d50063aa1d2dd3a77c9f374f090ea9"
+  },
+  {
+    "name": "props/rail.mesh",
+    "sha256": "26f0a7a9abc7ad86a41a274e58a73ec3b5ac167a4c2db067cf5f56c540cf22a8"
+  },
+  {
+    "name": "props/remote.mesh",
+    "sha256": "6ef8ac3f0a7583b8317131b03d047a108735947af7ad56d16db29328d1f2dd68"
+  },
+  {
+    "name": "props/rock_anchor.mesh",
+    "sha256": "216f43ea317dc7ff28866ba7f20086cd5005ddf5bbba14d72a672fac9ac00ed5"
+  },
+  {
+    "name": "props/rock_drill.mesh",
+    "sha256": "d3f568ade3fadb4e3cb718eedc930ce20946d04ff029adaa48b21e01bfe6620b"
+  },
+  {
+    "name": "props/spray_can.mesh",
+    "sha256": "b1d64b5ad8ac9491e41b92bacd45cc781776b5a022aecbdc0ef16b2672365915"
+  },
+  {
+    "name": "props/thermos.mesh",
+    "sha256": "54f9d4109c38d427af327fb0da6aa8972df9462781b6561c185bb58a0a76e254"
+  },
+  {
+    "name": "props/winch_remote.mesh",
+    "sha256": "132e08dde563598d9c28c24a6c875b5ed7aaeaedff13b2e7e5d0a50d91e52286"
+  },
+  {
+    "name": "race.toml",
+    "sha256": "bde89695c86a57f0ac4b20af77d03c061a1b28355bd6145c19fd5f5d3c34ecfa"
+  },
+  {
+    "name": "roads.toml",
+    "sha256": "563404e05a0a00419decc02fa2975c6ec18c3d23c847ec123e3d5643ec70db75"
+  },
+  {
+    "name": "rock.toml",
+    "sha256": "47b126e16a136ca584a72559fe89c088ae3cfa8607bd0948ec18241d3381da1d"
+  },
+  {
+    "name": "ship.toml",
+    "sha256": "35b291c16c9a5fbc26072455666098ea4abb8555ae020f2c2c5193b4e67b3471"
+  },
+  {
+    "name": "shop.toml",
+    "sha256": "15e558463c18e39723264b3b6c4589a576541f5e446a7f97996e5d6f34a06c31"
+  },
+  {
+    "name": "sites/flower_hill.versions.toml",
+    "sha256": "023aa97705f1451456830b6acc945989d1a9c2d1fff491bf583d9ddf39d20303"
+  },
+  {
+    "name": "sites/flower_hill/flower_hill.toml",
+    "sha256": "63b759c6aaa8d5b14dcbe9fa5b32e62b094438e786b723c165986d28653ea96d"
+  },
+  {
+    "name": "sites/flower_hill/versions/550cfe12e06bf614/flower_hill.toml",
+    "sha256": "63b759c6aaa8d5b14dcbe9fa5b32e62b094438e786b723c165986d28653ea96d"
+  },
+  {
+    "name": "sites/valley.versions.toml",
+    "sha256": "655d91f8d49c0cd2dcf5f4c2b02f3e6ccab381cd05bd4b3436f96efe8bc0309f"
+  },
+  {
+    "name": "sites/valley/valley.20261125-015044.imprint",
+    "sha256": "129adcf155a3ce11111c84d40b5b3242e5fd0561cc9ff13b525770e516774446"
+  },
+  {
+    "name": "sites/valley/valley.20261125-234832.imprint",
+    "sha256": "11f048e783f341ec5f1abba353987f4383561cfc18641ef6e7636e241c01ed3f"
+  },
+  {
+    "name": "sites/valley/valley.20261125-235315.imprint",
+    "sha256": "c4130d23cb0c76e652b65537e0af143c7bb0ab0e6f518793ba3d0ee46203d38e"
+  },
+  {
+    "name": "sites/valley/valley.20261126-000928.imprint",
+    "sha256": "193cec4e21b5864036910b85d8ff12676b787d63a2c952aecf430977bc827399"
+  },
+  {
+    "name": "sites/valley/valley.20261126-213401.imprint",
+    "sha256": "502857923ded9bcb8960e91ab93b5ee5314637e486e95772183fae75590fabb4"
+  },
+  {
+    "name": "sites/valley/valley.20261126-213714.imprint",
+    "sha256": "a8a76df01f6e1c98c45493ee7d2645d01f50f7847aabc6fbaa59e5c48ed5b2fa"
+  },
+  {
+    "name": "sites/valley/valley.20261126-214621.imprint",
+    "sha256": "d21ad92bfc12e1d682aa700eb70fe2782e7252854b111f4e20672b266f528d1c"
+  },
+  {
+    "name": "sites/valley/valley.20261126-221157.imprint",
+    "sha256": "b035b7a1a71ad674ebc3dc97d56fc23cdc4ebcaf60911997242ae8fb2668c192"
+  },
+  {
+    "name": "sites/valley/valley.20261126-222637.imprint",
+    "sha256": "5698e389a39c6a877b96c8b037b2ee8aa0f92b8a64ad521c21f714b40fd66cd3"
+  },
+  {
+    "name": "sites/valley/valley.20261126-224421.imprint",
+    "sha256": "61308d77808e985c0b076f2d00ba3fcb868648e702cbd13643e2fd687ae34575"
+  },
+  {
+    "name": "sites/valley/valley.20261127-000035.imprint",
+    "sha256": "dd09a44360d6bda33c16456391fbb307540077e173f47c03190570cf7ab81152"
+  },
+  {
+    "name": "sites/valley/valley.toml",
+    "sha256": "1d2f7450f5ad189d72bb7f50fedf28011d2727456cdc12e9d31d9151326c870f"
+  },
+  {
+    "name": "sites/valley/valley.water",
+    "sha256": "e740dea72d643bdb2a6dca9c1dad6b4c09e659489d5a2430027c6a888316fe3a"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261125-015044.imprint",
+    "sha256": "129adcf155a3ce11111c84d40b5b3242e5fd0561cc9ff13b525770e516774446"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261125-234832.imprint",
+    "sha256": "11f048e783f341ec5f1abba353987f4383561cfc18641ef6e7636e241c01ed3f"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261125-235315.imprint",
+    "sha256": "c4130d23cb0c76e652b65537e0af143c7bb0ab0e6f518793ba3d0ee46203d38e"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-000928.imprint",
+    "sha256": "193cec4e21b5864036910b85d8ff12676b787d63a2c952aecf430977bc827399"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-213401.imprint",
+    "sha256": "502857923ded9bcb8960e91ab93b5ee5314637e486e95772183fae75590fabb4"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-213714.imprint",
+    "sha256": "a8a76df01f6e1c98c45493ee7d2645d01f50f7847aabc6fbaa59e5c48ed5b2fa"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-214621.imprint",
+    "sha256": "d21ad92bfc12e1d682aa700eb70fe2782e7252854b111f4e20672b266f528d1c"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-221157.imprint",
+    "sha256": "b035b7a1a71ad674ebc3dc97d56fc23cdc4ebcaf60911997242ae8fb2668c192"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-222637.imprint",
+    "sha256": "5698e389a39c6a877b96c8b037b2ee8aa0f92b8a64ad521c21f714b40fd66cd3"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261126-224421.imprint",
+    "sha256": "61308d77808e985c0b076f2d00ba3fcb868648e702cbd13643e2fd687ae34575"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.20261127-000035.imprint",
+    "sha256": "dd09a44360d6bda33c16456391fbb307540077e173f47c03190570cf7ab81152"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.toml",
+    "sha256": "bae57973019a83bb24403847e6aee00a07ebb4d192ec0be28b553b79575d6f1b"
+  },
+  {
+    "name": "sites/valley/versions/9f2e3fcc858b8b00/valley.water",
+    "sha256": "3c95f0f74e493d1cb4cb68a65140c4ab306e3abecbf72e10256d85569c82a27d"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261125-015044.imprint",
+    "sha256": "129adcf155a3ce11111c84d40b5b3242e5fd0561cc9ff13b525770e516774446"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261125-234832.imprint",
+    "sha256": "11f048e783f341ec5f1abba353987f4383561cfc18641ef6e7636e241c01ed3f"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261125-235315.imprint",
+    "sha256": "c4130d23cb0c76e652b65537e0af143c7bb0ab0e6f518793ba3d0ee46203d38e"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-000928.imprint",
+    "sha256": "193cec4e21b5864036910b85d8ff12676b787d63a2c952aecf430977bc827399"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-213401.imprint",
+    "sha256": "502857923ded9bcb8960e91ab93b5ee5314637e486e95772183fae75590fabb4"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-213714.imprint",
+    "sha256": "a8a76df01f6e1c98c45493ee7d2645d01f50f7847aabc6fbaa59e5c48ed5b2fa"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-214621.imprint",
+    "sha256": "d21ad92bfc12e1d682aa700eb70fe2782e7252854b111f4e20672b266f528d1c"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-221157.imprint",
+    "sha256": "b035b7a1a71ad674ebc3dc97d56fc23cdc4ebcaf60911997242ae8fb2668c192"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-222637.imprint",
+    "sha256": "5698e389a39c6a877b96c8b037b2ee8aa0f92b8a64ad521c21f714b40fd66cd3"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261126-224421.imprint",
+    "sha256": "61308d77808e985c0b076f2d00ba3fcb868648e702cbd13643e2fd687ae34575"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.20261127-000035.imprint",
+    "sha256": "dd09a44360d6bda33c16456391fbb307540077e173f47c03190570cf7ab81152"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.toml",
+    "sha256": "331153a990ee8da9a67fb3cd51abf196d72576f12216e04caa1093cc27c62e5e"
+  },
+  {
+    "name": "sites/valley/versions/a2e745e5242e69dd/valley.water",
+    "sha256": "efc58342547ee4f949e7e83181d59aac9d7254899cfb1c60dc225d48bf4547f5"
+  },
+  {
+    "name": "sounds/ambience_forest.wav",
+    "sha256": "0fad1dc7c35e9c4ff96f8ef8abfb12c8277c8285ff9188f1de55873f690e1102"
+  },
+  {
+    "name": "sounds/ambience_winter.wav",
+    "sha256": "2f091352f29587fba053db9fbce45a476d7a06f1b42c01da41e0305db0e63800"
+  },
+  {
+    "name": "sounds/asphalt_1.wav",
+    "sha256": "0632d7d9e9a6335b9ab6aee6f294b4b183b25012154acf96860ff23f047e9255"
+  },
+  {
+    "name": "sounds/asphalt_2.wav",
+    "sha256": "10145d34a681015e43eabfc57bb78b6e632c933af9857803c7b05eb105532c90"
+  },
+  {
+    "name": "sounds/asphalt_3.wav",
+    "sha256": "4a08fb0467b8f4d562b6a89909cc62d4001e07fd8c7d543a1f4e88ec1e3596d4"
+  },
+  {
+    "name": "sounds/asphalt_4.wav",
+    "sha256": "f7c6006a98875b081c266e413b6c2fc5f59e44ebd4f7c8dca7dd252f6556948e"
+  },
+  {
+    "name": "sounds/bandvagn_gravel.wav",
+    "sha256": "3942b70054e7ff2572228bb25e0cd31f49e1b5196d12d9a2eb307b037d9e34df"
+  },
+  {
+    "name": "sounds/bandvagn_start.wav",
+    "sha256": "b06ca0f2d126ed21fb539c89cb9ab30016361374986d00880c044bdddc4168ec"
+  },
+  {
+    "name": "sounds/bed_klonk.wav",
+    "sha256": "8418ea0f2b773e8f941f7efe5e0b0655c4dcbf95de32f5a9a239ea66a4b616c6"
+  },
+  {
+    "name": "sounds/bike_landing_1.wav",
+    "sha256": "d14439487bb36bdd0d5707df7ac6b7641f0af3476129053faad395ab84b694b3"
+  },
+  {
+    "name": "sounds/bike_landing_2.wav",
+    "sha256": "a9d66a1ff86ed3da9d9a63a49524c33819e37621944b2a858db600b5ef0cb342"
+  },
+  {
+    "name": "sounds/blasting_1.wav",
+    "sha256": "ad41370a777fbed2a21e83d3e69d01cc7557598700fb8ab06796ba8bfc779d6d"
+  },
+  {
+    "name": "sounds/blasting_3.wav",
+    "sha256": "8a3320c1af94f203bdb8eff988015c37474100240d2aa8f0c1e4ec10500d8092"
+  },
+  {
+    "name": "sounds/broadleaf_thud_1.wav",
+    "sha256": "1a1ec721077de4227c325dee16c58c4627ec20e83671690ba8e5b3617ce68238"
+  },
+  {
+    "name": "sounds/bucket_clonking_1.wav",
+    "sha256": "70bc316591e7dd21fc1887f81b985c399e69c8fac8f4abfe9ad74673bb9bff66"
+  },
+  {
+    "name": "sounds/bucket_clonking_2.wav",
+    "sha256": "26400dd9cdac996de47816f6ee5190496fad91277b5fc490d99b44f9364f9a06"
+  },
+  {
+    "name": "sounds/bucket_clonking_3.wav",
+    "sha256": "584ac1e4ceef486057688aa6e809a9b9bd8cfb3964f47849efa21d6d3b702360"
+  },
+  {
+    "name": "sounds/bucket_clonking_4.wav",
+    "sha256": "6ea8f390c831fb1909a70c25e04d0cbd6913279fe62ae1ae2e9ef76987b6c0c2"
+  },
+  {
+    "name": "sounds/bucket_clonking_5.wav",
+    "sha256": "8738f28c96ce9fe0946984d2db88ae1f810a238f85cbdf091aca6397c2f704d8"
+  },
+  {
+    "name": "sounds/bucket_clonking_6.wav",
+    "sha256": "9ce9cbd09eb2e9a21e4c7a60b6d303a8a28154c5c0d0ff907147f9997aa64b68"
+  },
+  {
+    "name": "sounds/bucket_slam_1.wav",
+    "sha256": "780f7e4c1468f99b67eac572c4232e5055e31395975342bb620dbb4a378ce768"
+  },
+  {
+    "name": "sounds/bucket_slam_2.wav",
+    "sha256": "407c407d0d5a8bb7071ef6f9a04fc724b7c76058c7ebd17a06063e4f818d640f"
+  },
+  {
+    "name": "sounds/bucket_slam_3.wav",
+    "sha256": "854d78406b82343ed23e29398896f61eecf5332510516722641517143c0040f3"
+  },
+  {
+    "name": "sounds/bucket_wiggle_1.wav",
+    "sha256": "3b4b412102d03374874bda32c0b0213772732ee9bac8cb816c9beb0a0802fc42"
+  },
+  {
+    "name": "sounds/bucket_wiggle_2.wav",
+    "sha256": "6e87a397b77c2de83fdfb39c003aa72430f9ff9be46617d7732506b1c05ec9a3"
+  },
+  {
+    "name": "sounds/bucket_wiggle_3.wav",
+    "sha256": "f215129286b3877c3976678632612d92e44aeddbdfc2b408e2ff55027f193d32"
+  },
+  {
+    "name": "sounds/bucket_wiggle_4.wav",
+    "sha256": "455cdba254de84f24d412c50be21472ac85e4c06ddd7762f2850f9530c27bd49"
+  },
+  {
+    "name": "sounds/chain_1.wav",
+    "sha256": "b79e79233b742483644e6b10316460fc835614bd35f169873c2a539523261c11"
+  },
+  {
+    "name": "sounds/chain_2.wav",
+    "sha256": "351419348056ff46899d7683ea4b0eca06aff8dc9ec48c9fa1c760c2553f2644"
+  },
+  {
+    "name": "sounds/chain_3.wav",
+    "sha256": "1ea28b3d89d64310487bc460b6aa25248bffec913875d3ef184ddc230c62b052"
+  },
+  {
+    "name": "sounds/chain_4.wav",
+    "sha256": "18a46a5ca45e3ad3680598f66e2697fc08e6d094044201f44a7d1ebf7ab850ea"
+  },
+  {
+    "name": "sounds/chain_rustle_1.wav",
+    "sha256": "d3d6b05a45c6529002eaa760f1bdf492c5f3bdce033d2444ae882d192ab3ad7c"
+  },
+  {
+    "name": "sounds/chain_rustle_2.wav",
+    "sha256": "ed5f259ce1b331e8ff28be8652036035394af24e87234655e4e50dac249ea512"
+  },
+  {
+    "name": "sounds/click.wav",
+    "sha256": "bc4a6a1b778a7dbabf96765f718024b263b27a1edb0d3d140a0660e54c9fdd4b"
+  },
+  {
+    "name": "sounds/conveyor_running.wav",
+    "sha256": "421936a90b12f3eca5214517ce222f08ace47036be449922f3a748588397a8c6"
+  },
+  {
+    "name": "sounds/crash_dirt_1.wav",
+    "sha256": "412dd485c648f6fc2406917c7f651c93dfd8b0467694c20748170f433f2a872d"
+  },
+  {
+    "name": "sounds/crash_dirt_2.wav",
+    "sha256": "19c50549dc19ad8b821d1101e7ab7a030725c6fe6a7aeeb8bde56fa8d3e0b922"
+  },
+  {
+    "name": "sounds/crash_dirt_3.wav",
+    "sha256": "37595b27bedc3e9f9dd6ea9a685d044b020f126cb7657fe6e4ff905e7130cd37"
+  },
+  {
+    "name": "sounds/crash_gravel_1.wav",
+    "sha256": "03623880b72f8f4b460fe2f7d455c6ff8851c8a6978e2740cdca8c86f10e966f"
+  },
+  {
+    "name": "sounds/crash_gravel_2.wav",
+    "sha256": "c64b9a6b69703f7a2376f02ea8781df5a085e5e64a2be8b820fa6d37952a1073"
+  },
+  {
+    "name": "sounds/delivery.wav",
+    "sha256": "9b38e0644f2f2010b38ffd39aefaddc69419167f804aeb857058efe925162b50"
+  },
+  {
+    "name": "sounds/detonator_click.wav",
+    "sha256": "13483c118fe966ccaab6bc53e5888b4be79bc8ce5faf2853eb633b46661a89cd"
+  },
+  {
+    "name": "sounds/dirt_1.wav",
+    "sha256": "9b28a06abaf639338a67511f9a59709c783d6826a7b26b092cc35d3ccce9e661"
+  },
+  {
+    "name": "sounds/dirt_2.wav",
+    "sha256": "8b0a35db358a9379f876cfde34c3b13d84091ab5f2b0e3984de9cbd07e10bcb1"
+  },
+  {
+    "name": "sounds/dirt_3.wav",
+    "sha256": "a6671099b3e7cb26c504bbf0a0bb006afbc91f72de61dc42a3e99d5e7f32ac2a"
+  },
+  {
+    "name": "sounds/dirt_4.wav",
+    "sha256": "69b092a52d1f3a65c7deb5469044c22a4ba6825cc6b48967be7696785f18fc63"
+  },
+  {
+    "name": "sounds/dirt_water_1.wav",
+    "sha256": "8bd118f8d6ac1e84a727f27191cc822f70fc4231b35b4a7348597a5dcfcc27ae"
+  },
+  {
+    "name": "sounds/dirt_water_2.wav",
+    "sha256": "70fa97fa7deb041700f5d28d31bd669ceaad6811ca570925d4494dd49bb609a5"
+  },
+  {
+    "name": "sounds/dirt_water_3.wav",
+    "sha256": "20bc17d7f6e84db921548c267526e5511315dfc6401f400cf8e62c62589cecd9"
+  },
+  {
+    "name": "sounds/dirtbike_brake_dirt.wav",
+    "sha256": "2f99058beacad3c26c6044d278ae36327b36471a03fe3e307d17d731a4cb5857"
+  },
+  {
+    "name": "sounds/dirtbike_brake_gravel.wav",
+    "sha256": "d4af3cf8fe0a84a1dbaa0a23804714cc85338596a4723d51b33464dbe02b4d36"
+  },
+  {
+    "name": "sounds/dirtbike_crash_1.wav",
+    "sha256": "d544567e7d1ae168d1abecdbd7288b9bf9c9e9e46d6da58c496e03d3b19b3d80"
+  },
+  {
+    "name": "sounds/dirtbike_crash_2.wav",
+    "sha256": "805c2da2c24f36841235d25006e157f86e1fada610617ffa817d075bf65ef079"
+  },
+  {
+    "name": "sounds/dirtbike_crash_3.wav",
+    "sha256": "ba33fc7b911c6236c66e7ec07d7d1dc70c26b54bf89cdf8b664db7089ff90658"
+  },
+  {
+    "name": "sounds/dirtbike_start.wav",
+    "sha256": "c60b061619a01b9b011a639bc0ffcf549dd2c254063bb640744a6a22c3c22b3d"
+  },
+  {
+    "name": "sounds/dirttown_theme.wav",
+    "sha256": "9fb0f1fabd10c5729e634cb13ac03151e78eaf8c255ca72af4971e48f9bfd35f"
+  },
+  {
+    "name": "sounds/dozer_klonk_1.wav",
+    "sha256": "2750ce27a50ef5e04f1a5b106de2174147a86f67a66a731b2d118963df1f6653"
+  },
+  {
+    "name": "sounds/dozer_klonk_2.wav",
+    "sha256": "6faa859d9be64a46895f48a6070027e2793b7d0fb138b9b1ff5bb404a863fb74"
+  },
+  {
+    "name": "sounds/dozer_klonk_3.wav",
+    "sha256": "05c1b0aad8bb59323f4979a2f26a043adf7bcb02ce3cee133b022602b78629ac"
+  },
+  {
+    "name": "sounds/dozer_klonk_4.wav",
+    "sha256": "93e03c6e3915dcb27a769af0f870754778a1d2d765cceb80640e9b5680f81a45"
+  },
+  {
+    "name": "sounds/dozer_klonk_5.wav",
+    "sha256": "451e2648e8d4e543fa0c05ea36970fbc2ea48fe05f9f331594481e04f39c2303"
+  },
+  {
+    "name": "sounds/dozer_klonk_6.wav",
+    "sha256": "41fe0c7fe7594c808cc809dd9089da8e2e32096876b8b1ce25a0f76a4320ec9f"
+  },
+  {
+    "name": "sounds/dozer_klonk_7.wav",
+    "sha256": "e0a2a6351165678d565a510d942549501b3d4af197139de3fd8f295fec331096"
+  },
+  {
+    "name": "sounds/dozer_start.wav",
+    "sha256": "0f9b1db0ed54ee75d126ef95670d64f2edad7fb3bd974139e968e24ad266e5fd"
+  },
+  {
+    "name": "sounds/dump_truck_hiss.wav",
+    "sha256": "e4288f692aeedf44306756fa66084ba8ab953aea2f3c08b0eeec630b24e49339"
+  },
+  {
+    "name": "sounds/engine_bandvagn_1.wav",
+    "sha256": "1dbcef9ff6b0fe586bcaea53b36ae9f53ddaf7d366d59b4556e1e13dd1336eb1"
+  },
+  {
+    "name": "sounds/engine_bandvagn_2.wav",
+    "sha256": "b60fd429d0256d22f24e60ebab62952073827aac4e5ea6e468bfe77bf1d2111d"
+  },
+  {
+    "name": "sounds/engine_bandvagn_idle.wav",
+    "sha256": "7735dcc8edb492c2a701cad7acbd1d615403e9b1083dc9f1afa8e3a11ad98953"
+  },
+  {
+    "name": "sounds/engine_crusher_1.wav",
+    "sha256": "9a2969932883ff36acc8fdaaa464fec4af6773be06abd6abb4990ee1b475d885"
+  },
+  {
+    "name": "sounds/engine_dirtbike_grains.toml",
+    "sha256": "8b42ddf4cd95811f55a9a5c683efd849dc374bcac3ee232735b7c7fda4bd0365"
+  },
+  {
+    "name": "sounds/engine_dirtbike_grains.wav",
+    "sha256": "85bbf0659da11dbd395edb1b0324d464415ab40f04076b875b1417ba534ebab3"
+  },
+  {
+    "name": "sounds/engine_dozer_1.wav",
+    "sha256": "ff7d46b3e8ec58e3b76f8abbdf0a2f06f2923e4f7e92ce05831443e18bfdfa66"
+  },
+  {
+    "name": "sounds/engine_dozer_2.wav",
+    "sha256": "3b1bb93acf6c95635636affac8ffc213c0cc063036dcbd88387b8ed0ede49c57"
+  },
+  {
+    "name": "sounds/engine_dozer_3.wav",
+    "sha256": "9f97f21f10e82614ccc67181a6565ab09e9d8203a323d2bdd8d8c94371e6aebb"
+  },
+  {
+    "name": "sounds/engine_dozer_4.wav",
+    "sha256": "3387cd9bf0046d30b54fcd0b94c682176f9c553d58ffa984b55da4969a2a9a72"
+  },
+  {
+    "name": "sounds/engine_excavator_1.wav",
+    "sha256": "5afa0251c1121cffffa4e561fce7ea1a0d48bce8647755f8b4bfcbaab5ad67fa"
+  },
+  {
+    "name": "sounds/engine_excavator_2.wav",
+    "sha256": "2c58c87e85f1d73e2a69c759ceee34fe2e9ec81a295b9807109840a757774dcb"
+  },
+  {
+    "name": "sounds/engine_excavator_3.wav",
+    "sha256": "37172583335f1abb081c38845bb1c734414b0afaac525b5f9bd6e54db0008864"
+  },
+  {
+    "name": "sounds/engine_hauler_1.wav",
+    "sha256": "fe5045d3f6106fa9f8067b6d2e84682135297d5c91d35dddb632919402086cd5"
+  },
+  {
+    "name": "sounds/engine_hauler_2.wav",
+    "sha256": "329e902fb415aea030a2e55c1fc8edd0d08d89004ef1b57e6a046002a82d8ba6"
+  },
+  {
+    "name": "sounds/engine_hauler_3.wav",
+    "sha256": "8ecd6ea2ec35f19d52a8b117ed4979d30ae7b04420fad06e5d900e4a22cbf9ca"
+  },
+  {
+    "name": "sounds/engine_hauler_4.wav",
+    "sha256": "3959b1467df84d3c7f9e2273c1e6b1df6454c76b1eb044621e6be7414118f5bc"
+  },
+  {
+    "name": "sounds/engine_medium_loader_1.wav",
+    "sha256": "fabe57edf78fddc23b98bcbeeba87e40886705e01004afaed18fcace467ee9f5"
+  },
+  {
+    "name": "sounds/engine_medium_loader_2.wav",
+    "sha256": "cd788808a26f6f41266c1e2a165ad3c1f6bfce3b868007325a3e6a0b238942ab"
+  },
+  {
+    "name": "sounds/engine_medium_loader_3.wav",
+    "sha256": "94875ee9566317a096799fe942b04f8a16415511b73b8e4422373a315ea66bfc"
+  },
+  {
+    "name": "sounds/engine_medium_loader_4.wav",
+    "sha256": "e28ccbba96050e76ec6888cb294099d7eaa433ed0f1a796d72d440f7f69327ac"
+  },
+  {
+    "name": "sounds/engine_truck_1.wav",
+    "sha256": "0944c6fe4a04e19c750079f41b4f97a3d28ba81de23036c7402daa435edc65fe"
+  },
+  {
+    "name": "sounds/engine_truck_2.wav",
+    "sha256": "8a9dad78d00a4f85583ed101a6793beec8478e573dcac04b36d3d207d60bbe0d"
+  },
+  {
+    "name": "sounds/engine_truck_3.wav",
+    "sha256": "84f1ad3827830ec998e957155784696ef37b16f9f05e7b035386020dfc11ffdd"
+  },
+  {
+    "name": "sounds/engine_truck_4.wav",
+    "sha256": "b252a434904d7ff4b222643ae84407d75724b7f2ca4001c6c89f121299d3f5dd"
+  },
+  {
+    "name": "sounds/engine_truck_5.wav",
+    "sha256": "35356a321b931f515af40514e7bbd48f028ed288c5da1238c6db1edcac4cfaf9"
+  },
+  {
+    "name": "sounds/engine_truck_6.wav",
+    "sha256": "6edc8f239d259a26264b6055d04efbe89363da03dbb5fc91935799784a306c93"
+  },
+  {
+    "name": "sounds/engine_truck_7.wav",
+    "sha256": "dd09213718df12401b4e83dd8d8c31d9e4a66d90591441d94f249164ea0e05b3"
+  },
+  {
+    "name": "sounds/engine_truck_8.wav",
+    "sha256": "a8476017dcf9a88e01525fb7a3dee8972240d2c9729eadb76ac69e358b75db84"
+  },
+  {
+    "name": "sounds/excavator_klonk_1.wav",
+    "sha256": "4d83de04646281a5c306ef6f87129630a00c39f272d6ab76575b9d357335e6a1"
+  },
+  {
+    "name": "sounds/excavator_klonk_2.wav",
+    "sha256": "60dc286e317175a8277d7bc4fb8964666ceed1e1e345851c580b818dcf321a86"
+  },
+  {
+    "name": "sounds/excavator_klonk_3.wav",
+    "sha256": "79e22349a8e5bc682b9baf1d605407a59f389255ec2168f97a8407f5c60659ec"
+  },
+  {
+    "name": "sounds/excavator_klonk_4.wav",
+    "sha256": "7f2095fa4b88eda9797798a1e59098704fd91088de8052de37e7d9793bf76038"
+  },
+  {
+    "name": "sounds/excavator_klonk_5.wav",
+    "sha256": "18d494cdf2b74d5ddbdb65b2adbf637060efdc3b2f1e761ab4af8bf3b43c9cf9"
+  },
+  {
+    "name": "sounds/excavator_klonk_6.wav",
+    "sha256": "83e1186b83cc995122ed851631b960c7289139a433a04ebcf357cf8ffd7b834c"
+  },
+  {
+    "name": "sounds/excavator_klonk_7.wav",
+    "sha256": "515c2766c4809ffa4a927c852f2ad35139a73dc66e486ab181cc8fa4d1505a46"
+  },
+  {
+    "name": "sounds/excavator_klonk_8.wav",
+    "sha256": "76cdb25de402a7067b98691746af6e76e469a1e25365459e7b7416344542ac58"
+  },
+  {
+    "name": "sounds/excavator_klonk_on_hard.wav",
+    "sha256": "65c4d24e21e4161393e1035494302101384a26514d65b0fa871ce2c2dcdeba97"
+  },
+  {
+    "name": "sounds/excavator_start.wav",
+    "sha256": "3d735264bfaa81bb44fc25183801541667a7076dc6a604e30f913e00b86d506b"
+  },
+  {
+    "name": "sounds/excavator_track_bed_1.wav",
+    "sha256": "204ce9117e9856497e8c49fbc8491364a673c19295095322d2f4b4f5804a6e68"
+  },
+  {
+    "name": "sounds/excavator_track_hit_1.wav",
+    "sha256": "28e9e22cd1d46070e84b8c0bf9aa59d7ac61969d681687575d594cf8116b4a85"
+  },
+  {
+    "name": "sounds/excavator_track_hit_10.wav",
+    "sha256": "15c8bc098f468e43fb01dcbc9b37b85fccb7fe740b7c42346c5a82a2d702ae6e"
+  },
+  {
+    "name": "sounds/excavator_track_hit_11.wav",
+    "sha256": "edb709ca3b5c77289b5e7a83ac2b3164bd28296c0e26befbc8c0347424202d45"
+  },
+  {
+    "name": "sounds/excavator_track_hit_12.wav",
+    "sha256": "80f5bc1fe815d1ec1cdc8fb9c131f381e9f7b8884090b3c94455d0dafc35249b"
+  },
+  {
+    "name": "sounds/excavator_track_hit_13.wav",
+    "sha256": "60942734406d7af669148f01d6583e0eb15bd3830a962f6e54c8db29656f4e14"
+  },
+  {
+    "name": "sounds/excavator_track_hit_14.wav",
+    "sha256": "0ee160026e40906dd7ac3a62f1493d8e3bf65a406ca10bb478890d94f60f4e40"
+  },
+  {
+    "name": "sounds/excavator_track_hit_15.wav",
+    "sha256": "6034a1085daa9c6670dd2bd947e23103197929c65a262a4aef9ff735c792ceea"
+  },
+  {
+    "name": "sounds/excavator_track_hit_16.wav",
+    "sha256": "6582621561bae26b14323ca1b366add23414d13e273451a1a890ef3ad014c2ff"
+  },
+  {
+    "name": "sounds/excavator_track_hit_17.wav",
+    "sha256": "40716c0ffe55d1ec54b84e5c3b6c773c21ba70777bb73a085f8d44aa5585e1fb"
+  },
+  {
+    "name": "sounds/excavator_track_hit_18.wav",
+    "sha256": "dcb7541e92b5691991ead860fe039d2d5bb5ef9827b39226da67df66b503c0c8"
+  },
+  {
+    "name": "sounds/excavator_track_hit_19.wav",
+    "sha256": "1cadb79c1e1de6679d7abf706e090d903429e87256d4dd5b383d5ccaa17d0494"
+  },
+  {
+    "name": "sounds/excavator_track_hit_2.wav",
+    "sha256": "f344b0ab381fa1c20136ce746b0049482113f477bcfbe08a19e9c68ae633c310"
+  },
+  {
+    "name": "sounds/excavator_track_hit_20.wav",
+    "sha256": "0daaec656c46e480b5a707cd93e4c028008b8328fa6e4ddfd387233b2b5c00eb"
+  },
+  {
+    "name": "sounds/excavator_track_hit_21.wav",
+    "sha256": "bd08458d1cd89d6b3c3dbb4e3e7545873822aff1c6c05edba13463f3472d3782"
+  },
+  {
+    "name": "sounds/excavator_track_hit_22.wav",
+    "sha256": "34f9ab91b1fee5679ff4a0eccb4b29f813560fdc202c886ff2f872c102c80d62"
+  },
+  {
+    "name": "sounds/excavator_track_hit_23.wav",
+    "sha256": "1786cf98c480e9e412c6597ff8fc8470a9fabd3a8a8ba48be4f0af2d1101716e"
+  },
+  {
+    "name": "sounds/excavator_track_hit_24.wav",
+    "sha256": "184bab890104d9c0c6df53fa4814528b9eadb2c1e69550b7d819df8381e856a6"
+  },
+  {
+    "name": "sounds/excavator_track_hit_3.wav",
+    "sha256": "69ff2b059983b1a6f8da2eeb502b29140a22d884d9ba7f1048c97f60f6363a5e"
+  },
+  {
+    "name": "sounds/excavator_track_hit_4.wav",
+    "sha256": "54f36e6734be56daf6a2b1b8b6590344e6e766a2426b185996a65a011a69fedd"
+  },
+  {
+    "name": "sounds/excavator_track_hit_5.wav",
+    "sha256": "baf299bbb910be611589addc51b0e3ff76004fd1e821a1409d6ff92a8fd86a27"
+  },
+  {
+    "name": "sounds/excavator_track_hit_6.wav",
+    "sha256": "54a38a366a7da7ab761e9d369f5987a5ad8a3e8eb4f8e09f53956412756f8d33"
+  },
+  {
+    "name": "sounds/excavator_track_hit_7.wav",
+    "sha256": "d145474ae2efe79e2225a29b927958e90f280f4e6264310d4aedfdb7189b1ac3"
+  },
+  {
+    "name": "sounds/excavator_track_hit_8.wav",
+    "sha256": "52f598ebfb9ed0c4ce639e57fe70eafd48c1ddbcddfba8e14da65d8add640239"
+  },
+  {
+    "name": "sounds/excavator_track_hit_9.wav",
+    "sha256": "0dc5aae1540584194f3ab7fefca1e8d978a97ce244c30e4f2e4121722e8ece36"
+  },
+  {
+    "name": "sounds/fall_dirt_1.wav",
+    "sha256": "c1d09ccd3dd61730f3cfb28b69ef97d341b9df62cf0fa3bba2be225ba0fbe5b3"
+  },
+  {
+    "name": "sounds/fall_dirt_10.wav",
+    "sha256": "3265dbf62e7be7ceee2e8d54cd0250eb6eb6dec50553b08a5635575366f6ddce"
+  },
+  {
+    "name": "sounds/fall_dirt_11.wav",
+    "sha256": "8facbbcd38ed022f54083190f4c9c2aa0783188e8b7d488f77ec580098b81311"
+  },
+  {
+    "name": "sounds/fall_dirt_12.wav",
+    "sha256": "e7838bd9bc70856eceac60d6839f67067e1f3e6221dc20e924045ae5f641ed81"
+  },
+  {
+    "name": "sounds/fall_dirt_2.wav",
+    "sha256": "2ca8f39f221163bcbdd4e2bff86eb3f5b069c2e1d77046d674eaa2e19676a837"
+  },
+  {
+    "name": "sounds/fall_dirt_3.wav",
+    "sha256": "4e49be5a261ea038aa93680c60a8c51014fb0007c704fb620e803bb6ad3b1a9e"
+  },
+  {
+    "name": "sounds/fall_dirt_4.wav",
+    "sha256": "fd44787ea4344547a2c1b96bcaf56ae762ff34dbee1c9a6d122ff870985f9d1b"
+  },
+  {
+    "name": "sounds/fall_dirt_5.wav",
+    "sha256": "89ca83637266780afaf7890f5f58d33fa5df273b345d0a6248713f75b9550424"
+  },
+  {
+    "name": "sounds/fall_dirt_6.wav",
+    "sha256": "40e1b8bb33896ae58f093e0300c1c1505c7297b60002fbadb15a2e551270ebc8"
+  },
+  {
+    "name": "sounds/fall_dirt_7.wav",
+    "sha256": "6f2500358c93bb09eaa977c4b40977e41246ab5c4b987c8e0e0eb9c832677ed2"
+  },
+  {
+    "name": "sounds/fall_dirt_8.wav",
+    "sha256": "492ac4f55fe60dc3cd849cc42262c8461bbe013c9435a8fdedccc125423c6567"
+  },
+  {
+    "name": "sounds/fall_dirt_9.wav",
+    "sha256": "6015cb7fc94943201444435f93b232ae7322c2e1524e8931df6f71f09b1666a7"
+  },
+  {
+    "name": "sounds/fall_gravel_1.wav",
+    "sha256": "b2d39a583d9d1d41fb31e67b9205e2c37029166ff732bff7c8835f184e388890"
+  },
+  {
+    "name": "sounds/fall_gravel_2.wav",
+    "sha256": "1035c37af84db44a0d2baecce3c2b90158b304ffff0b9277d9406a139c8c3a9c"
+  },
+  {
+    "name": "sounds/fall_gravel_3.wav",
+    "sha256": "3255a5eb8fa71960b91aac1f4b6adbd7974273c888d73ec565bd6e2ec4a9d735"
+  },
+  {
+    "name": "sounds/fall_gravel_4.wav",
+    "sha256": "9540e1738f6a32bbe8d711b62d4b757f0f8900492dc5edf039c79eb406393217"
+  },
+  {
+    "name": "sounds/fall_gravel_5.wav",
+    "sha256": "5b833e1575c1913f30d1821c241930f6ac41eb82ac3e1c2d839438880fcd5351"
+  },
+  {
+    "name": "sounds/fall_gravel_6.wav",
+    "sha256": "93b4d6fd1019ad065e0f055a9f4fe13b59aeff4bfc9ebf9679c63697f82dc048"
+  },
+  {
+    "name": "sounds/fall_gravel_7.wav",
+    "sha256": "63e0f3a3091ade8c7f304ffb210c0a57401c141f67546b77453e6fff8ce26d03"
+  },
+  {
+    "name": "sounds/fall_gravel_8.wav",
+    "sha256": "3176bf0e90f9127e7ed0ad8bcf28df82f21499c676c23e5b22a6ffbfc3598047"
+  },
+  {
+    "name": "sounds/grains_gravel.wav",
+    "sha256": "cfc6bad57a46fdc848baa7edcf2b2d94c8f0daad8fc6a492b1aadd87057321c0"
+  },
+  {
+    "name": "sounds/grains_sand.wav",
+    "sha256": "deb56234b6aaacf73714555998cd579f71f3d6cd13e182dac4b37ffe877689a7"
+  },
+  {
+    "name": "sounds/grains_sand_2.wav",
+    "sha256": "2d5096c28917cb6371bada3947975260e25e06c925b059f6115253e76bf4775d"
+  },
+  {
+    "name": "sounds/grass_1.wav",
+    "sha256": "3bede20f01f18730b66d2b4b0c93c10e2cb64d7197d4a002bbbf95a041971bda"
+  },
+  {
+    "name": "sounds/grass_2.wav",
+    "sha256": "817cf80a361f51a9ab652f51b46e91f50842af96af804dd677e05c9596a0427c"
+  },
+  {
+    "name": "sounds/grass_3.wav",
+    "sha256": "ad953dca70482f66ec145e0c8e318efc583aec70d9b51e6d248ac07f29cb09e3"
+  },
+  {
+    "name": "sounds/grass_4.wav",
+    "sha256": "8520e1ae5bd0871b87ce33013c1e842a02a832b5f29e5f6a755e74024867de8f"
+  },
+  {
+    "name": "sounds/gravel_1.wav",
+    "sha256": "5dd2cc36f1980a6cb16d0b44840289a347e767a2ae4664773b9f38cdff452fe1"
+  },
+  {
+    "name": "sounds/gravel_2.wav",
+    "sha256": "3a3599b10da751813c00180cd0a16f7bcdf1de2eb5d8adc64f796495a03df745"
+  },
+  {
+    "name": "sounds/gravel_3.wav",
+    "sha256": "0e0814b636156d3285105dcead599eb46e990c62052c051482243624e7e1e144"
+  },
+  {
+    "name": "sounds/gravel_4.wav",
+    "sha256": "873e1cbd106ece82eba1739730bf3e24f30d41d5673b41ec4404fc6dfbf83e89"
+  },
+  {
+    "name": "sounds/gravel_water_1.wav",
+    "sha256": "7b3693807214382d15e86d67b7bd25a9bc66bfc127a670f484d2f8c152ac9bda"
+  },
+  {
+    "name": "sounds/gravel_water_2.wav",
+    "sha256": "5f05a737a1067116414a0b833c5bff7f7121ead3ba4c60c458ea7f4e95c4a4a1"
+  },
+  {
+    "name": "sounds/haul_truck_hard_klonk_1.wav",
+    "sha256": "2c16c47073bdca9fdabbf46eb5c85172916e7273ad9cf1734a32bfb949a0ada4"
+  },
+  {
+    "name": "sounds/haul_truck_hard_klonk_2.wav",
+    "sha256": "5da162a71101f6915589b3e14c669ecf046b5a69877fc0b90e6946697ed0bc43"
+  },
+  {
+    "name": "sounds/haul_truck_soft_klonk.wav",
+    "sha256": "4a4868924d1a5fe594a3c2c07f5dadfd7a485410edefa6f90ae3d4ccb9b96359"
+  },
+  {
+    "name": "sounds/hauler_klonk_1.wav",
+    "sha256": "8ed18259e8be460fadc642b8866e657d56e4341e68916659341cdd4bb2902464"
+  },
+  {
+    "name": "sounds/hauler_klonk_2.wav",
+    "sha256": "b11a293e68698092d781c5278b335598fd4969cc70304577e41fae54b6042136"
+  },
+  {
+    "name": "sounds/hauler_klonk_3.wav",
+    "sha256": "0e6f51c6ba911b135e168ec0e49b007377100b5f4eaa4829013ef82be65fa4fb"
+  },
+  {
+    "name": "sounds/hauler_klonk_4.wav",
+    "sha256": "98ddfbc71bf0ab69798529c5439754aeda15935a607251e3920282e6d9362c27"
+  },
+  {
+    "name": "sounds/hauler_klonk_5.wav",
+    "sha256": "88aa20cbaa684972864d1d7f0eb83d94bb1453bedfffb73506c709b7c52421eb"
+  },
+  {
+    "name": "sounds/hauler_start.wav",
+    "sha256": "1d65584124e3dfc41afa207b0324c9e3ca29f5d02b0e3b2ef6d4d60ae5d907ad"
+  },
+  {
+    "name": "sounds/heavy_rocks_falling_1.wav",
+    "sha256": "a991ade3bf52a61aa661f255971d711b7bc9371c67fcfa102ec5f5c34f53d765"
+  },
+  {
+    "name": "sounds/heavy_rocks_falling_2.wav",
+    "sha256": "3d262cee30dc0c8f99a47766320696e5ffe20692f19b7fea8ba172404915d9bb"
+  },
+  {
+    "name": "sounds/heavy_rocks_falling_3.wav",
+    "sha256": "b16c6ef4f3fb8e54ba954f9e09993cc59477846122eeccf7285dc61d4a3f32e5"
+  },
+  {
+    "name": "sounds/heavy_rocks_falling_4.wav",
+    "sha256": "b43a43e76e04934493b2cedf59c9c9d0b727d1332681affa78c63cd8676bbe6c"
+  },
+  {
+    "name": "sounds/heavy_rocks_falling_5.wav",
+    "sha256": "abd06978e9a766550c29406ec8ca93a8d60c57942b020aa28a6718d4c89c020a"
+  },
+  {
+    "name": "sounds/horn_1.wav",
+    "sha256": "d8505294f78b766dc7402e9543be788d63f11a1e7ea708002d8649a46202b4eb"
+  },
+  {
+    "name": "sounds/horn_2.wav",
+    "sha256": "3c641f4ddbf744e7b9473d8a5fe5f04c5008239118c0c243601b2c451b91e434"
+  },
+  {
+    "name": "sounds/hydraulic_lower.wav",
+    "sha256": "4513aeff006610a676e99978d81a1278c901739ead4a2c1a7d9f9fbac57fbd81"
+  },
+  {
+    "name": "sounds/hydraulic_raise.wav",
+    "sha256": "c0d7b946dafd6417ac8dedea1c758818f5f65dc4fa628e0d7a682513e5f9962f"
+  },
+  {
+    "name": "sounds/into_water_slow_1.wav",
+    "sha256": "4e4fd5febfb01d8793f06bda65ad6c41025cc7ba641c5441d4198758816e62ae"
+  },
+  {
+    "name": "sounds/jackhammer_1.wav",
+    "sha256": "92c00f935a27fefa2e8696e94f46757e2440589425aa592cde0f01af9aef9427"
+  },
+  {
+    "name": "sounds/jackhammer_10.wav",
+    "sha256": "fa9242bdf1505dadbdfca47cad3ee4b1cfff101e9a6cb5429cec0193970ddde8"
+  },
+  {
+    "name": "sounds/jackhammer_11.wav",
+    "sha256": "16ffc46aad91df5bb8d3b51ae2cb8d465c622bfe46113fab1e5119f40d96204a"
+  },
+  {
+    "name": "sounds/jackhammer_12.wav",
+    "sha256": "e95b75736652183d49f3b87b4d160226b5e4143383695de70aa3bc89e1bf509c"
+  },
+  {
+    "name": "sounds/jackhammer_13.wav",
+    "sha256": "7a5339c6c143f4a260ac11377f52730ceded7f16724c47fdd57f9c5483e2b6ee"
+  },
+  {
+    "name": "sounds/jackhammer_14.wav",
+    "sha256": "4901270f5473cd37f0bfe3a7260e4599744960678eacc4f416f081cb1b848cd0"
+  },
+  {
+    "name": "sounds/jackhammer_15.wav",
+    "sha256": "52dfe836d9a4e61507a7ca08e826699b7f823276d1c0b5ddf735cef316e1ccb5"
+  },
+  {
+    "name": "sounds/jackhammer_16.wav",
+    "sha256": "642ce882a4af1a47a0f9d755704aa5fdb6cb8785e52fd48c12e6f0b4bfeb7709"
+  },
+  {
+    "name": "sounds/jackhammer_2.wav",
+    "sha256": "781546af606db2340e9e88aab11f9feca1053a53f7da9a32625fcfb63bab9058"
+  },
+  {
+    "name": "sounds/jackhammer_3.wav",
+    "sha256": "e7596e08ba02baf30d86de66eb9a321d88f50567f5169ce2ef6da9050f1b2f06"
+  },
+  {
+    "name": "sounds/jackhammer_4.wav",
+    "sha256": "aa9acc87abf8590d3889e80243e48baa6c9121351536ae9f1896abec0c9df57d"
+  },
+  {
+    "name": "sounds/jackhammer_5.wav",
+    "sha256": "072ba0de49c4c0ae9c05e61044c96fb2dc3c060571a9a4569c880166c3c9c8ea"
+  },
+  {
+    "name": "sounds/jackhammer_6.wav",
+    "sha256": "e060893eaca142953b36e68c0ea3d5dfc057723a5600dd3e3ba8b443a5d7c5ce"
+  },
+  {
+    "name": "sounds/jackhammer_7.wav",
+    "sha256": "cc1b0cb785c8cc560e5883d6abdbcde3587ccd1c573947433093e0b0b0c3222b"
+  },
+  {
+    "name": "sounds/jackhammer_8.wav",
+    "sha256": "18ab05687c61619b5bfc4f281cbb1e74addee7c20ac0ae7ae955e2e49af37b65"
+  },
+  {
+    "name": "sounds/jackhammer_9.wav",
+    "sha256": "e2136c0543d6d0646bb3bc8ca7c39f1afba2a60db45a5d1090a5237edb9af90b"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_1.wav",
+    "sha256": "aaaceefc9c4eeadc550d7ec8f05bba64d6b6848eda5b02a62b6e06c3eb9c9974"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_10.wav",
+    "sha256": "a352b867eadd3c2fc90c151d177a12e057f922475075f76190825aaafe6df4cc"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_11.wav",
+    "sha256": "fb898c84573ea364dc70238dbab420fe19cee75e3698c91c87524a9e0774943c"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_12.wav",
+    "sha256": "ab97385bd0974c8f59c36e517aa441a2472e62a0a1d358c50b1ca1f0923486c3"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_13.wav",
+    "sha256": "a17d50ee725ea3c702960a6be028eddea550e3fb86edad634921da4550b7e578"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_14.wav",
+    "sha256": "92c77e33e34d1edd833152cb4101dea27d347f9301e8bf17d74dec1706a1622c"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_15.wav",
+    "sha256": "8530b77b27d54e5b749872a1ade497deb351e788ad240b3ec9349ca29d15e950"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_16.wav",
+    "sha256": "4658be2d5b26450ba9d30656d36a369fc81a6fb61f615d615f8230b0d6f4e8b1"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_2.wav",
+    "sha256": "3286505d344fd9c6dfb392517bddb99f09b61544146dd40b6b0fb63c967c94b1"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_3.wav",
+    "sha256": "633b98550e2194bb308182296cab1594124527dc7cba8ddddae2012674b63a28"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_4.wav",
+    "sha256": "de4b3f2e6a9cf901fe9ad3135ad20da6d01f8ddc0c5cac278e1957f90b289d52"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_5.wav",
+    "sha256": "10f84adde893da0f036d7eafade943bdc1f1fb4a8107e38aac050d5698e2b62b"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_6.wav",
+    "sha256": "4c0ae288f259481d85a1c83ef1454e65e1bf2dc22cc1d53486a88b002a3f2caf"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_7.wav",
+    "sha256": "eddfa33c4acf99606ee5f825d43cd9438514ebaab27adfe7dad10fc4401f3479"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_8.wav",
+    "sha256": "4cf0e6a9560dcd30313f32752414b374bf549bf52e39c75dba589ad832c18e17"
+  },
+  {
+    "name": "sounds/jackhammer_no_materials_9.wav",
+    "sha256": "b50e73cda36da13ad4ff9ca74173e1cb0d9e630ae41c305c6442182c7270f152"
+  },
+  {
+    "name": "sounds/jumping_water_1.wav",
+    "sha256": "ff47e0476e172252d2b7707802963008386f5ce8838c3ad97e49e5366e693d76"
+  },
+  {
+    "name": "sounds/jumping_water_3.wav",
+    "sha256": "da942d9624a3446bcde5236da656a740081fde3d6e2b0169a79ee94be6bf70d6"
+  },
+  {
+    "name": "sounds/jumping_water_gentle.wav",
+    "sha256": "61a4784c9ce788bda82d201f42aafdc9f2c55880ddc2c9b30c72acf3d3a4bcbf"
+  },
+  {
+    "name": "sounds/leaf_bush_rustle_1.wav",
+    "sha256": "602e3a7209dfb97dfbdd191f0876be1b6d2172640418c4027d926717f621be3e"
+  },
+  {
+    "name": "sounds/leaf_bush_rustle_2.wav",
+    "sha256": "e64ea82d2804245fd756689d10d45c75dcecaf9c2ae16a946321b9cda3ee038f"
+  },
+  {
+    "name": "sounds/leaf_bush_rustle_3.wav",
+    "sha256": "518c32017cc4814940945d9a1c0bdd8a70dfdb6664fccb88d1b0cf38224a3470"
+  },
+  {
+    "name": "sounds/loader_start.wav",
+    "sha256": "7f178447cd137476d940c78166b10740ce9ff6dd8151a1cf0ef0344df259f9b1"
+  },
+  {
+    "name": "sounds/mini_shuffle_1.wav",
+    "sha256": "ab1b00cdc9d6597fcee79581b6b957111eaa1ecbcb901aede76de7abe1366b69"
+  },
+  {
+    "name": "sounds/mini_shuffle_2.wav",
+    "sha256": "b0ff4e67b211d2801c8402415d138b7d74c1f967bf296c43745292968f0dd14b"
+  },
+  {
+    "name": "sounds/mini_shuffle_3.wav",
+    "sha256": "e3987356a444754642b6d774465e146a97f78c56c0dfb3149215523dd1ad3e43"
+  },
+  {
+    "name": "sounds/mini_shuffle_4.wav",
+    "sha256": "713f17b9bbf8b72bb6acf0e7cc290e5f322bc283ea1aac234b2874e6c12e43de"
+  },
+  {
+    "name": "sounds/mud_1.wav",
+    "sha256": "9f2561b714efb6764cb836f3264dd478c34e162c66f5861df742918608960657"
+  },
+  {
+    "name": "sounds/mud_2.wav",
+    "sha256": "1ad9b7db8597ae200500c5c88967cae1eae16f6bd9e1bbaf426f38f88ed2322d"
+  },
+  {
+    "name": "sounds/mud_3.wav",
+    "sha256": "fc85b678ab0546f3ad7b21fc682c066a85db6a5593ebbeaaa600a40d3252d9cb"
+  },
+  {
+    "name": "sounds/mud_4.wav",
+    "sha256": "c2dab9987647156d035881b78d1ea0446aa64d6ed2863dd91f90b28e35f5450f"
+  },
+  {
+    "name": "sounds/pine_fall_break_1.wav",
+    "sha256": "58bf252fe65646cb297d61a014a857793ed2dec3b3f4498790db99f4fdb6731a"
+  },
+  {
+    "name": "sounds/pine_fall_break_2.wav",
+    "sha256": "48d0c00ae2b51b55e51874fa15b78226611325b0a6872ad32766f08334123492"
+  },
+  {
+    "name": "sounds/pine_fall_break_3.wav",
+    "sha256": "01524ba9ce0dc1297113d1c525afd6b4a791cf98bf0f21f358c1a64d88de4984"
+  },
+  {
+    "name": "sounds/pine_fall_crack_1.wav",
+    "sha256": "4b591beba2b849b5dc88bb2b986d44af503b3e0de6bf66babfa0339f3d82f6e8"
+  },
+  {
+    "name": "sounds/pine_fall_crack_2.wav",
+    "sha256": "7d7b49304eea3aa93c881cf7db6f5af1ffb47e459202d3a892cf81887f696c79"
+  },
+  {
+    "name": "sounds/pine_fall_crack_3.wav",
+    "sha256": "98ee96b5cca5ea56d40160e1642e25e48b9f547503edafb72565abcd1ce18ea7"
+  },
+  {
+    "name": "sounds/pine_fall_crack_4.wav",
+    "sha256": "1cbe8f4bff7761b49497579cccdab117db86a1824c3f0b68584afcdd5eb489f8"
+  },
+  {
+    "name": "sounds/pine_thud_1.wav",
+    "sha256": "176bebc1217ec3ed9b8bf15f685fa016798cca289a9f37342909c04e95930e70"
+  },
+  {
+    "name": "sounds/pine_thud_2.wav",
+    "sha256": "6888017acbc3ddc3bcdf4a627eaa70a2a4a67eca84eeb2077f31b6e49a2a1941"
+  },
+  {
+    "name": "sounds/pine_thud_3.wav",
+    "sha256": "9a0a8d906c44fb4aa6282d49b2c4a80805129986dac79d9b954101339926d8b2"
+  },
+  {
+    "name": "sounds/pine_thud_4.wav",
+    "sha256": "a82e8f18cd131c409abb5e90d80c0f2c3f6114f63751d7ae1a3d0c8e690e1180"
+  },
+  {
+    "name": "sounds/relief_valve_hiss.wav",
+    "sha256": "5ba5f8d881ffcf3fd856221b4b0fb5f52880ea9d20888ec1d5df67a591224519"
+  },
+  {
+    "name": "sounds/rock_crush_start.wav",
+    "sha256": "f27a4f12f8fcbd1f9bcdcd1e682f84bd4e93613bc9cd41ddec3e7c0e64c6d302"
+  },
+  {
+    "name": "sounds/rock_crushing.wav",
+    "sha256": "254cbf9df82fb2bedd849fdde4d466453a1198e34f5d136f33b789234939e9da"
+  },
+  {
+    "name": "sounds/rock_crushing_active.wav",
+    "sha256": "b15f546d16b2d746b826540e4ef3dd51394427399c650c976078eb876db64eae"
+  },
+  {
+    "name": "sounds/rock_drill_idle.wav",
+    "sha256": "f80d88293ab1160d70a5d147254492e177242f77c58fd83806de31774a01faa9"
+  },
+  {
+    "name": "sounds/rock_drill_start.wav",
+    "sha256": "1ab369f548febc76b5d453005c46427276df94cac1a9fcb43ed870014965000b"
+  },
+  {
+    "name": "sounds/rock_drill_stop.wav",
+    "sha256": "0b8f278fc147cadf52c45c7834d47de1a8c778eaf3929dbd5e91da1c43c1243a"
+  },
+  {
+    "name": "sounds/rock_drilling.wav",
+    "sha256": "cd4e4fd23de8f724f1d978a46c61a25727b9a2541890559fc060c5815a8bfe1b"
+  },
+  {
+    "name": "sounds/rocks_into_water_2.wav",
+    "sha256": "b20e666f2a45b90566528d99410aa982d7fcb09d1f32c6f3a1432adce516b1b4"
+  },
+  {
+    "name": "sounds/rocks_into_water_3.wav",
+    "sha256": "3c2e8b0c2d9f474ae515cbe74f2929997ff2b71a29802556b44bd0a47de804f6"
+  },
+  {
+    "name": "sounds/rocks_into_water_4.wav",
+    "sha256": "2f75b156b255c0159cd828c388d28930dbc6fd634b2b86e263f41f9213e4b2f1"
+  },
+  {
+    "name": "sounds/rocks_into_water_5.wav",
+    "sha256": "784d0ad549af4397834ecd0b6dfb9b12a1fdc1246e7fb56647cbc68ad3beed34"
+  },
+  {
+    "name": "sounds/roller_asphalt.wav",
+    "sha256": "0a87cee3c6ce50eff4a1ca0f7e1011130f5d9696dabdee4463d55a1dc63a6acc"
+  },
+  {
+    "name": "sounds/roller_compacting.wav",
+    "sha256": "ac8557fdd2ceba5006c1b70adf8f9aa65949c4b6c081e899749479f8254996e1"
+  },
+  {
+    "name": "sounds/roller_high_rev.wav",
+    "sha256": "a42063ca47650fc31f98b0353bb8535924ff19a7f87adfcee1cb5fda33194b6d"
+  },
+  {
+    "name": "sounds/roller_idle.wav",
+    "sha256": "fec5d4f02d13eb68086dcbf0a4522746e47e9588735f348150816c1a250e4e96"
+  },
+  {
+    "name": "sounds/roller_start.wav",
+    "sha256": "ad29d085d2f5e1727b3af8da77f9e466e92eac224037c1dc46f1c452bfc0471b"
+  },
+  {
+    "name": "sounds/sand_falling_bed_1.wav",
+    "sha256": "54e88042225f4b54c6a43f96c3d82a111109d2268b7bdbf123d253456027126f"
+  },
+  {
+    "name": "sounds/sand_falling_bed_2.wav",
+    "sha256": "81c46cf0279ebcc8b4f3f66d1c48689e89ba4886a2499182bc90267f76e9f5c0"
+  },
+  {
+    "name": "sounds/sand_rockmix_falling_bed_1.wav",
+    "sha256": "5909add28849fcf348e572a3215dc19d7aa178cb81428701e4030824989d2dc8"
+  },
+  {
+    "name": "sounds/sand_water_1.wav",
+    "sha256": "6e40ac961decfe5228985760f86d91532b0b9a164d8f6ebae2495da90a9b5587"
+  },
+  {
+    "name": "sounds/sand_water_2.wav",
+    "sha256": "2835319b8ece634ba42ba285419724fd43f5324ac59adf146ec096de6449249e"
+  },
+  {
+    "name": "sounds/sand_water_3.wav",
+    "sha256": "c6b14f06335e01941c01c6af329b995788b081e2396c9275ac90fd9484cdfccf"
+  },
+  {
+    "name": "sounds/scraping_asphalt.wav",
+    "sha256": "8cc94b09959f041b85791cfc1ddcf487aafac47c8ec434aa3473be52468af2af"
+  },
+  {
+    "name": "sounds/scratch.wav",
+    "sha256": "5c5a12b4d9f0420393364bd0dfb305141499c0019af56b74ba33f09b8c9c5b5e"
+  },
+  {
+    "name": "sounds/screener.wav",
+    "sha256": "741e313a441926843cd6769269eeb5a80c37665ac6f19a02957feb4535652cb3"
+  },
+  {
+    "name": "sounds/shuffle_1.wav",
+    "sha256": "2ca69c9249e7271199dca3fae52480155356fbba097c8faa53fbcab70f84d69e"
+  },
+  {
+    "name": "sounds/shuffle_2.wav",
+    "sha256": "06a8ff8fdf902a48101f0cc8e6bc79cd80f4be01413ad97fa85c7fba884345e3"
+  },
+  {
+    "name": "sounds/small_broadleaf_cracking_1.wav",
+    "sha256": "14cf9cf9370cdb44ae887946503b28f6d4cac88f52e4ed34ed9453acd121dacb"
+  },
+  {
+    "name": "sounds/small_broadleaf_cracking_2.wav",
+    "sha256": "b97c1221468990a68d628deead5a3abf63149140a77e543559f06e459746f92c"
+  },
+  {
+    "name": "sounds/small_broadleaf_cracking_3.wav",
+    "sha256": "b60e06a1b49eb0d2bfd15f8c2ee7552357d47a4697ec8b5b380b16c6d44154dd"
+  },
+  {
+    "name": "sounds/small_broadleaf_thud_1.wav",
+    "sha256": "678cc0e40e6a5c983860b8a828c3b9fd967380ec11512420688c72d684601e73"
+  },
+  {
+    "name": "sounds/small_broadleaf_thud_2.wav",
+    "sha256": "4e1edb459e7d66ccaa50f908e21934e74789f65bd8abf748e8f952ffe5e03008"
+  },
+  {
+    "name": "sounds/small_broadleaf_thud_3.wav",
+    "sha256": "eb854056ca4718fb3634b234f5dd0b2520ba80fc48fd47635277e9e0e1a9dc78"
+  },
+  {
+    "name": "sounds/smaller_pine_cracking_1.wav",
+    "sha256": "8807e42af42f9a892a11dada4cb27aa9ada9f7a36b9b9055697921572c92724e"
+  },
+  {
+    "name": "sounds/smaller_pine_cracking_2.wav",
+    "sha256": "4dde2f72a10575803439120425e3737ff71c6009ceb39a4757eecf4d5a0a9738"
+  },
+  {
+    "name": "sounds/smaller_pine_thud_1.wav",
+    "sha256": "1a766bd20182923e2c45ac9308df740ec85425e9a23aefb1f5b26b0dab6d7243"
+  },
+  {
+    "name": "sounds/smaller_pine_thud_2.wav",
+    "sha256": "cc94fa406307182d66efec1ed39d0158516ca516d64314ab810f7a3e45d36882"
+  },
+  {
+    "name": "sounds/snow_1.wav",
+    "sha256": "1c49d203e7de50a4cf99ab775ae1a76d801262392b887abf81af923d9a636caa"
+  },
+  {
+    "name": "sounds/snow_2.wav",
+    "sha256": "cd07c861a6eccd548dc49c4c80e5f865b0c65599081471e24c184c099efa805c"
+  },
+  {
+    "name": "sounds/snow_3.wav",
+    "sha256": "b69cc2170129decfa3cac2bc42b3e947226a9eca4973054a650a14b31e86c206"
+  },
+  {
+    "name": "sounds/snow_4.wav",
+    "sha256": "7572239cc1dfd66d976f03f29ff50e33ca7da9a7c9279fb03d13498ba8f69401"
+  },
+  {
+    "name": "sounds/snow_asphalt_scraping.wav",
+    "sha256": "a0154904f3866f21e068b022990c9f202bf57566be70d2f025ba3f32f3792700"
+  },
+  {
+    "name": "sounds/soil_clump_1.wav",
+    "sha256": "2215ffef96d3f5e2a5ecaec39da0758353795ed942eecf1e50beacf4a0d79047"
+  },
+  {
+    "name": "sounds/soil_clump_2.wav",
+    "sha256": "d19762e9686846a6907f4e9476333f3cc95662aaaa72ffdd19a0de9e6951b1e0"
+  },
+  {
+    "name": "sounds/soil_fall_1.wav",
+    "sha256": "52c194cb915610bfc3fe6f611a6deb2807433919ee5cbb0fc0a6503f49a70cd4"
+  },
+  {
+    "name": "sounds/spray_can.wav",
+    "sha256": "a0a3c7e43e7527e10960295fcc16aca04e319df29fc83aed743e3f3b895fcb4c"
+  },
+  {
+    "name": "sounds/start_compacting.wav",
+    "sha256": "bb6422221cf950a4b81266d187cd957eefe5e57489588f569e0b3b530548f3cb"
+  },
+  {
+    "name": "sounds/stone_fall_1.wav",
+    "sha256": "346abda3fada876178f8ccbeb6329dc1f2bc3d8cd34d9897c649136c9f6b81b5"
+  },
+  {
+    "name": "sounds/stone_fall_2.wav",
+    "sha256": "7c8a53e6f6a4ae2d618c219cc46b5b9eafecb14c817209905a679db72ca3e1c2"
+  },
+  {
+    "name": "sounds/stone_fall_3.wav",
+    "sha256": "3f961553a17e061bbaf79ab127f66436b3b990176c41cdf1399bae0bafb7cd00"
+  },
+  {
+    "name": "sounds/stone_fall_4.wav",
+    "sha256": "b61b076b357d917a4bf86bb06fbe8b3bf26232d0ea3b176fa1baf4b6557e865e"
+  },
+  {
+    "name": "sounds/stone_fall_5.wav",
+    "sha256": "38ea895f152455398ae4ebf6e23caefbacefb6c456343df43d92efd4498efdb6"
+  },
+  {
+    "name": "sounds/stone_klonk_1.wav",
+    "sha256": "59f77e94cab6724dbac615438aa6ac91c91d691e8bdfe9f2103b64964717ca61"
+  },
+  {
+    "name": "sounds/stone_klonk_2.wav",
+    "sha256": "fae0bed7c9c1f4cf8058b8a9e025125351ab5b2af33d49f49086f622f07b3577"
+  },
+  {
+    "name": "sounds/stone_klonk_3.wav",
+    "sha256": "b66482c20e43362ad5377a9e307cb3735f399ce1063399ee1355ebf16e6d5751"
+  },
+  {
+    "name": "sounds/stone_klonk_4.wav",
+    "sha256": "2908918b63f8909398f1fe65c522df818aee27cb67cb1e593772980d9a6bcbae"
+  },
+  {
+    "name": "sounds/stone_on_stone_1.wav",
+    "sha256": "f37dc9f5ed5f857fd78ac60601c453033bfdc9b781e39ae7d02f43045c385142"
+  },
+  {
+    "name": "sounds/stone_on_stone_2.wav",
+    "sha256": "421ea36d09592892c946f65e6c3a347e45e71c8638fd767211ceda34c43147cb"
+  },
+  {
+    "name": "sounds/stone_on_stone_3.wav",
+    "sha256": "d681def1052dddad159424367cc9dc225acde8424fd063fdd8839c148ba91bf3"
+  },
+  {
+    "name": "sounds/stone_scrape_1_heavy.wav",
+    "sha256": "67e3d27b1cf05cd0063751111ef3c49cbe739cb19f5ceca4496b6c8c7f28e113"
+  },
+  {
+    "name": "sounds/stone_scrape_2_heavy.wav",
+    "sha256": "bc1a4c2860239b4aed45ba6ccf182540b5feda60d1b21f2bc08d5ec819b4e364"
+  },
+  {
+    "name": "sounds/stone_scrape_3_moderate.wav",
+    "sha256": "cc8a3ba09ebdcc30d2f3f79c7516309a9f64cbb5fba5dec5a1a6669ba6e5b24b"
+  },
+  {
+    "name": "sounds/stone_scrape_4.wav",
+    "sha256": "092f963609e28b205b1b0629f5c6c35e592511e757283687cfd1c868a9ed86af"
+  },
+  {
+    "name": "sounds/stone_scrape_5.wav",
+    "sha256": "a2d5ad5a0a8e1cf8c65ddbec2a0775247a17f2718f8705de5fe3ebafd745b9bf"
+  },
+  {
+    "name": "sounds/stone_scrape_6.wav",
+    "sha256": "5ec51c6e3846f125bfcde4a1949535e32b4bc178108a7eecb20472ea7b510617"
+  },
+  {
+    "name": "sounds/stone_scrape_7_heavy.wav",
+    "sha256": "2c72f953cbe0842002d414cf3d08f8aeb4fdbc2152b47421c38ccd91bac90bf3"
+  },
+  {
+    "name": "sounds/stone_scrape_asphalt_1.wav",
+    "sha256": "f56a760fe11ab799987388fce8c90f5808b09fa7429ead4074370535e2d66e18"
+  },
+  {
+    "name": "sounds/stone_scrape_asphalt_2.wav",
+    "sha256": "0b80a94ae045310586f5fc52b3536ebdcb66c6880c3d7d3ef5b68285586e715a"
+  },
+  {
+    "name": "sounds/stone_scrape_asphalt_3.wav",
+    "sha256": "de03bfde731152edef210d428de143b7061308418f32dbcd6c4b2f22f1745820"
+  },
+  {
+    "name": "sounds/swim_stroke_1.wav",
+    "sha256": "e8b7529629f6ed9300a8b16fd4ed6a2d7f3926f288a6a8d8f11d8a0a59579dcd"
+  },
+  {
+    "name": "sounds/swim_stroke_10.wav",
+    "sha256": "4eae80d335ea71819ac4363f886ab80e03445a63b634c5bdc521c805030806e6"
+  },
+  {
+    "name": "sounds/swim_stroke_2.wav",
+    "sha256": "2833010faef691f9e98c16dd2e7286bba17dc3ef0ea4c16fa0c46fceab8421ee"
+  },
+  {
+    "name": "sounds/swim_stroke_3.wav",
+    "sha256": "d9257d34ecbeeb6279638139366763975597d3ebcfc6fe3d847fff7d4a73b329"
+  },
+  {
+    "name": "sounds/swim_stroke_4.wav",
+    "sha256": "20f864870e2bebf288b4003098b52847339e705e4c5effa03204eadbedd0fb32"
+  },
+  {
+    "name": "sounds/swim_stroke_5.wav",
+    "sha256": "f9c035430c38742f2722171580cb0a9fabc5c502241d115808c934ce04003e9b"
+  },
+  {
+    "name": "sounds/swim_stroke_6.wav",
+    "sha256": "06bb56f3f99ad8a9ab97169bdfd735c05b5376642120e199d1701ad9160c9673"
+  },
+  {
+    "name": "sounds/swim_stroke_7.wav",
+    "sha256": "ce6508113a0184c9ffcc5aca9b91cf570974d5a5a502864e789e4315cd4368fc"
+  },
+  {
+    "name": "sounds/swim_stroke_8.wav",
+    "sha256": "5c586be13ec205fcffc3bf6ccf43f5f5339b12b2625098900db2bb1deb4a8fce"
+  },
+  {
+    "name": "sounds/swim_stroke_9.wav",
+    "sha256": "13a928006b8a1e5914c03d38baa8aabaad96eec110fc58db249638ed714ccaf6"
+  },
+  {
+    "name": "sounds/touchdown_dirt_1.wav",
+    "sha256": "0b94a95bba6984b041543b907c33b47a6c5a3369977850eb072b586cf301ae21"
+  },
+  {
+    "name": "sounds/touchdown_dirt_2.wav",
+    "sha256": "f97bccf1b42cd3959f71b421f5b2174ba3a5b185190132c419065c591d9f8b12"
+  },
+  {
+    "name": "sounds/touchdown_gravel_1.wav",
+    "sha256": "8a2760037f29093314c9a9cdba76e2ca141f6bccb7fd12b21a88ce9b86a63e30"
+  },
+  {
+    "name": "sounds/touchdown_gravel_2.wav",
+    "sha256": "34f7cc3e26cfab6f04778f48b243027bdc72de613499643eebca9874830589a2"
+  },
+  {
+    "name": "sounds/touchdown_gravel_3.wav",
+    "sha256": "5f792a40acb02089c8e36d3e0d1a0205066ecfba3bb570ff310eca8ebbdf9c91"
+  },
+  {
+    "name": "sounds/touchdown_pavement_1.wav",
+    "sha256": "9f513591812224fc3e157af47db5b1fa75d9c30ebc798fc8e0410b70141d4a9f"
+  },
+  {
+    "name": "sounds/touchdown_pavement_2.wav",
+    "sha256": "38ee000cac4ef3526a28e005731b7cbb958fc37fb52fa2e760c9ee892040d98a"
+  },
+  {
+    "name": "sounds/touchdown_pavement_3.wav",
+    "sha256": "be829d99cbdc00899842bb692132e27d3353a41c922c19cd67f35ca5aec8a85b"
+  },
+  {
+    "name": "sounds/track_bed_1.wav",
+    "sha256": "b85baec223d2e8ca9c457703d957aea269924c8f6e10a982a19fe698e84e1678"
+  },
+  {
+    "name": "sounds/track_bed_2.wav",
+    "sha256": "abd90f8bbd052d51332bb650cf583575f3d556d59a8a43f880cd6bb4f5a09644"
+  },
+  {
+    "name": "sounds/track_bed_3.wav",
+    "sha256": "f584e91f05a118aab3b68d99f07867ed860fd674ae05c7927f58d1cdd79ac54d"
+  },
+  {
+    "name": "sounds/track_bed_4.wav",
+    "sha256": "5fb4552640edf15256ff025665462f101dac0432173e71c9cc249260d6149ded"
+  },
+  {
+    "name": "sounds/track_hit_1.wav",
+    "sha256": "c41034287d5709531f3bea8497167f1c1729159d46a1839e97f5c757c23a3ee6"
+  },
+  {
+    "name": "sounds/track_hit_10.wav",
+    "sha256": "408ba5437cc39143c6867047397f0f3bd6e915ecee61884341de9f0b8e98de92"
+  },
+  {
+    "name": "sounds/track_hit_11.wav",
+    "sha256": "3b90124ff7ac85eea3d4d5eb11951c96a0383c9c5fe9f49fa5698d18994ee5fe"
+  },
+  {
+    "name": "sounds/track_hit_12.wav",
+    "sha256": "275b7fd428676b61ffc0feef430303cd08dfcbc963f06c536c00b674a8620c52"
+  },
+  {
+    "name": "sounds/track_hit_13.wav",
+    "sha256": "55659fbdbbba0018d4447755559eb7966984966d51fbef273aa5182148761518"
+  },
+  {
+    "name": "sounds/track_hit_14.wav",
+    "sha256": "912070c79065f2432166553b429773a9cc93dc690ef8c6eab5f01f723c0b7a46"
+  },
+  {
+    "name": "sounds/track_hit_15.wav",
+    "sha256": "3f17562c5e46630f3ca213fe384efd6c62a4edad2e83abfab8ddb2e2b620d00e"
+  },
+  {
+    "name": "sounds/track_hit_16.wav",
+    "sha256": "8a33b67cf83ce1b4bcad3f169b10623745910c0c8d16d586ae649dc270c7e51f"
+  },
+  {
+    "name": "sounds/track_hit_17.wav",
+    "sha256": "9d9116fbb01e714719b8746e6c001b0c53ae60bc3e9d02023388affa7ed7d14f"
+  },
+  {
+    "name": "sounds/track_hit_18.wav",
+    "sha256": "b23b208c705864e2ebf9ba5c353799b48a79ad7b7c6a7faef41dbf875e6bcfdb"
+  },
+  {
+    "name": "sounds/track_hit_19.wav",
+    "sha256": "66d1218aef457c627d4f17c4ce4c736052e9ea0029ba6f7a108e16f1e4eb44c4"
+  },
+  {
+    "name": "sounds/track_hit_2.wav",
+    "sha256": "b53666e22610c6d92aa9e1494786ea3513df6304f0c32065b4aface019b4df67"
+  },
+  {
+    "name": "sounds/track_hit_20.wav",
+    "sha256": "3aa7d99dbb2559ed3336dfe3b1127a1edba4199c865c8d2be5300dc7252a1451"
+  },
+  {
+    "name": "sounds/track_hit_21.wav",
+    "sha256": "dd85cdf034789cc7bf99e7786cf722cd56b4550f3c2cc54ae6a3816a100cf384"
+  },
+  {
+    "name": "sounds/track_hit_22.wav",
+    "sha256": "22e14c2a232140d3f9922fb10712f051398469cc3575f2c4b0ff188e060ec97c"
+  },
+  {
+    "name": "sounds/track_hit_23.wav",
+    "sha256": "b55fdb8db63a411c1efb6d572ba487fb5d54ffa18bd4e2aa90eb875846d74e62"
+  },
+  {
+    "name": "sounds/track_hit_24.wav",
+    "sha256": "2fdbd268f108ae07ee3005cc4eece225a574a47e3268dc152a690f3fdad9223a"
+  },
+  {
+    "name": "sounds/track_hit_3.wav",
+    "sha256": "6306c80c4fef4d4bd460d8cb5b27d102fa745fdca5b168bf1370d78c38b091aa"
+  },
+  {
+    "name": "sounds/track_hit_4.wav",
+    "sha256": "99ccb33a0dcb80255379e5d8134080041c75292777908d6c5fa9015ece49297d"
+  },
+  {
+    "name": "sounds/track_hit_5.wav",
+    "sha256": "46790b94bb29dcd3ce420133be06783f346ce735e8a57aac13bf357f3e3a496f"
+  },
+  {
+    "name": "sounds/track_hit_6.wav",
+    "sha256": "83020ec7c9af06edc6677ea91dec2fa464b9ba85cc6c107edef0d5a03dbfe9a4"
+  },
+  {
+    "name": "sounds/track_hit_7.wav",
+    "sha256": "03f41101150d5e88312b1d7599ef5d8daeb578742e52d801c873eb8037cb763a"
+  },
+  {
+    "name": "sounds/track_hit_8.wav",
+    "sha256": "7ef2f8569b8cdaee025763aba829acb4f0bb8095c69dac2433e9df667749f4a3"
+  },
+  {
+    "name": "sounds/track_hit_9.wav",
+    "sha256": "66b01b51a820d43f0cfe6bca887deaed2876f552990d65c27a0333f87aa3fff2"
+  },
+  {
+    "name": "sounds/truck_start.wav",
+    "sha256": "fc89e30cf9a29869c9d4ce3e838d3b1489da342b8fc97b1e5a24bab0daf5ee5d"
+  },
+  {
+    "name": "sounds/tyres_gravel.wav",
+    "sha256": "3a4680682e1c0e157c6810d23ac4885a4fcbfdb4702828a9ddb5b821e304ed60"
+  },
+  {
+    "name": "sticks.toml",
+    "sha256": "73fe384f3552a37611cab103510dec0a75c96dffb59b005978df1c015495db6e"
+  },
+  {
+    "name": "trees.toml",
+    "sha256": "0981fcd135089e9733cef4273ec8d09115573ec42c757a16eba34bc3ef59b3f7"
+  },
+  {
+    "name": "trees/birches.mesh",
+    "sha256": "f8106e8d8cd5d8cb2344d6e64d24f12fee5d95ed65f2c69a0a8e83bd9acb5bd9"
+  },
+  {
+    "name": "trees/pines.mesh",
+    "sha256": "bd2d696e93a88d924684c7547988ea6b01ec9fbef35499d44a1da86f0abdb96b"
+  },
+  {
+    "name": "trees/trees.mesh",
+    "sha256": "1ec657f82b8f2282968fefcd463dc6470ab041e15922ccd07ac1abe3575f057e"
+  },
+  {
+    "name": "ui/logo.png",
+    "sha256": "b764ce30c8b6a837b05ac76124886ca1cf917e4408159f6820312c31c80872df"
+  },
+  {
+    "name": "ui/machines/breaker.jpg",
+    "sha256": "22726224c0f20c9c4bf489d9fcf227213f102cbd5e2933fd1fca932cd0879763"
+  },
+  {
+    "name": "ui/machines/compactor.jpg",
+    "sha256": "3a8d58db26897e218a4b438a8ca5d62bcdd2a2fefe86338ae80b24a829d0ed5b"
+  },
+  {
+    "name": "ui/machines/dirtbike.jpg",
+    "sha256": "a5b41fd5b4ce1312434591bbe9d23dabf0eb7c48232d1c6ede53f8f712bd815f"
+  },
+  {
+    "name": "ui/machines/dozer.jpg",
+    "sha256": "4d9c04ee771916214aefc72b1cb8a390460a9f88ad3b064a50a8daa36bd13c6a"
+  },
+  {
+    "name": "ui/machines/excavator.jpg",
+    "sha256": "d33a939fe64fd668f6e8a53c412ee29feaad07f0af818b75adae84086acda340"
+  },
+  {
+    "name": "ui/machines/excavator_bucket.jpg",
+    "sha256": "07473095f0482dba872d669046f336ea5ce5b124d102b4a29d06065f3580ef7e"
+  },
+  {
+    "name": "ui/machines/feeder.jpg",
+    "sha256": "a8654b1e1c6a8841cbe899a9b92e92de67d9e2bb896930cdb5a57efd406caf1d"
+  },
+  {
+    "name": "ui/machines/forward_station.jpg",
+    "sha256": "7cb9fb2d966a8f112fcb6f745b2a30ee878da8daf1c97869a6c236699e90c428"
+  },
+  {
+    "name": "ui/machines/hauler.jpg",
+    "sha256": "b1305562aa571bbd2bb03d7bba580ebda66c38c397f23ac4c5d0293d3f645b0a"
+  },
+  {
+    "name": "ui/machines/hooklift.jpg",
+    "sha256": "ce4ea818938b8b7e07dc13ed679a421058d49c352db134498c848b3a38f7ba14"
+  },
+  {
+    "name": "ui/machines/large_bucket.jpg",
+    "sha256": "eb6f57249faff8640a0a2db327ae21acf0e9a7c631d3e3fc3a8db9ac04ea94bc"
+  },
+  {
+    "name": "ui/machines/large_loader.jpg",
+    "sha256": "67a5f52c14d19553a6dc952b7a5892eb969f04ef92012f17efb191da6a136bf3"
+  },
+  {
+    "name": "ui/machines/loader_planing_bucket.jpg",
+    "sha256": "c02f99323f99e06ac4b26cbe317df4bafbf984ce8e433876f3b90508f310984f"
+  },
+  {
+    "name": "ui/machines/loader_rock_bucket.jpg",
+    "sha256": "54d92a799751077a6ee6f3732f558959ee6e8fc6374ceba8a217357b8ae074d6"
+  },
+  {
+    "name": "ui/machines/pipe.jpg",
+    "sha256": "223ecf1512c6779a86fe58e689672f2d3afda0f83b9fe1b669e420142a82d7ac"
+  },
+  {
+    "name": "ui/machines/pipe_small.jpg",
+    "sha256": "9d4a190219b6300744b2b2eed533882f3289285230cbab9dda75ec7db5620c44"
+  },
+  {
+    "name": "ui/machines/planing_bucket.jpg",
+    "sha256": "b50fd7aa01b3c257a92a67873d5012692deafe0d77af657c8b6da1f90957d624"
+  },
+  {
+    "name": "ui/machines/rock_bucket.jpg",
+    "sha256": "7515c35d20a1f6eb819de7291e44fcd1293cc35b5b3fc115164b38da30da6aa8"
+  },
+  {
+    "name": "ui/machines/rock_claw.jpg",
+    "sha256": "34a0883fe02fbd426e73e276b1dd648a130b30843e3f1eb432a9a807a3617556"
+  },
+  {
+    "name": "ui/machines/screener.jpg",
+    "sha256": "aa83cdabc56f5a568a960310bffff854bf1f8cd2392c63cc6924492568c7bd19"
+  },
+  {
+    "name": "ui/machines/tiltrotator.jpg",
+    "sha256": "aa7e220356ea70b4a6911477dd8544619531130fe61d76f5f140e14483e48799"
+  },
+  {
+    "name": "ui/machines/tipper.jpg",
+    "sha256": "b5678493807d793cc6b6ec83ecd7dd76972294953bfbb430a7a22dd09205effa"
+  },
+  {
+    "name": "ui/machines/truck.jpg",
+    "sha256": "9718aebf4d4a4c8aa4b511e7bf8ce8eca65345d19c3b589ceeea5da2954af769"
+  },
+  {
+    "name": "ui/machines/wheeled_crusher.jpg",
+    "sha256": "8500837a140763ef7df22c6f43a2d0efad99b9ddcf0292267f04f83bfebd1065"
+  },
+  {
+    "name": "ui/paint/compactor.toml",
+    "sha256": "ebd0bcf994faddbb96af1b729362d15034cf6ab85147e0622a1238d7e960ff17"
+  },
+  {
+    "name": "ui/paint/compactor/base.jpg",
+    "sha256": "f14fc950b94d24cd001df969316d4fb3f3cc947265e8d4c8917dedda5d7300bb"
+  },
+  {
+    "name": "ui/paint/compactor/body.png",
+    "sha256": "fc30358fd55d53284b49a9898242c805112861643cdfa78f8775d4e3168c7263"
+  },
+  {
+    "name": "ui/paint/compactor/bumper.png",
+    "sha256": "fb8bdd40949631bf2a26e209a218e2ad41bb8230588b6d63894dfc9d868da7c1"
+  },
+  {
+    "name": "ui/paint/compactor/drum.png",
+    "sha256": "e0eeb29d27c5f9b81877af83f97d8c32b4463d53958c8ea232b841f2af8f51a1"
+  },
+  {
+    "name": "ui/paint/compactor/frame.png",
+    "sha256": "66f371d95c6c6fb4de2ad11587126a977189700848a5df009a588bbce919d08e"
+  },
+  {
+    "name": "ui/paint/compactor/ladder.png",
+    "sha256": "e83aa609f214c2432f6a33d5f931dde54793483a32e16d7b08b8f28746769677"
+  },
+  {
+    "name": "ui/paint/compactor/rear/base.jpg",
+    "sha256": "71e495c58d98b1726e09f0efee655987616bd658bea2d2a6c58585e0c6492c2a"
+  },
+  {
+    "name": "ui/paint/compactor/rear/body.png",
+    "sha256": "9a9326bd1e272435778e7c95e617267eaa452d81a2666d1821f7320d136188ac"
+  },
+  {
+    "name": "ui/paint/compactor/rear/bumper.png",
+    "sha256": "b20f4f9ad0dd2614d2dc36111259fdcc7a3de0cd7d0d82794506432e33219093"
+  },
+  {
+    "name": "ui/paint/compactor/rear/drum.png",
+    "sha256": "d93ce4eb7906a701f6aff432f7bbf54123d49e83a0ff3d6acec96231ccf74618"
+  },
+  {
+    "name": "ui/paint/compactor/rear/frame.png",
+    "sha256": "aa0603e0c89396d1ff1a40c359d1a9babb227f69f921185c99b2c60b5d0e2c3b"
+  },
+  {
+    "name": "ui/paint/compactor/rear/ladder.png",
+    "sha256": "675fe186984b8d2dfa4b49d76401f65e2b6585868a858f39e105772d37471d00"
+  },
+  {
+    "name": "ui/paint/compactor/rear/rims.png",
+    "sha256": "ea2e7faca36cdfc920dfa80a8e1cdb8e97a571767031e4596a72ef3dc391bebf"
+  },
+  {
+    "name": "ui/paint/compactor/rear/roof.png",
+    "sha256": "88075a374f56035a361c1d56aa66d2888cdea1846e26e216310515f7e89f0ab5"
+  },
+  {
+    "name": "ui/paint/compactor/rims.png",
+    "sha256": "9bc2b00adb4873bad83f8667133d839ce17252161256f0e540d06d7fa574faf8"
+  },
+  {
+    "name": "ui/paint/compactor/roof.png",
+    "sha256": "737c90d29a6aefc08a07bd0d30092b5288e8f5e77214f7e66b5f013bce0af2b2"
+  },
+  {
+    "name": "ui/paint/dirtbike.toml",
+    "sha256": "234950fa409b65bdc525496c8f42cb89c2a47f8feec0ac47216f3eeebbcaae14"
+  },
+  {
+    "name": "ui/paint/dirtbike/base.jpg",
+    "sha256": "f4105f274a6218b1a8797f0ad852982a340c952aeb51f685c315d7358da4076c"
+  },
+  {
+    "name": "ui/paint/dirtbike/frame.png",
+    "sha256": "601b4995fbb9ddee575a51910b95ebb3150b24488200ed297894a8586baec366"
+  },
+  {
+    "name": "ui/paint/dirtbike/plastics.png",
+    "sha256": "e01231d94bb62d4b2cfbbb8d62e09bec0dffdf5dab935daac4d34ff4ba8efd51"
+  },
+  {
+    "name": "ui/paint/dirtbike/rear/base.jpg",
+    "sha256": "3116f58da9c457495f56d7b73338ef94a7c61590b0eacd5c4f252a3983be6fbd"
+  },
+  {
+    "name": "ui/paint/dirtbike/rear/frame.png",
+    "sha256": "0a6450b49c355e085899c8f199836d8e50d15967d8d89f4e3f67ff376a54ba0f"
+  },
+  {
+    "name": "ui/paint/dirtbike/rear/plastics.png",
+    "sha256": "c25c534175319dcd623a6cc34830314b086e460b1be7fc7c0671127f39d463cf"
+  },
+  {
+    "name": "ui/paint/dirtbike/rear/wheels.png",
+    "sha256": "eb6669b04df916ab60fcf33e638312c84f99127b648d4ab3e571195d7e58cf39"
+  },
+  {
+    "name": "ui/paint/dirtbike/wheels.png",
+    "sha256": "d08bfb4ee54a25da3fde2c5a420b5b64d2da0021c358b4aeb94c59eed66ac813"
+  },
+  {
+    "name": "ui/paint/dozer.toml",
+    "sha256": "758bde0d88b133b6c9ab366e2f5d358a56d60c9b44342014935f8a407949c18c"
+  },
+  {
+    "name": "ui/paint/dozer/base.jpg",
+    "sha256": "ffb11732ca652983eb27d8ced7d7c5fc2c5cd7f2c78bf18f4386814bf5279d3b"
+  },
+  {
+    "name": "ui/paint/dozer/blade.png",
+    "sha256": "79394a682fc58906ae1c6efded60faa3e86d6a1b368898096e60d21cbe1df9ae"
+  },
+  {
+    "name": "ui/paint/dozer/cab.png",
+    "sha256": "f01919a99e08a71fc82c92fa961869c272396c3fd13f94931dd6b337ea2f7d9d"
+  },
+  {
+    "name": "ui/paint/dozer/fenders.png",
+    "sha256": "31c4d14c5e683122bd66304f919ec444074c3bed007b2b4e8242725641944cc5"
+  },
+  {
+    "name": "ui/paint/dozer/hood.png",
+    "sha256": "6c068c546d34d8b8c2671b9349dc2c372599d2ee4b609afdee434d813a2fce06"
+  },
+  {
+    "name": "ui/paint/dozer/push_frame.png",
+    "sha256": "04643ceca312ef8f2b1a5c81b9ce73644188ab880ce92051573dc88e6a9a43c3"
+  },
+  {
+    "name": "ui/paint/dozer/rear.png",
+    "sha256": "f6ebff5a17ab12622c660318027e268c5b2b33a43b2917982c437c0a9a276493"
+  },
+  {
+    "name": "ui/paint/dozer/rear/base.jpg",
+    "sha256": "7e1940c5649342ba7eacbebba59c9af5caaee01778f15c612c62b9845a55abaf"
+  },
+  {
+    "name": "ui/paint/dozer/rear/blade.png",
+    "sha256": "d16649475590048894be734048526bca2cbafea56c9dbc09e743fd9461c056c9"
+  },
+  {
+    "name": "ui/paint/dozer/rear/cab.png",
+    "sha256": "43dcc326da86c1f52a3493d5961bcada1a23273826f08bba9cba35df685cad93"
+  },
+  {
+    "name": "ui/paint/dozer/rear/fenders.png",
+    "sha256": "1769f3eed4d1c31a46396ada6c7b777a5d662c9f377dfdc348e0be1fe86a5040"
+  },
+  {
+    "name": "ui/paint/dozer/rear/hood.png",
+    "sha256": "a7086fb5d4b38bbd1a712511d6be2ff38a189bd42e8d49e49764bc012de508d7"
+  },
+  {
+    "name": "ui/paint/dozer/rear/push_frame.png",
+    "sha256": "c64c61017b96538be4f5ba08dc30db9129e862830b43e679ba274035d3e4dcac"
+  },
+  {
+    "name": "ui/paint/dozer/rear/rear.png",
+    "sha256": "34c87389d4a6ccbb7b5dcdd2ac7dbb462eb1aabc1c78ab7c82dbb420e9384d69"
+  },
+  {
+    "name": "ui/paint/dozer/rear/roof.png",
+    "sha256": "af89de2ce30f3025309e8b4d3b4727ba5af3ba8b4ae86aa3bc30e10d49ae8541"
+  },
+  {
+    "name": "ui/paint/dozer/rear/track_frames.png",
+    "sha256": "886f9da733fd67a819bf4fd285c38af299cb8b63e7982bac8c4a94beb470930c"
+  },
+  {
+    "name": "ui/paint/dozer/rear/track_wheels.png",
+    "sha256": "52e6c4784b9f7d0cec1131fc2ba42edf94d886e310ec1391ba517912253c7e84"
+  },
+  {
+    "name": "ui/paint/dozer/roof.png",
+    "sha256": "6c78618a4a7d2d637986ff811ef2d3cc87a0bf295bc9d5b00de174fc73e7a502"
+  },
+  {
+    "name": "ui/paint/dozer/track_frames.png",
+    "sha256": "2fcc7fb4c6cce8ff27cdf627a1e899cd54bb2ebfc0fbdf18e5649663e1f9de95"
+  },
+  {
+    "name": "ui/paint/dozer/track_wheels.png",
+    "sha256": "0a9ec7fd2730faeaeb65509fa2f23009f6812fb9bf8ba9776c740b17f4468ef1"
+  },
+  {
+    "name": "ui/paint/excavator.toml",
+    "sha256": "fad54db8bfdd7aed6bcfdc29ec0eff0cadf82e3bf38e30e4f7b479f9a88f5e94"
+  },
+  {
+    "name": "ui/paint/excavator/arm.png",
+    "sha256": "8423d04055ba23fdd34cc029671085b5a700250ca9ff214b1fea12344042041f"
+  },
+  {
+    "name": "ui/paint/excavator/base.jpg",
+    "sha256": "d44f38feb3eff916548a7d3c681310769e5ba9e0ac74d9ed09d3e1399c4cc842"
+  },
+  {
+    "name": "ui/paint/excavator/bucket.png",
+    "sha256": "dec0419664318878a622e76ab87deeaa83b2c70a6e438f3b201763792d61440a"
+  },
+  {
+    "name": "ui/paint/excavator/counterweight.png",
+    "sha256": "15ffc7d754444d2dc86859c33e46f95ecb1e1082402b60a0ad6e4cb5badbfed4"
+  },
+  {
+    "name": "ui/paint/excavator/hood.png",
+    "sha256": "c3cbd803f45c2ea5798dc9335c845d09e2e7d82fe34ff639b578ce93d169326a"
+  },
+  {
+    "name": "ui/paint/excavator/house.png",
+    "sha256": "dd90706c66f07150c10d4ba6f45a81bab5470dd0e49c8db447558d37b031bf7d"
+  },
+  {
+    "name": "ui/paint/excavator/rear/arm.png",
+    "sha256": "17c89dd50de0c6f4616c2c07de2b8828d1a0b7b5535d8f02ea722429f1201229"
+  },
+  {
+    "name": "ui/paint/excavator/rear/base.jpg",
+    "sha256": "2093e8c3b2d3df09ea041dcde63e339c1b7ac15caa80f8126548a60370fa8ae1"
+  },
+  {
+    "name": "ui/paint/excavator/rear/bucket.png",
+    "sha256": "e52ca0b6c860411e9ad21a6b87b2c2086a906737fcfb15ad0db3d77523e670ce"
+  },
+  {
+    "name": "ui/paint/excavator/rear/counterweight.png",
+    "sha256": "31b8794ee85936888780d2ec0da99a6fb0eeaeaddcec4c3613fade7d0a2a2df2"
+  },
+  {
+    "name": "ui/paint/excavator/rear/hood.png",
+    "sha256": "a3e43ed91f98d35fc4685affc45136e76eae984a50f28419857efa37e213a412"
+  },
+  {
+    "name": "ui/paint/excavator/rear/house.png",
+    "sha256": "b9bd4a89c8d49e68432c61e1572423cf3c0567b5702b9b28ce98f84c523b9198"
+  },
+  {
+    "name": "ui/paint/excavator/rear/thumb.png",
+    "sha256": "ad00cb7c92f45a443b00126d7ec284e23f87f9d993e15adfd26a71808d9a997a"
+  },
+  {
+    "name": "ui/paint/excavator/rear/track_wheels.png",
+    "sha256": "d6bb0b262896459c728f16ea3bb33c2309f5541c9607c78e343e2019c86420dc"
+  },
+  {
+    "name": "ui/paint/excavator/rear/undercarriage.png",
+    "sha256": "f672b7f490d6255e691255a5eb0e9fa6fea7c6f275907da37b4d4d4351ce1ef6"
+  },
+  {
+    "name": "ui/paint/excavator/thumb.png",
+    "sha256": "842bf8c7a5936f00c3efb9d43bc6fcff5f5fbcb8e70906ff81d06c748659d0c1"
+  },
+  {
+    "name": "ui/paint/excavator/track_wheels.png",
+    "sha256": "8b99c369cee5fcc39a7c8641f7beb9e94f20ca872ce387aaa705f3d36d5a99c4"
+  },
+  {
+    "name": "ui/paint/excavator/undercarriage.png",
+    "sha256": "e0bb949b044700231341a72d090e8e8dc3576a77408d252bff83f68ceb8db11a"
+  },
+  {
+    "name": "ui/paint/hauler.toml",
+    "sha256": "08df522164e313620900ae7d3d2c1d4d1e26ba721e102910de74ca14fc2a15ff"
+  },
+  {
+    "name": "ui/paint/hauler/base.jpg",
+    "sha256": "b3ea8bcec05756734238831e81fe3d39d40d91ad07d0969f1faf877ac892344b"
+  },
+  {
+    "name": "ui/paint/hauler/bed.png",
+    "sha256": "7b0ffa2721dd629437028d24223eca093458c5867a55ef26b6be6755efc97cf3"
+  },
+  {
+    "name": "ui/paint/hauler/body.png",
+    "sha256": "4c3567f06e1275d0ce9d064825c12bc9521832c4cc22489b64356fe24e1d7adb"
+  },
+  {
+    "name": "ui/paint/hauler/frame.png",
+    "sha256": "bf1ad822682b6a76de23f85f606aafc3af64c613c0b637055bb94c74c1a48d65"
+  },
+  {
+    "name": "ui/paint/hauler/mudguards.png",
+    "sha256": "a029c23fdb50a759cc138de25a28022f063d8cdfb95aab3d0176e63a04d9de42"
+  },
+  {
+    "name": "ui/paint/hauler/rear/base.jpg",
+    "sha256": "1fa3a3b037f130d1cb1b51bc4753e55d8703e464550095ba7ac999440f737be2"
+  },
+  {
+    "name": "ui/paint/hauler/rear/bed.png",
+    "sha256": "6777767ab9100975fe6fb91a16fe310ce04d09243df342fef123c34bd56d4b5a"
+  },
+  {
+    "name": "ui/paint/hauler/rear/body.png",
+    "sha256": "198220406f095de1b3c773303f8186a03a7bcd673ef2f54fed66e6b22043d895"
+  },
+  {
+    "name": "ui/paint/hauler/rear/frame.png",
+    "sha256": "3461d0d7effb8909fd78d00787135ce328f33035472de90afe0e697c9bea480d"
+  },
+  {
+    "name": "ui/paint/hauler/rear/mudguards.png",
+    "sha256": "89cc496395876d298462456d6722f7d4e33122d32fd7df1d35890555c520df82"
+  },
+  {
+    "name": "ui/paint/hauler/rear/rims.png",
+    "sha256": "48ae91b7b0af2b81f8fb8185e91415bdd8b6ce5d167c2539ac755e0a7dc287f6"
+  },
+  {
+    "name": "ui/paint/hauler/rims.png",
+    "sha256": "6d7e30e0756c4af722b13e653977d91425826da46964e350cedb220ab6db8904"
+  },
+  {
+    "name": "ui/paint/large_loader.toml",
+    "sha256": "43c6f6b25c22e54f1bcb80f26106d8d3f709efb5b9c672dcab3b9b885ee4ecac"
+  },
+  {
+    "name": "ui/paint/large_loader/arm.png",
+    "sha256": "4c850acaee87d6034f6d1183b0d309a0ab8ef0a383fbb6977e0e7635ab1e91c8"
+  },
+  {
+    "name": "ui/paint/large_loader/base.jpg",
+    "sha256": "5a4db8eead1ac73150fab08223e3ccbfc474b70201e8b48d84730bbecfbf7887"
+  },
+  {
+    "name": "ui/paint/large_loader/body.png",
+    "sha256": "93fe45ced93c2adf23fc1423b6173a30dcd77b06028ba8d7dd62a300e100c3bd"
+  },
+  {
+    "name": "ui/paint/large_loader/bucket.png",
+    "sha256": "3db05036978e20f116325059633134279aea77e4f2b66fc217dc1ecd140dd6b4"
+  },
+  {
+    "name": "ui/paint/large_loader/fenders.png",
+    "sha256": "c018040233fd64d540314e184259a3dfb5321a8b454a5e6f28508ff9403651f4"
+  },
+  {
+    "name": "ui/paint/large_loader/rear/arm.png",
+    "sha256": "e148b9d2e5bc3a562e95c132ed082dd6b3f232876253b09e9ad4f53be310cfb7"
+  },
+  {
+    "name": "ui/paint/large_loader/rear/base.jpg",
+    "sha256": "0d39938c71bbdcd6d35b290fce04db9fe51b45ab1c6c3361e749c56fc7cc32be"
+  },
+  {
+    "name": "ui/paint/large_loader/rear/body.png",
+    "sha256": "d9811869976ae1c30fd5b54c5601c72746ca02edfa167d6d6d2a96b988f7d34f"
+  },
+  {
+    "name": "ui/paint/large_loader/rear/bucket.png",
+    "sha256": "7d1aa541adcc41c6d5531eb567586cbc326db1f976997fd71af9f4ecf5cb1994"
+  },
+  {
+    "name": "ui/paint/large_loader/rear/fenders.png",
+    "sha256": "a7f149a05ab5b0f7b4f8677988e5a1d28e92b9f523af75a671d509a0de296df8"
+  },
+  {
+    "name": "ui/paint/large_loader/rear/rims.png",
+    "sha256": "a8180f4883b4f29e20e884d46ed7087ea21363958b0c047846158ffe66bb235a"
+  },
+  {
+    "name": "ui/paint/large_loader/rims.png",
+    "sha256": "468413fb402b92c32f0c3d89683e2c566b4cfcb53bdf77134cef3944bee1e549"
+  },
+  {
+    "name": "ui/paint/truck.toml",
+    "sha256": "cd6f2bb8b9713afe6b2e67a49755c998d8cbb316459aa59844daf79cc977cffa"
+  },
+  {
+    "name": "ui/paint/truck/base.jpg",
+    "sha256": "1099998d6d33be0e961d8fcad60e0d9996745e159b2a0c6afd6b2c7d058e36e5"
+  },
+  {
+    "name": "ui/paint/truck/bed.png",
+    "sha256": "4df6f8a966f43ce6e125f6da1de0eefd5805df2e0d9ba7f6861f85fe5c3e15cc"
+  },
+  {
+    "name": "ui/paint/truck/bumpers.png",
+    "sha256": "782dd00c71d3532bb57a101c225743479e26d48de79a644282abc454a36a9c60"
+  },
+  {
+    "name": "ui/paint/truck/cab.png",
+    "sha256": "f83385011b0b3e2322be9f24d843e146fff37da8e62006d20dcb2e5e0c935dcc"
+  },
+  {
+    "name": "ui/paint/truck/front_fenders.png",
+    "sha256": "e5fed9f432c530cb0c6bcb20fc33e63a3b2f297b25177d885377451730c30f9d"
+  },
+  {
+    "name": "ui/paint/truck/hood.png",
+    "sha256": "b53401bc34f3a607556b01578b1e0c3f43f4b8ca3ee9a4c624990b31e0bf2c1b"
+  },
+  {
+    "name": "ui/paint/truck/hub_caps.png",
+    "sha256": "bba66e9e286cb71bdfdfcbd9c13a5a485df6b492f51e0b385f52e5d7ca5edfde"
+  },
+  {
+    "name": "ui/paint/truck/rack.png",
+    "sha256": "4676345a8f24a1e30aff3d96f57359f76d59b150d558a3eb315df93cfcc53c89"
+  },
+  {
+    "name": "ui/paint/truck/rear/base.jpg",
+    "sha256": "aaebf9d0a09937bae2be5b12fec4d7ecb00d6c856defe1d5336bc22362339504"
+  },
+  {
+    "name": "ui/paint/truck/rear/bed.png",
+    "sha256": "ee92dcb9dafec0bc5dd877fe0f38a33b3f3761211b27abbf998de1b25c9af95f"
+  },
+  {
+    "name": "ui/paint/truck/rear/bumpers.png",
+    "sha256": "3bc9590c65677b3af35b9e738b531d27f0ac51490369a9050605d49a8715595a"
+  },
+  {
+    "name": "ui/paint/truck/rear/cab.png",
+    "sha256": "46ef255a914fc29129b127c4d684ab2edc3d6405edb3559f21095a8d1aaa2024"
+  },
+  {
+    "name": "ui/paint/truck/rear/front_fenders.png",
+    "sha256": "5b1179aef4053fbbe8223b779b7b7dfb59ed6b2397eb4bfdf920eca5a5c6d990"
+  },
+  {
+    "name": "ui/paint/truck/rear/hood.png",
+    "sha256": "1ed2e05a1bc8dd095bc894e613f84b3c6149ac09123319d9bc8b8d23c9eddb2f"
+  },
+  {
+    "name": "ui/paint/truck/rear/hub_caps.png",
+    "sha256": "73a0bda646575ba8355ca12e0f7d57553539e3b8e71a6fb0afd1b3ef6236affd"
+  },
+  {
+    "name": "ui/paint/truck/rear/rack.png",
+    "sha256": "4b67044ed3a3f4754caa1772f5ec6f69b36e924fc1642b2e3a47f240dbdea961"
+  },
+  {
+    "name": "ui/paint/truck/rear/rear_fenders.png",
+    "sha256": "2aa63fc3dacc12a5a0b05129d12172b6b2215e498f3f3af0ad086a60cf80a56e"
+  },
+  {
+    "name": "ui/paint/truck/rear/rims.png",
+    "sha256": "fe6300cb0a21a64a035f348b125f2646ec4069639fadf7fd46ae6137955d8255"
+  },
+  {
+    "name": "ui/paint/truck/rear/stripe.png",
+    "sha256": "b8026b72e9f3308d3f6d9d320a0658b0c4dc0adf294f3fdda5bd734516348c19"
+  },
+  {
+    "name": "ui/paint/truck/rear_fenders.png",
+    "sha256": "fee72d2cf2b1cd379cd060059586633ef187cffcb759de159ae678361bfbcadd"
+  },
+  {
+    "name": "ui/paint/truck/rims.png",
+    "sha256": "a6f198ae069ae4c0d02671ca9f786f312618ebd9ccdb806c5f75074bf2dcda63"
+  },
+  {
+    "name": "ui/paint/truck/stripe.png",
+    "sha256": "34c133b497890853905539e05ec6f1d4cdf8fededacf4c59c1598c296d1fbd03"
+  },
+  {
+    "name": "ui/start.toml",
+    "sha256": "255fdd8deba169dda7d098fc129d41b20a6975fd8a9dd09c0d0fd19ba7744b5d"
+  },
+  {
+    "name": "vegetation.toml",
+    "sha256": "b8cf3e99e17f7cdac2bb40c4acfeb5c9d30fdedee60b151760ae256bf159e58f"
+  },
+  {
+    "name": "world.toml",
+    "sha256": "3a45a215ec0a08350767744919f9e6150b400d96dc4bee160da42efe32d2e79c"
+  }
+]
