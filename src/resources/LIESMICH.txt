@@ -1,466 +1,464 @@
-ALLE ÄNDERUNGEN DIREKT IN DER EXE
+NUR BULLDOZER – VERSION 1.4.1
+Für Dirt Town Steam-Build 27290801.
 
-Installer-Version 1.4.0 · Fahrzeugdaten 1.4.0
-Passend für Dirt Town Steam-Build 27290801.
+Nur der Bulldozer wird verändert:
+• Motorleistung 810 kW, maximale Zug-/Schubkraft 1620 kN.
+• Schild 7,00 m breit und 2,50 m hoch.
+• Breitere Ketten bei unveränderter Masse; Wirkung auf Einsinken noch im Spiel prüfen.
 
-In 1.4.0 wird ausschließlich der Bulldozer geändert. Alle anderen Fahrzeug-/Werkzeugdaten bleiben identisch zu 1.3.1/1.3.2.
+ALLE ANDEREN SPIELDATEN BLEIBEN ORIGINAL:
+Muldenkipper, großer Radlader, Bagger, sämtliche anderen Schaufeln/Löffel, Felsgreifer und Dynamit sind auf Standard dieses Steam-Builds.
 
-BULLDOZER
-Größerer Fahrzeugkörper, Schild 7,00 × 2,50 m, 810 kW und 1620 kN. Gegenüber dem bisherigen Paket: +80 % Motorleistung und maximale Zugkraft, 30 % breitere Ketten mit passendem Modell und Bodenkontakt. Schneidkante beim Vergrößern nicht abgesenkt, Masse unverändert. Breitere Aufstandsfläche soll das Einsinken vermindern; tatsächliche Wirkung noch im Spiel prüfen.
+Bei einer vorhandenen Komplettpaket-Installation stellt dieser Installer zunächst die geprüfte Originalbasis her und baut anschließend ausschließlich die fünf Bulldozer-Dateien ein. So verschwinden auch die früheren Fahrzeug- und Dynamit-Upgrades aus dem Spielarchiv.
 
-MULDENKIPPER
-225 kW, 210 kN, breitere Spur und abgestimmte Aufhängung. Mulde: 25 % mehr nominelles Volumen durch zusätzliche Breite; Länge und Heckklappenpositionen wie beim Original.
+Persönliche Tastenbelegung und Spielstände bleiben erhalten. Keine automatische Geradeaushilfe.
+Original wiederherstellen setzt auch den Bulldozer auf die originale Steam-Version zurück.
 
-GROSSER RADLADER
-25 % mehr Motorleistung, 40 % stärkere Hub-/Kipphydraulik, größere Schaufeln, mehr Heckgewicht und 65° oberer Arm-Hubwinkel.
-
-BAGGER UND ANBAUGERÄTE
-25 % mehr Motor- und Pumpenleistung, 35 % stärkere Armhydraulik, 15 % breitere Ketten, niedrigere Schwerpunktparameter. Vergrößerte Schaufeln und Löffel; Felsgreifer-Baugruppe +20 %.
-
-DYNAMIT
-Sprengradius 2 → 3 m; weitere Erd-/Kraterradien ebenfalls +50 %.
-
-So findest du die Details:
-• Fahrzeuge im Detail: lesbare Original-/Paketwerte mit Erklärungen.
-• Vollständiger Wertevergleich: alle geänderten TOML-Werte, einschließlich der technischen Geometrie- und Kollisionsdaten.
-• Versionen & Prüfungen: Verlauf, geprüfter Umfang und Liste der Paketdateien.
-• Übersicht als TXT speichern: die lesbare Gesamtübersicht zum Weitergeben.
-
-Deine persönliche Tastenbelegung bleibt erhalten. Keine automatische Geradeaushilfe enthalten.
-Die Muldenentleerung und das Fahrverhalten dieser Fahrzeugdaten sind noch nicht im Spiel bestätigt.
+Die Detailseiten zeigen beim Bulldozer die Mod-Werte und bei den übrigen Fahrzeugen die identischen Originalwerte.
 
 
 BULLDOZER
-1.4.0: 810 kW, 1620 kN, Schild 7,00 × 2,50 m und 30 % breitere Ketten gegenüber 1.3.1/1.3.2. Wirkung auf Einsinken im Spiel noch ungeprüft.
+NUR DER BULLDOZER IST MODIFIZIERT: 810 kW, 1620 kN, Schild 7,00 × 2,50 m, 30 % breitere Ketten als im früheren Paket bis 1.3.2.
 Fahrzeugmodell
   Original: 100 %
-  Im Paket: 108 %
+  In dieser Version: 108 %
   Fahrzeugkörper in den drei Abmessungen um 8 % vergrößert; Schild separat angepasst.
 Schildbreite
   Original: 4,08 m
-  Im Paket: 7 m
+  In dieser Version: 7 m
   Vorher im Paket: 5,10 m. Jetzt 7,00 m; Modell, Kollisionshüllen und Arbeitsbreite passend geändert.
 Schildhöhe
   Original: 1,263 m
-  Im Paket: 2,5 m
+  In dieser Version: 2,5 m
   Vorher im Paket: 2,00 m. Vergrößerung nach oben; unterste Modell-Schneidkante bleibt auf derselben Höhe.
 Schildstärke
   Original: 0,1 m
-  Im Paket: 0,108 m
+  In dieser Version: 0,108 m
   +8 %.
 Maximaler seitlicher Schildwinkel
   Original: 24 °
-  Im Paket: 24 °
+  In dieser Version: 24 °
   Voller Winkel bleibt erhalten.
 Motorleistung
   Original: 150 kW
-  Im Paket: 810 kW
+  In dieser Version: 810 kW
   Vorher im Paket: 450 kW; zusätzlich +80 %.
 Zug-/Schubkraft
   Original: 390 kN
-  Im Paket: 1620 kN
+  In dieser Version: 1620 kN
   Vorher im Paket: 900 kN; zusätzlich +80 % konfigurierter Maximalwert. Tatsächlicher Schub hängt auch von Boden und Grip ab.
 Massenparameter Fahrzeugkörper
   Original: 16714 kg
-  Im Paket: 27500 kg
+  In dieser Version: 27500 kg
   +64,5327 %.
 Massenparameter Schildrahmen
   Original: 1200 kg
-  Im Paket: 1512 kg
+  In dieser Version: 1512 kg
   +26 %.
 Massenparameter Schild
   Original: 1256 kg
-  Im Paket: 2685 kg
+  In dieser Version: 2685 kg
   +113,7739 %.
 Hubkraft Schild
   Original: 180 kN
-  Im Paket: 405 kN
+  In dieser Version: 405 kN
   +125 %.
 Kraft zum Neigen des Schilds
   Original: 140 kN
-  Im Paket: 315 kN
+  In dieser Version: 315 kN
   +125 %.
 Kraft zum seitlichen Kippen
   Original: 120 kN
-  Im Paket: 270 kN
+  In dieser Version: 270 kN
   +125 %.
 Kettengrip in Fahrtrichtung
   Original: 2,25 Spielwert
-  Im Paket: 3,6 Spielwert
+  In dieser Version: 3,6 Spielwert
   +60 %.
 Seitlicher Kettengrip
   Original: 1 Spielwert
-  Im Paket: 2,4 Spielwert
+  In dieser Version: 2,4 Spielwert
   +140 %. Mehr Grip ist keine automatische Lenkkorrektur.
 Lenkgeschwindigkeit
   Original: 0,28 Spielwert
-  Im Paket: 0,34 Spielwert
+  In dieser Version: 0,34 Spielwert
   +21,4286 %.
 Drehen auf der Stelle
   Original: 0,44 Spielwert
-  Im Paket: 0,57 Spielwert
+  In dieser Version: 0,57 Spielwert
   +29,5455 %.
 Kettenbreite
   Original: 0,84 m
-  Im Paket: 1,17936 m
+  In dieser Version: 1,17936 m
   30 % breiter als im bisherigen Paket; größere Aufstandsfläche bei unveränderter Masse.
 Kettenmitte seitlich
   Original: 1,08 m
-  Im Paket: 1,30248 m
+  In dieser Version: 1,30248 m
   Außen um die halbe zusätzliche Kettenbreite versetzt; bisherige innere Kettenkante bleibt erhalten.
+
 MULDENKIPPER
-Stand 1.3.1: mehr Muldenvolumen durch Breite; Länge und Heckklappenpositionen wieder wie beim Original. Entleerung im Spiel noch nicht bestätigt.
+STANDARD: Originaldaten von Steam-Build 27290801. Die früheren Paket-Anpassungen sind entfernt.
 Muldenform / nominelles Volumen
   Original: Original
-  Im Paket: Breite +25 %, Länge/Höhe original
-  Etwa 25 % mehr geometrisches Volumen. Keine Zusage einer bestimmten zusätzlichen Nutzlast.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Motorleistung
   Original: 170 kW
-  Im Paket: 225 kW
-  +32,3529 %.
+  In dieser Version: 170 kW
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Zugkraft
   Original: 150 kN
-  Im Paket: 210 kN
-  +40 %.
+  In dieser Version: 150 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Halbe Bodenbreite der Mulde
   Original: 0,7 m
-  Im Paket: 0,875 m
-  +25 %. Doppelter Wert entspricht der gesamten Bodenbreite.
+  In dieser Version: 0,7 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Halbe obere Muldenbreite
   Original: 1,3 m
-  Im Paket: 1,625 m
-  +25 %.
+  In dieser Version: 1,3 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Vordere Muldenbegrenzung
   Original: 3,58 m
-  Im Paket: 3,58 m
-  Ursprüngliche Länge wiederhergestellt.
+  In dieser Version: 3,58 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Beginn des Auslaufbereichs
   Original: -0,45 m
-  Im Paket: -0,45 m
-  Originalwert beibehalten.
+  In dieser Version: -0,45 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Hintere Auslaufkante
   Original: -1,2 m
-  Im Paket: -1,2 m
-  Originalwert beibehalten.
+  In dieser Version: -1,2 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Neigung der vorderen Muldenwand
   Original: 11,7 °
-  Im Paket: 11,7 °
-  Originalwert beibehalten.
+  In dieser Version: 11,7 °
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Maximaler Kippwinkel der Mulde
   Original: 56 °
-  Im Paket: 56 °
-  Originalwert; keine steilere Hubbewegung hinzugefügt.
+  In dieser Version: 56 °
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kraft des Kippantriebs
   Original: 300 kN
-  Im Paket: 400 kN
-  +33,3333 %.
+  In dieser Version: 300 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kippgeschwindigkeit
   Original: 0,25 Spielwert
-  Im Paket: 0,22 Spielwert
-  -12 %.
+  In dieser Version: 0,25 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Mulde
   Original: 3000 kg
-  Im Paket: 3750 kg
-  +25 %.
+  In dieser Version: 3000 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Masse vorderer Fahrzeugkörper
   Original: 9000 kg
-  Im Paket: 10000 kg
-  +11,1111 %.
+  In dieser Version: 9000 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Masse hinterer Fahrzeugkörper
   Original: 5500 kg
-  Im Paket: 6500 kg
-  +18,1818 %.
+  In dieser Version: 5500 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Spurweite
   Original: 2,18 m
-  Im Paket: 2,398 m
-  +10 %.
+  In dieser Version: 2,18 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Reifenbreite
   Original: 0,6 m
-  Im Paket: 0,66 m
-  +10 %.
+  In dieser Version: 0,6 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Vertikale Achsposition
   Original: -0,2613 m
-  Im Paket: -0,1413 m
-  Aufhängung um 0,12 m versetzt. Kein gemessener Schwerpunktwert.
+  In dieser Version: -0,2613 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Vertikale Pendelachsposition
   Original: -0,43 m
-  Im Paket: -0,31 m
-  Aufhängung um 0,12 m versetzt.
+  In dieser Version: -0,43 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Federungsfrequenz
   Original: 2,2 Hz
-  Im Paket: 2,5 Hz
-  +13,6364 %.
+  In dieser Version: 2,2 Hz
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Federungsdämpfung
   Original: 0,6 Spielwert
-  Im Paket: 0,85 Spielwert
-  +41,6667 %.
+  In dieser Version: 0,6 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Reifenfederungsfrequenz
   Original: 2,2 Hz
-  Im Paket: 2,5 Hz
-  +13,6364 %.
+  In dieser Version: 2,2 Hz
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Reifendämpfung
   Original: 0,6 Spielwert
-  Im Paket: 0,85 Spielwert
-  +41,6667 %.
+  In dieser Version: 0,6 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Lenkgeschwindigkeit
   Original: 0,6 Spielwert
-  Im Paket: 0,45 Spielwert
-  -25 %.
+  In dieser Version: 0,6 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Rollwinkel der Gelenkverbindung
   Original: 15 °
-  Im Paket: 12 °
-  -20 %. Begrenzt die Gelenkbewegung, garantiert keinen Schutz vor Umkippen.
+  In dieser Version: 15 °
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
+
 GROSSER RADLADER
-Mehr Leistung, größere Standardschaufel und höherer oberer Hubwinkel. Zusätzliche Heckmasse und breitere Spur verbessern die konfigurierte Standfestigkeit.
+STANDARD: Originaldaten von Steam-Build 27290801. Die früheren Paket-Anpassungen sind entfernt.
 Standardschaufel: Abmessungen / Volumen
   Original: 100 % / 100 %
-  Im Paket: 108 % / ca. 125,97 %
-  Arbeitsbereich der Schaufel um 8 % je Richtung vergrößert. Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: 100 % / 100 %
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Motorleistung
   Original: 194 kW
-  Im Paket: 242,5 kW
-  +25 %.
+  In dieser Version: 194 kW
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Zugkraft
   Original: 243 kN
-  Im Paket: 303,75 kN
-  +25 %.
+  In dieser Version: 243 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Hubkraft des Arms
   Original: 278,6 kN
-  Im Paket: 390,04 kN
-  +40 %.
+  In dieser Version: 278,6 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kippkraft der Schaufel
   Original: 343,7 kN
-  Im Paket: 481,18 kN
-  +40 %.
+  In dieser Version: 343,7 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Oberer Hubwinkel des Arms
   Original: 43,925 °
-  Im Paket: 65 °
-  +47,9795 %. Seit Version 1.2.2 enthalten. Keine Verlängerung des Arms.
+  In dieser Version: 43,925 °
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Armlänge
   Original: 3,140561 m
-  Im Paket: 3,140561 m
-  Originalwert beibehalten.
+  In dieser Version: 3,140561 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Hintere Fahrzeugmasse
   Original: 15280 kg
-  Im Paket: 19100 kg
-  +25 %.
+  In dieser Version: 15280 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Hinterer Schwerpunktparameter
   Original: -1,353 m
-  Im Paket: -1,48 m
-  Gewichtsschwerpunkt des hinteren Körpers weiter nach hinten gesetzt.
+  In dieser Version: -1,353 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Spurweite
   Original: 2,266 m
-  Im Paket: 2,4926 m
-  +10 %.
+  In dieser Version: 2,266 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Reifenbreite
   Original: 0,66 m
-  Im Paket: 0,726 m
-  +10 %.
+  In dieser Version: 0,66 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Vertikale Achsposition
   Original: -0,2981 m
-  Im Paket: -0,1781 m
-  Um 0,12 m versetzt.
+  In dieser Version: -0,2981 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Vertikale Radnabenposition
   Original: -0,4642 m
-  Im Paket: -0,3442 m
-  Um 0,12 m versetzt.
+  In dieser Version: -0,4642 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Reifendämpfung
   Original: 0,6 Spielwert
-  Im Paket: 0,85 Spielwert
-  +41,6667 %.
+  In dieser Version: 0,6 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Lenkgeschwindigkeit
   Original: 0,9 Spielwert
-  Im Paket: 0,7 Spielwert
-  -22,2222 %.
+  In dieser Version: 0,9 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Rollwinkel der Gelenkverbindung
   Original: 13 °
-  Im Paket: 10 °
-  -23,0769 %. Kein gemessener globaler Kippgrenzwinkel.
+  In dieser Version: 13 °
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Standardschaufel
   Original: 1670 kg
-  Im Paket: 2104 kg
-  +25,988 %.
+  In dieser Version: 1670 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
+
 BAGGER
-Mehr Motor- und Pumpenleistung, stärkere Hydraulik, verbreiterte Ketten und niedrigere konfigurierte Schwerpunktpositionen. Neue Spielmodellteile bleiben erhalten.
+STANDARD: Originaldaten von Steam-Build 27290801. Die früheren Paket-Anpassungen sind entfernt.
 Motorleistung
   Original: 299 kW
-  Im Paket: 373,75 kW
-  +25 %.
+  In dieser Version: 299 kW
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Zugkraft
   Original: 1230 kN
-  Im Paket: 1537,5 kN
-  +25 %.
+  In dieser Version: 1230 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Hydraulikpumpenleistung
   Original: 161 kW
-  Im Paket: 201,25 kW
-  +25 %.
+  In dieser Version: 161 kW
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kraft Hauptarm
   Original: 131,44 kN
-  Im Paket: 177,444 kN
-  +35 %.
+  In dieser Version: 131,44 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kraft vorderer Arm
   Original: 97,648 kN
-  Im Paket: 131,8248 kN
-  +35 %.
+  In dieser Version: 97,648 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kraft Schaufelantrieb
   Original: 191,7 kN
-  Im Paket: 258,795 kN
-  +35 %.
+  In dieser Version: 191,7 kN
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Unterwagen
   Original: 31500 kg
-  Im Paket: 34650 kg
-  +10 %.
+  In dieser Version: 31500 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Schwerpunktparameter Unterwagen (Höhe)
   Original: -0,279 m
-  Im Paket: -0,479 m
-  Um 0,20 m nach unten gesetzt.
+  In dieser Version: -0,279 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Schwerpunktparameter Oberwagen (Höhe)
   Original: 1,1253 m
-  Im Paket: 0,8253 m
-  -26,6596 %. Um 0,30 m nach unten gesetzt.
+  In dieser Version: 1,1253 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Schwerpunktparameter Oberwagen (Längsrichtung)
   Original: -1,5066 m
-  Im Paket: -1,7066 m
-  Um 0,20 m nach hinten gesetzt.
+  In dieser Version: -1,5066 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kettenabstand von der Fahrzeugmitte
   Original: 1,2741 m
-  Im Paket: 1,465215 m
-  +15 %. Ketten und zugehörige Unterwagenteile 15 % breiter.
+  In dieser Version: 1,2741 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Breite der Laufrollen / Ketteneinheit
   Original: 0,93 m
-  Im Paket: 1,0695 m
-  +15 %.
+  In dieser Version: 0,93 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Bewegungsrate des Hauptarms
   Original: 0,269 Spielwert
-  Im Paket: 0,2152 Spielwert
-  -20 %. Bestehende langsamere Armreaktion beibehalten.
+  In dieser Version: 0,269 Spielwert
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Anlaufzeit des Arms
   Original: 0,15 s
-  Im Paket: 0,25 s
-  +66,6667 %. Hydraulik-Abstimmung; keine Änderung persönlicher Tastenbelegungen.
+  In dieser Version: 0,15 s
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
+
 SCHAUFELN & LÖFFEL
-Arbeits- und Ladegeometrie vergrößert. Geometrisches Volumen und tatsächlich transportierbare Masse sind verschiedene Größen.
+STANDARD: Originaldaten von Steam-Build 27290801. Die früheren Paket-Anpassungen sind entfernt.
 Bagger: Standardschaufel – Arbeitsbereich
   Original: Original
-  Im Paket: Abmessungen +8 % je Richtung
-  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Bagger: Standardschaufel – Massenparameter
   Original: 800 kg
-  Im Paket: 1008 kg
-  +26 %.
+  In dieser Version: 800 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Bagger: Planierlöffel – Arbeitsbereich
   Original: Original
-  Im Paket: Abmessungen +8 % je Richtung
-  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Bagger: Planierlöffel – Massenparameter
   Original: 1226 kg
-  Im Paket: 1544 kg
-  +25,938 %.
+  In dieser Version: 1226 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Bagger: Felsschaufel – Arbeitsbereich
   Original: Original
-  Im Paket: Abmessungen +8 % je Richtung
-  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Bagger: Felsschaufel – Massenparameter
   Original: 800 kg
-  Im Paket: 1008 kg
-  +26 %.
+  In dieser Version: 800 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Radlader: Standardschaufel – Arbeitsbereich
   Original: Original
-  Im Paket: Abmessungen +8 % je Richtung
-  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Radlader: Standardschaufel – Massenparameter
   Original: 1670 kg
-  Im Paket: 2104 kg
-  +25,988 %.
+  In dieser Version: 1670 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Radlader: Planierlöffel – Arbeitsbereich
   Original: Original
-  Im Paket: Abmessungen +8 % je Richtung
-  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Radlader: Planierlöffel – Massenparameter
   Original: 1860 kg
-  Im Paket: 2343 kg
-  +25,9677 %.
+  In dieser Version: 1860 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Radlader: Felsschaufel – Arbeitsbereich
   Original: Original
-  Im Paket: Abmessungen +8 % je Richtung
-  Ca. +25,97 % geometrisches Volumen; Kupplungs-/Befestigungsbereiche gezielt beibehalten.
+  In dieser Version: Original
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Radlader: Felsschaufel – Massenparameter
   Original: 1670 kg
-  Im Paket: 2104 kg
-  +25,988 %.
+  In dieser Version: 1670 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
+
 FELSGREIFER
-Bewegliche Greiferbaugruppe um 20 % vergrößert; Gelenke und Hydraulikzylinder passend dazu angepasst. Stationärer Montagebereich bleibt erhalten.
+STANDARD: Originaldaten von Steam-Build 27290801. Die früheren Paket-Anpassungen sind entfernt.
 Bewegliche Baugruppe
   Original: 100 %
-  Im Paket: 120 %
-  Betrifft Rotor und Greiferbacken; keine Vergrößerung des festen Montageblocks.
+  In dieser Version: 100 %
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Arbeitsbreite
   Original: 1,15 m
-  Im Paket: 1,38 m
-  +20 %.
+  In dieser Version: 1,15 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Rotor
   Original: 400 kg
-  Im Paket: 691 kg
-  +72,75 %.
+  In dieser Version: 400 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Greiferbacke A
   Original: 350 kg
-  Im Paket: 605 kg
-  +72,8571 %.
+  In dieser Version: 350 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Greiferbacke B
   Original: 250 kg
-  Im Paket: 432 kg
-  +72,8 %.
+  In dieser Version: 250 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Massenparameter Fangelement
   Original: 200 kg
-  Im Paket: 346 kg
-  +73 %.
+  In dieser Version: 200 kg
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
+
 DYNAMIT
-Die vier konfigurierten Wirkungsradien sind gegenüber dem aktuellen Steam-Original um 50 % größer. Sonstige Sprengparameter bleiben bestehen.
+STANDARD: Originaldaten von Steam-Build 27290801. Die früheren Paket-Anpassungen sind entfernt.
 Sprengradius
   Original: 2 m
-  Im Paket: 3 m
-  +50 %.
+  In dieser Version: 2 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Kraterradius
   Original: 3 m
-  Im Paket: 4,5 m
-  +50 %.
+  In dieser Version: 3 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Erd-Wirkungsradius
   Original: 2,5 m
-  Im Paket: 3,75 m
-  +50 %.
+  In dieser Version: 2,5 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
 Fels-/Erd-Wirkungsradius
   Original: 1,5 m
-  Im Paket: 2,25 m
-  +50 %.
+  In dieser Version: 1,5 m
+  Originalzustand dieses Steam-Builds; frühere Mod-Anpassung entfernt.
+
 KOMPATIBILITÄT & BEDIENUNG
-Das Paket ersetzt die bestehenden Fahrzeuge. Installer 1.3.2 erweitert nur die Anzeige; die eingebauten Fahrzeugdaten entsprechen exakt Version 1.3.1.
+Nur Bulldozer 1.4.1. Alle anderen Archivdaten entsprechen dem Original dieses Steam-Builds.
 Unterstütztes Spiel
   Original: Steam-Original
-  Im Paket: Build 27290801 / 0.2.0 5c25db8fe242
+  In dieser Version: Build 27290801 / 0.2.0 5c25db8fe242
   Andere Spielexe/Archive werden abgelehnt.
 Persönliche Tastenbelegung
   Original: Deine Einstellungen
-  Im Paket: Unverändert
+  In dieser Version: Unverändert
   Kein Tastatur-, Maus- oder Controller-Preset enthalten.
 Automatische Geradeauskorrektur
   Original: Nicht Bestandteil des Originals
-  Im Paket: Nicht enthalten
+  In dieser Version: Nicht enthalten
   Der entfernte Bulldozer-Helfer wird nicht mitinstalliert.
 Original wiederherstellen
   Original: Steam-Build 27290801
-  Im Paket: Exakt derselbe Original-Build
+  In dieser Version: Exakt derselbe Original-Build
   Buildbezogene Sicherung und Prüfsummen; kein Zurücksetzen auf einen älteren Spielbuild.
 Multiplayer
   Original: Gleiche Spielversion erforderlich
-  Im Paket: Zusätzlich gleiche Fahrzeugdaten auf beiden PCs
-  Version 1.3.2 enthält dieselben Fahrzeugdaten wie 1.3.1.
+  In dieser Version: Zusätzlich gleiche Fahrzeugdaten auf beiden PCs
+  Beide Spieler benötigen dieselbe Nur-Bulldozer-Version 1.4.1.
 Aktuelles Baggermodell
   Original: Neuer Tiltrotator / neue Kupplung
-  Im Paket: Aktuelle Spielteile bleiben erhalten
+  In dieser Version: Aktuelle Spielteile bleiben erhalten
   Native Steuerungs- und Modellkorrekturen des Spielupdates werden weiterverwendet.
 
 VERSIONSVERLAUF
 
+1.4.1 – Nur Bulldozer; alles andere Standard
+Nur fünf Bulldozer-Dateien im Payload. Alle übrigen 818 Archivressourcen entsprechen dem Steam-Original, einschließlich aller anderen Fahrzeuge und Dynamit. Konvertiert bekannte Komplettpakete dieses Builds ohne deren andere Upgrades zu behalten.
+
+FRÜHERE PAKETE (HISTORISCH, NICHT DER AKTIVE UMFANG)
 1.4.0 – Nur Bulldozer: 810 kW / 1620 kN, Schild 7,00 × 2,50 m, breitere Ketten
 Motorleistung und maximale Zugkraft +80 % gegenüber 1.3.1/1.3.2. Kettenbreite +30 % bei gleicher Masse; Schneidkante in der Modellgeometrie auf vorheriger Höhe. Alle übrigen Paketressourcen unverändert. Keine automatische Geradeaushilfe und keine Änderung persönlicher Tastenbelegungen.
 
@@ -490,50 +488,21 @@ Bulldozer vergrößert und verstärkt; Muldenkipper mit größerer Mulde und Sta
 
 Der experimentelle separate Geradeaus-Helfer wurde entfernt und ist in diesem Paket nicht enthalten.
 
-PRÜFUNGEN 1.4.0
+PRÜFUNGEN 1.4.1
 
-Modell/Kollisions-/LOD-Bezüge, 7-m-Modellbreite, erhaltene Schneidkantenhöhe, 30-%-Kettengeometrie, unveränderte andere 32 Payload-Ressourcen, Archivintegrität und Erhalt aller 787 nativen Ressourcen außerhalb des Pakets geprüft.
-Installation, echte Aktualisierung von Fahrzeugdaten 1.3.1/1.3.2, Wiederholung, exakte Original-Wiederherstellung und Schutzprüfungen auf isolierten Kopien geprüft. UI-Suchfilter und TXT-Inhalt geprüft.
+Fünf Bulldozer-Payload-Dateien byte-identisch zur Bulldozer-Ausführung aus 1.4.0.
+Alle anderen 818 Ressourcen gegen die echte native Basis geprüft; Originalzustand einschließlich Fahrzeuge, Anbaugeräte und rock.toml/Dynamit bestätigt.
+Installation, echte Konvertierung vom Komplettpaket 1.4.0, Wiederholung, exakte Original-Wiederherstellung und Schutzprüfungen auf isolierten Kopien geprüft.
+UI-Suche, Detaildaten und TXT-Inhalt geprüft.
 
-Nicht im Spiel geprüft: tatsächliche Erd-Schubmasse, Einsinken/Spurbildung, Lenkverhalten, Straßenbeschädigung und Zwei-PC-Mehrspieler. Größere Aufstandsfläche bei gleicher Masse reduziert rechnerisch den statischen Flächendruck auf ca. 76,9 % des vorherigen Werts; dies ist keine Messung der Spurtiefe.
+Nicht im Spiel geprüft: Einsinken, Spurtiefe, tatsächliche Schubleistung und Zwei-PC-Mehrspieler.
 
-DATEIEN IM PAKET
-machines/dozer.coarse — 1121116 Bytes
-machines/dozer.mesh — 7388896 Bytes
-machines/dozer.toml — 6310 Bytes
-machines/dozer.walk.toml — 278940 Bytes
-machines/dozer_rig.toml — 19885 Bytes
-machines/excavator.coarse — 2197984 Bytes
-machines/excavator.excavator_bucket.walk.toml — 30750 Bytes
-machines/excavator.mesh — 11336344 Bytes
-machines/excavator.toml — 33779 Bytes
-machines/excavator.walk.toml — 233980 Bytes
-machines/hauler.coarse — 1327004 Bytes
-machines/hauler.mesh — 8180148 Bytes
-machines/hauler.toml — 5389 Bytes
-machines/hauler.walk.toml — 267074 Bytes
-machines/hauler_rig.toml — 1093 Bytes
-machines/large_loader.bucket.walk.toml — 21395 Bytes
-machines/large_loader.coarse — 1478236 Bytes
-machines/large_loader.mesh — 8306912 Bytes
-machines/large_loader.toml — 12985 Bytes
-machines/large_loader.walk.toml — 149779 Bytes
-machines/loader_planing_bucket.coarse — 37532 Bytes
-machines/loader_planing_bucket.mesh — 114224 Bytes
-machines/loader_planing_bucket.toml — 3413 Bytes
-machines/loader_rock_bucket.coarse — 58088 Bytes
-machines/loader_rock_bucket.mesh — 435120 Bytes
-machines/loader_rock_bucket.toml — 8106 Bytes
-machines/planing_bucket.coarse — 25460 Bytes
-machines/planing_bucket.mesh — 212752 Bytes
-machines/planing_bucket.toml — 3648 Bytes
-machines/rock_bucket.coarse — 67364 Bytes
-machines/rock_bucket.mesh — 455104 Bytes
-machines/rock_bucket.toml — 5661 Bytes
-machines/rock_claw.coarse — 79388 Bytes
-machines/rock_claw.mesh — 423880 Bytes
-machines/rock_claw.toml — 8921 Bytes
-rock.toml — 1142 Bytes
+AKTIVE MOD-DATEIEN
+machines/dozer.coarse
+machines/dozer.mesh
+machines/dozer.toml
+machines/dozer.walk.toml
+machines/dozer_rig.toml
 
 Zielarchiv SHA-256:
-f60694e46f83401f4a431f94c9dbf0a0d2a85f4e32aa76c9c8ba7d0bd96c3369
+21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d

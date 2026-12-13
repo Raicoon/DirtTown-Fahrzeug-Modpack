@@ -1,11 +1,11 @@
-# Build notes
+# Build notes — Bulldozer only 1.4.1
 
-Version 1.4.0 targets Steam Build 27290801. Only four dozer payload files change; the other 32 payload files and 787 unrelated native resources are unchanged.
+Targets Dirt Town Steam Build 27290801. The active payload is exactly five dozer files, byte-identical to their 1.4.0 versions. All 818 other archive resources use the verified native bytes, including every other vehicle and dynamite.
 
-For an installer rebuild on Windows with .NET Framework 4.x, extract Payload.zip, Sources.zip, ModManifest.json, LIESMICH.txt and Aenderungen.json from the 1.4.0 EXE into src/resources using Assembly.GetManifestResourceStream, without running its entry point. Run src/Build-Setup.ps1. The source ZIP contains the exact generated C# source and detail data. Recompilation is not claimed byte-identical.
+For a C# installer rebuild on Windows with .NET Framework 4.x, extract Payload.zip, Sources.zip, ModManifest.json, LIESMICH.txt and Aenderungen.json from the 1.4.1 EXE into src/resources using Assembly.GetManifestResourceStream without running the entry point, then run src/Build-Setup.ps1. The source ZIP contains the generated C# source and detail data; byte-identical recompilation is not claimed.
 
-src/Build-Dozer-140.py documents the new geometry pipeline. It expects the Windows development checkout and private native fixture under RUNNER_TEMP/Dozer140 via the protected receiver. The native archive and game executable are verified by SHA-256 and are not distributed. The old src/build_update.py and generators document earlier rebases and are not standalone 1.4.0 end-user commands.
+src/Build-Dozer-Only-141.py documents the new protected Windows build pipeline. It expects the development checkout and private native fixture under RUNNER_TEMP/OnlyDozer141. It imports the earlier Build-Dozer-140.py for its TOML comparison utility, alongside archive.py and asset_helpers.py; those remain in this repository. Historical generation scripts are not active end-user mods. Native original archives/executables and private saves are not distributed.
 
-The current pipeline starts from the verified public 1.3.2 payload, enlarges the blade around its prior lowest plane, widens track/shoe geometry and physics contact width, updates matching collision/LOD references, regenerates the canonical archive, and runs isolated install/upgrade/restore and UI checks. Personal binding files are preserved. No automatic heading helper is included.
+The installer reconstructs the native prefix from a recognized original/complete-pack archive before applying the five-file dozer payload. It uses the existing build-specific native backup, validates all hashes, and can restore the exact original. The embedded manifest is tk-dozer-only, with an explicit five-file allow-list. Personal saves and bindings are preserved.
 
-See releases/v1.4.0/validation.json, installer-tests.txt and ui-tests.txt for the checked scope. Native handling, sinking/ruts and multiplayer remain untested. Target archive SHA-256: f60694e46f83401f4a431f94c9dbf0a0d2a85f4e32aa76c9c8ba7d0bd96c3369.
+Readback, actual full-pack-to-dozer-only conversion, install/repeat/restore, guards, UI filters and UTF-8 labels passed isolated checks. Native driving, sinking and two-PC multiplayer remain untested. Target archive SHA-256: 21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d.

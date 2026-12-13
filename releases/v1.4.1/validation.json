@@ -1,0 +1,25 @@
+{
+  "version": "1.4.1",
+  "scope": "bulldozer only; all other archive resources native",
+  "game_build": "27290801",
+  "installer_sha256": "764f19be28bc15392110e7484b85ad7023a2492361981717868922d2717a5fa6",
+  "installer_size": 2833408,
+  "target_sha256": "21677fcb201f9910d9745dc646c55968769336fc90cc440fb1262c60fe13805d",
+  "previous_full_pack_sha256": "f60694e46f83401f4a431f94c9dbf0a0d2a85f4e32aa76c9c8ba7d0bd96c3369",
+  "payload_names": [
+    "machines/dozer.coarse",
+    "machines/dozer.mesh",
+    "machines/dozer.toml",
+    "machines/dozer.walk.toml",
+    "machines/dozer_rig.toml"
+  ],
+  "payload_files": 5,
+  "dozer_payload_identical_to_1_4_0": true,
+  "non_dozer_native_resources": 818,
+  "dynamite_native": true,
+  "all_other_vehicles_native": true,
+  "installer_tests": "PASS",
+  "ui_tests": "PASS",
+  "ui_utf8_text_checked": true,
+  "live_gameplay_tested": false
+}

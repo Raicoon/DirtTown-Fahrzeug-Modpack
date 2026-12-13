@@ -1,0 +1,12 @@
+{
+  "build_run": 49128595514,
+  "artifact_id": 16682571347,
+  "artifact_sha256": "21b4cdf883b883af1dabb6d3ac315688ce9d3b0d10777652fd77525a13d847ef",
+  "installer_sha256": "764f19be28bc15392110e7484b85ad7023a2492361981717868922d2717a5fa6",
+  "version": "1.4.1",
+  "scope": "bulldozer only",
+  "payload_files": 5,
+  "non_dozer_resources_native": 818,
+  "previous_full_pack_conversion_tested": true,
+  "live_gameplay_tested": false
+}
