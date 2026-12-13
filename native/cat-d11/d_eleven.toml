@@ -1,0 +1,304 @@
+# Original native D11-inspired machine. Real specs and game tuning: see SPECIFICATIONS.md.
+name = "Cat D11 U - Raicoon"
+
+[scripts]
+step = "d_eleven.luau"
+
+[model]
+file = "d_eleven.mesh"
+rig = "d_eleven_rig.toml"
+axes = ["left", "up", "forward"]
+color = [0.965, 0.725, 0.078]
+trim = [0.11, 0.12, 0.13]
+station_color = [0.965, 0.725, 0.078]
+inside = ["operator_seat"]
+
+[[body]]
+name = "hull"
+part = "frame"
+mass = 80000
+center_of_mass = [0.0, 1.48, -0.32]
+inertia_box = [1.32, 1.80, 2.90]
+friction = 0.6
+damping = { linear = 0.05, angular = 0.30 }
+hull = true
+shape = [
+ { box = [1.14, 0.28, 2.725], at = [0.0, 1.08, -0.05], grains = true },
+ { box = [1.25, 0.25, 2.925], at = [0.0, 1.50, -0.45], grains = true },
+ { box = [1.12, 0.65, 1.40], at = [0.0, 2.35, 1.43], grains = true },
+ { box = [1.07, 0.98, 1.10], at = [0.0, 3.40, -1.10], grains = true },
+ { box = [1.30, 0.50, 0.65], at = [0.0, 2.20, -2.35], grains = true }
+]
+
+[[body]]
+name = "push_frame"
+part = "lift_frame"
+origin = [0.0, 1.10, -1.80]
+mass = 6800
+center_of_mass = [0.0, 1.18, 1.20]
+inertia_box = [2.05, 0.28, 3.16]
+friction = 0.6
+sleeps = false
+shape = [
+ { box = [0.135, 0.175, 3.09], at = [1.96, 1.14, 1.29], ground = false, grains = true },
+ { box = [0.135, 0.175, 3.09], at = [-1.96, 1.14, 1.29], ground = false, grains = true },
+ { box = [1.98, 0.14, 0.25], at = [0.0, 1.18, 4.18], ground = false, grains = true }
+]
+
+[[body]]
+name = "blade"
+part = "blade"
+origin = [0.0, 1.18, 4.52]
+mass = 12000
+center_of_mass = [0.0, 1.42, 4.76]
+inertia = "shapes"
+cut = { sharpness = 0.02, face = { width = 6.34, height = 2.70, thickness = 0.14, at = [0.0, 1.18, 4.52] } }
+shape = [
+ { profile = [[-1.05,0.60],[-0.78,0.38],[-0.35,0.17],[0.15,0.03],[0.75,0.03],[1.25,0.16],[1.65,0.38]], width = 6.34, thickness = 0.14, at = [0.0,1.18,4.52], grains = true },
+ { box = [0.07,1.30,0.40], at = [-3.10,1.45,5.25], grains = true },
+ { box = [0.07,1.30,0.40], at = [3.10,1.45,5.25], grains = true }
+]
+
+[[body]]
+name = "rear_ripper"
+part = "ripper"
+origin = [0.0, 1.65, -3.15]
+mass = 8024
+center_of_mass = [0.0, 1.25, -4.25]
+inertia_box = [1.15, 0.85, 1.0]
+friction = 0.65
+shape = [
+ { box = [1.15,0.255,0.255], at = [0.0,1.60,-4.23], grains = true },
+ { box = [0.23,0.75,0.28], at = [0.0,0.90,-4.65], grains = true }
+]
+
+[[joint]]
+name = "lift"
+kind = "hinge"
+parent = "hull"
+child = "push_frame"
+at = [0.0, 1.10, -1.80]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -10
+max_deg = 15
+
+[[joint]]
+name = "blade_mount"
+kind = "gimbal"
+parent = "push_frame"
+child = "blade"
+at = [0.0, 1.18, 4.52]
+axes = [
+ { name = "level", axis = [1.0,0.0,0.0], set = true, reads = "lift" },
+ { name = "tilt", axis = [0.0,0.0,-1.0], min_deg = -10, max_deg = 10 },
+ { name = "pitch", axis = [-1.0,0.0,0.0], min_deg = -5, max_deg = 5 }
+]
+
+[[joint]]
+name = "rip_lift"
+kind = "hinge"
+parent = "hull"
+child = "rear_ripper"
+at = [0.0, 1.65, -3.15]
+axis = [1.0,0.0,0.0]
+min_deg = -12
+max_deg = 35
+
+[[ram]]
+name = "lift_ram"
+joint = "lift"
+pump = "pump"
+ask = "blade_lift.value"
+rate_deg = 12
+force = 1650000
+lever = 3.0
+inertia = 120000
+float_relief = 32000
+
+[[ram]]
+name = "tilt_ram"
+joint = "blade_mount.tilt"
+pump = "pump"
+ask = "blade_tilt.value"
+rate_deg = 10
+force = 750000
+lever = 2.3
+inertia = 42000
+
+[[ram]]
+name = "pitch_ram"
+joint = "blade_mount.pitch"
+pump = "pump"
+ask = "blade_pitch.value"
+rate_deg = 8
+force = 650000
+lever = 1.2
+inertia = 25000
+
+[[ram]]
+name = "ripper_ram"
+joint = "rip_lift"
+pump = "pump"
+ask = "ripper_lift.value"
+rate_deg = 16
+force = 661000
+lever = 1.0
+inertia = 17000
+
+[[track_pair]]
+name = "tracks"
+x = 1.448
+axle_y = 0.79
+stations = 8
+spacing = 0.634857143
+radius = 0.75
+width = 0.710
+seat = 0.002
+friction = 1.0
+keyed = 1.0
+shear_gain = 1.0
+wear = 1.0
+flat_length = 0.634857143
+longitudinal_friction = 1.6
+lateral_friction = 1.0
+rolling_resistance = 0.05
+compact_depth = 0.18
+
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 1.6
+idle_rpm = 600
+rated_rpm = 1800
+power = 634000
+governor = { range = "range.position", range_rpm = [1150,1500,1800], load_rpm = 350, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "travel.left"
+right = "travel.right"
+brake = "brake.value"
+range = { share = "range.value" }
+rimpull = 1450000
+top_speed = 3.30
+stroke_s = 0.65
+brake_rise_s = 0.15
+pivot_speed = 0.35
+turn_speed = 0.25
+load_sense = 1.0
+
+[[seat]]
+name = "cab"
+body = "hull"
+eye = [0.0,3.83,-1.05]
+spring = { hz = 1.6, damping = 0.40, travel = 0.035 }
+part = "operator_seat"
+fov_deg = 80
+chase_focus = { body = "hull", at = [0.0,2.0,0.5], up = 1.0 }
+
+[[control]]
+name = "throttle"
+label = "Travel"
+kind = "axis"
+ends = ["reverse","forward"]
+key = "W / S"
+pad = "-LS y"
+stick = "-left y"
+
+[[control]]
+name = "turn"
+label = "Steering"
+kind = "axis"
+ends = ["left","right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+key = "Space"
+
+[[control]]
+name = "range"
+label = "Drive range"
+kind = "select"
+positions = [0.35,0.65,1.0]
+start = 2
+
+[[control]]
+name = "blade_lift"
+label = "Blade lift"
+kind = "axis"
+ends = ["lower","raise"]
+key = "Down / Up"
+pad = "LB + RS y"
+stick = "right y"
+
+[[control]]
+name = "blade_tilt"
+label = "Blade tilt"
+kind = "axis"
+ends = ["right down","left down"]
+key = "Left / Right"
+pad = "LB + -RS x"
+stick = "-right x"
+
+[[control]]
+name = "blade_pitch"
+label = "Blade pitch"
+kind = "axis"
+ends = ["forward","back"]
+key = "Z / X"
+
+[[control]]
+name = "ripper_lift"
+label = "Ripper lift"
+kind = "axis"
+ends = ["lower","raise"]
+key = "Q / E"
+pad = "d-pad down / d-pad up"
+
+[[control]]
+name = "horn"
+label = "Horn"
+kind = "hold"
+key = "M"
+
+[[filter]]
+name = "travel"
+throttle = "throttle.value"
+steer = "turn.value"
+
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.20
+load_lift = 0.40
+cylinders = 12
+pipe_m = 1.6
+muffler_m = 0.8
+stack_m = 1.2
+knock = 0.7
+block_modes_hz = [450,800,1250,2200,3200]
+valves = 1.0
+turbo = 1.0
+spool_s = 1.0
+fan = 1.0
+wander = 0.012
+samples = [{file = "idle.wav",rpm = 600},{file = "work.wav",rpm = 1800}]
+sample_gain = 0.8
+sample_load_db = 3
+
+[[horn]]
+control = "horn"
+file = "horn.wav"
+release_s = 0.2
+pitch = 1.0

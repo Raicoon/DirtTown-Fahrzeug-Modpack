@@ -1,0 +1,43 @@
+{
+  "status": "offline_checks_passed",
+  "in_game_test": "NOT_RUN",
+  "workshop_upload": "NOT_RUN",
+  "checker_commit": "2d7177968963f742551bfb943e6dd79d0b20b256",
+  "checker_errors": [],
+  "checker_notes": [],
+  "checks": 55677,
+  "nodes": 133,
+  "ranges": 127,
+  "vertices": 49972,
+  "triangles": 27628,
+  "mesh_bytes": 1741828,
+  "blade_bounds_m": [
+    [
+      -3.1700000762939453,
+      0.1300000697374344,
+      4.020000219345093
+    ],
+    [
+      3.1700000762939453,
+      2.8299999982118607,
+      6.000000238418579
+    ]
+  ],
+  "files": {
+    "d_eleven.jpg": "0104f41e91b84423fec4ddbe7b58cd327f96d9430e09331b0c6a64b5d0f9bde7",
+    "d_eleven.luau": "1a6f2b25163fc824ab163f3fe4cd0352a1b30a858fe125bb216f269fdb4ba428",
+    "d_eleven.mesh": "3123ebe0cdd95cabe83c72a4168bd6f027ecc806fc2fc779476aff6c35feaa54",
+    "d_eleven.toml": "51a0fcf117c1f0bb5db08e42df05a9e9df00ca23d467919156257c76c8408116",
+    "d_eleven_rig.toml": "513f8bd149ea270126506a38557c745fd42fa3c9e7604e71f65f44ea1d47e2bc",
+    "horn.wav": "0ab9c85803ceb4cd16970ff0af1970e23470a3fb7b358ca5cc94a422a5e4a9cd",
+    "idle.wav": "d303e90d17b224f3201ba0c8a90c7024c06f0a6f8c67f88cad325a83c6179543",
+    "mod.toml": "7a6ff818906aadf4c0fefd093bb51613e99d72bc5f1ad12bde12f69dd47510aa",
+    "work.wav": "638b74578bffa761db0429588ca34527a89a2efba999f23dcc8782497571ac0a"
+  },
+  "limitations": [
+    "Game may reject fields/ranges not covered by the community checker.",
+    "Driving, digging, hydraulic motion, sound and multiplayer need a live game test.",
+    "Original simplified D11-inspired geometry, not Caterpillar CAD.",
+    "Ripper is articulated and collidable; rock fracture behavior is unverified."
+  ]
+}

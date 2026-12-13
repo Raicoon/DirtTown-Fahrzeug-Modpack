@@ -1,4 +1,16 @@
-# Dirt Town — Bulldozer Only
+# Dirt Town vehicle mods
+
+## New: Cat D11 U native vehicle
+
+An additional D11-inspired crawler with its own original model, 634 kW engine, 106,824 kg mass, 6.34 m U blade, high-drive tracks and rear ripper. **Test release: offline checks passed; in-game testing pending.**
+
+[Download D11 installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/cat-d11-v0.1.0/Cat-D11-0.1.0-Setup.exe) · [D11 release and native ZIP](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/cat-d11-v0.1.0) · [D11 details](native/cat-d11/README.md)
+
+Installs one additive native mod folder. No stock archives or global controls are changed. No Workshop upload has been made.
+
+---
+
+## Existing bulldozer-only archive patch (1.4.2)
 
 **Only the bulldozer is modified. Every other vehicle, attachment and dynamite uses the original game data.**
 

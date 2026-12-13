@@ -1,0 +1,9 @@
+format = 2
+id = "raicoon_cat_d11"
+name = "Cat D11 U - Raicoon"
+author = "Raicoon"
+version = 100
+
+[[item]]
+id = "d_eleven"
+file = "d_eleven.toml"

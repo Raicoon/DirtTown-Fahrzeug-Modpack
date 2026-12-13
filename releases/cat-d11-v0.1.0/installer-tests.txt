@@ -1,0 +1,11 @@
+PASS: first install
+PASS: repeat install backs up outside mods
+PASS: no duplicate mod ID directory
+PASS: transaction rolls back after replacement fault
+PASS: uninstall moves only own mod to backup
+PASS: unchanged \bindings.toml
+PASS: unchanged \mods\unrelated\mod.toml
+PASS: unchanged \saves\keep.save
+PASS: foreign target refused
+Self-test workspace: C:\Users\runneradmin\AppData\Local\Temp\D11InstallerTests-f489d80e896441168a1fee3da5dc165f
+PASS: production GUI binary self-test

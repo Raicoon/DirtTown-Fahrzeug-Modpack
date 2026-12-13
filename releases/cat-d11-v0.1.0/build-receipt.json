@@ -1,0 +1,12 @@
+{
+  "build_run": 49159730220,
+  "build_sha": "6963c0a8b99ca7d2748722df61e6fee406ac989f",
+  "model_build_run": 49159355554,
+  "model_build_sha": "6026c6f9c1675b8b4566dc3a80476080f2907a08",
+  "artifact_digest": "sha256:b0ca17cc057401683c144bfddeb28e6c040aaef963dbbd595953c33d970ce90f",
+  "offline_checked": true,
+  "in_game_tested": false,
+  "workshop_uploaded": false,
+  "installer_sha256": "badcc6ecf991f71d9198531d481d072da2bee2269832e28294a39cf099e41f70",
+  "native_zip_sha256": "3b5d2f6709284290aaee4fad0556fa14913d66cde7ada1a2b666280870932e0c"
+}
