@@ -1,0 +1,39 @@
+name: Inspect dozer geometry
+on:
+  push:
+    branches: [codex/dozer-upgrade-140]
+    paths: [.github/workflows/probe-dozer.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: windows-2022
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - shell: python
+        run: |
+          import os,sys,subprocess,urllib.request,struct,json
+          from pathlib import Path
+          w=Path(os.environ['GITHUB_WORKSPACE']);sys.path.insert(0,str(w/'src'))
+          from generators import excavator as ex
+          r=Path(os.environ['RUNNER_TEMP'])/'Probe';r.mkdir(exist_ok=True)
+          urllib.request.urlretrieve('https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.2/DirtTown-Komplettpaket-1.3.2-Setup.exe',r/'old.exe')
+          ps=r/'x.ps1';ps.write_text("$a=[Reflection.Assembly]::LoadFile($args[0]);$s=$a.GetManifestResourceStream('Payload.zip');$o=[IO.File]::Create($args[1]);$s.CopyTo($o);$o.Dispose();$s.Dispose()")
+          subprocess.run(['powershell','-NoProfile','-File',str(ps),str(r/'old.exe'),str(r/'p.zip')],check=True,capture_output=True)
+          import zipfile
+          b=zipfile.ZipFile(r/'p.zip').read('machines/dozer.mesh')
+          nn,np,nv,ni,po,vo,io,nodes,world,rots,parts=ex.layout(b)
+          out=[]
+          for i,(name,parent,t,q) in enumerate(nodes):
+           if name in ['d5_blade_geo','ext_blade_end_left','ext_blade_end_right','track_left_00','track_right_00','wheel_left_00']:
+            pts=[]
+            for part in parts:
+             if part[0]==i:
+              p,_=ex.components(b,part,vo,io)
+              pts+=list(p.values())
+            out.append({'name':name,'parent':parent,'t':t,'q':q,'world':world[i],'worldq':rots[i],'bounds':[[min(p[k] for p in pts),max(p[k] for p in pts)] for k in range(3)] if pts else None})
+          print('PROBE='+json.dumps(out))
+          
