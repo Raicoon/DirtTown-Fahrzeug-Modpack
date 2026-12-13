@@ -62,10 +62,11 @@ def mesh_update(b,width,oldtrackwidth):
   length=math.sqrt(sum(x*x for x in nnorm));assert length>1e-8
   struct.pack_into('<6f',result,vo+28*v,*local,*(x/length for x in nnorm))
  assert b[:24]==result[:24] and b[po:vo]==result[po:vo] and b[io:]==result[io:]
+ changed_vertices=blade_vertices|track_vertices
  for v in range(nv):
   o=vo+28*v
   assert b[o+24:o+28]==result[o+24:o+28]
-  if v not in blade_vertices|track_vertices:assert b[o:o+28]==result[o:o+28]
+  if v not in changed_vertices:assert b[o:o+28]==result[o:o+28]
  out=bytes(result);newlayout=ex.layout(out)
  newworld,newrots=newlayout[8],newlayout[9]
  newpoints=[ex.add(newworld[owners[v]],ex.rotate(newrots[owners[v]],struct.unpack_from('<3f',out,vo+28*v))) for v in blade_vertices]
@@ -143,8 +144,7 @@ def main():
  h=fnv(mesh);nn,np,nv,ni,*_=ex.layout(mesh)
  w=decode(payload['machines/dozer.walk.toml']);w['mesh_hash']=f'{h:016x}'
  for row in w['hull']:
-  if row['body']==2:
-   assert row['part']=='d#_blade_geo' or row['part'].startswith('ext_blade_end_')
+  if row['body']==2 and (row['part']=='d#_blade_geo' or row['part'].startswith('ext_blade_end_')):
    row['points']=[v*(7/5.1) if i%3==0 else anchor+(v-anchor)*1.25 if i%3==1 else v for i,v in enumerate(row['points'])]
  payload.update({'machines/dozer.mesh':mesh,'machines/dozer.toml':dump_toml(c),'machines/dozer.walk.toml':dump_toml(w),'machines/dozer.coarse':build_coarse(payload['machines/dozer.coarse'],fnv(oldmesh),h,np,nv)})
  changed=sorted(n for n in payload if payload[n]!=prior[n])

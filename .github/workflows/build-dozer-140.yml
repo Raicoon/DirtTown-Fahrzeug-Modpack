@@ -26,3 +26,5 @@ jobs:
           if-no-files-found: error
           retention-days: 30
           path: ${{ runner.temp }}/Dozer140/dist/*
+
+# Revision 2: preserve yaw-bearing hull; rotate protected input key.
