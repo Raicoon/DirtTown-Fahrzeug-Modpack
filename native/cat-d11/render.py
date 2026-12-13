@@ -68,6 +68,7 @@ scene=bpy.context.scene
 scene.render.engine="CYCLES";scene.cycles.samples=32;scene.cycles.use_denoising=True
 scene.world.color=(.24,.24,.24)
 scene.view_settings.view_transform="AgX"
+scene.view_settings.look="AgX - Medium High Contrast"
 def area(name,loc,energy,size):
     bpy.ops.object.light_add(type="AREA",location=loc);l=bpy.context.object;l.name=name;l.data.energy=energy;l.data.shape="DISK";l.data.size=size
     l.rotation_euler=(Vector((0,0,1.8))-l.location).to_track_quat("-Z","Y").to_euler()

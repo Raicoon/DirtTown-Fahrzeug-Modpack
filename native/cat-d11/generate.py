@@ -95,8 +95,15 @@ def curved_blade(i):
         b=[p(x,y,z,True) for y,z in reversed(profile)]
         if x>0:face(i,a+b,YELLOW)
         else:face(i,list(reversed(a+b)),YELLOW)
-        prism_x(i,x-.06 if x>0 else x,x if x>0 else x+.06,
-                [(-1.05,1.45),(-.95,.42),(1.55,.22),(1.60,1.20)],YELLOW)
+        # Closed side plates between curved back and straight leading edge.
+        inner=x-.07 if x>0 else x+.07
+        for (y,z),(yy,zz) in zip(profile,profile[1:]):
+            fz=1.48-(y+1.05)/2.70*.18;ffz=1.48-(yy+1.05)/2.70*.18
+            outer=[(x,y,z+.86),(x,yy,zz+.86),(x,yy,ffz),(x,y,fz)]
+            inward=[(inner,y,z+.86),(inner,yy,zz+.86),(inner,yy,ffz),(inner,y,fz)]
+            face(i,outer if x>0 else list(reversed(outer)),YELLOW)
+            face(i,list(reversed(inward)) if x>0 else inward,YELLOW)
+            face(i,[(x,y,fz),(x,yy,ffz),(inner,yy,ffz),(inner,y,fz)],EDGE)
     # Cutting edge in many replaceable segments, follows wing curvature.
     for a,b in zip(xs,xs[1:]):
         za=.60+.86*(abs(a)/3.17)**5;zb=.60+.86*(abs(b)/3.17)**5
@@ -136,7 +143,7 @@ def hull_model():
         box(root,(s*1.135,2.30,1.12),(.04,.77,2.55))
         for z in np.linspace(.2,1.7,17):box(root,(s*1.162,2.41,z),(.028,.40,.038),DARK)
         box(root,(s*1.176,2.14,2.18),(.035,.36,.95),BLACK)
-        side_text(root,"CAT",s*1.201,2.18,1.79 if s>0 else 2.60,.28,s)
+        side_text(root,"CAT",s*1.201,2.18,2.60 if s>0 else 1.79,.28,-s)
         # Rear tank/bulkhead and access platforms.
         box(root,(s*1.02,2.24,-2.16),(.38,1.12,1.65))
         box(root,(s*1.45,2.00,-.95),(.59,.18,2.60),DARK)
@@ -156,7 +163,7 @@ def hull_model():
         cylinder(root,(s*.72,3.62,1.03),(s*.72,3.71,1.03),.23,DARK)
         # Side CAT/D11 placard at rear.
         box(root,(s*1.233,2.32,-2.2),(.045,.5,1.15),BLACK)
-        side_text(root,"D11",s*1.261,2.35,-2.63 if s>0 else -1.78,.36,s)
+        side_text(root,"D11",s*1.261,2.35,-1.78 if s>0 else -2.63,.36,-s)
     # Cab: closed glass volume plus structural ROPS, window frame strips.
     cab=(0,3.42,-1.08)
     box(root,cab,(1.86,1.78,1.93),GLASS,5)

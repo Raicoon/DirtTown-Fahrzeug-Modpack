@@ -37,8 +37,57 @@ jobs:
               if old.returncode==0:body["sha"]=json.loads(old.stdout)["sha"]
               subprocess.run(["gh","api","--method","PUT",f"repos/{repo}/contents/{path}","--input","-"],input=json.dumps(body),text=True,check=True,stdout=subprocess.DEVNULL)
           PY
+      - name: Independent geometry, package and native-format checks
+        run: |
+          curl --fail --location --silent --show-error https://raw.githubusercontent.com/veilednet/DirtTownModLoader/2d7177968963f742551bfb943e6dd79d0b20b256/tools/dt_check.py -o out/dt_check.py
+          python native/cat-d11/validate.py
+          python native/cat-d11/package.py
       - uses: actions/upload-artifact@v4
         with:
-          name: cat-d11-model
+          name: cat-d11-validated
           path: out/
           retention-days: 7
+  installer:
+    needs: model
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: cat-d11-validated
+          path: out
+      - name: Compile installer and isolated test host
+        shell: pwsh
+        run: |
+          $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+          $refs = '/reference:System.Windows.Forms.dll,System.Drawing.dll,System.IO.Compression.dll,System.IO.Compression.FileSystem.dll'
+          & $compiler /nologo /codepage:65001 /optimize+ /target:winexe /out:out/Cat-D11-0.1.0-Setup.exe $refs /resource:out/payload.zip,payload.zip /resource:out/payload.sha256,payload.sha256 native/cat-d11/Installer.cs
+          if ($LASTEXITCODE -ne 0) { throw 'Installer compile failed' }
+          & $compiler /nologo /codepage:65001 /optimize+ /target:exe /out:out/D11InstallerTests.exe $refs /resource:out/payload.zip,payload.zip /resource:out/payload.sha256,payload.sha256 native/cat-d11/Installer.cs
+          if ($LASTEXITCODE -ne 0) { throw 'Test host compile failed' }
+      - name: Test installation, replacement, rollback and removal
+        shell: pwsh
+        run: |
+          & ./out/D11InstallerTests.exe --self-test | Tee-Object -FilePath out/installer-tests.txt
+          if ($LASTEXITCODE -ne 0) { throw 'Installer self-test failed' }
+          $process = Start-Process -FilePath (Resolve-Path './out/Cat-D11-0.1.0-Setup.exe') -ArgumentList '--self-test' -WindowStyle Hidden -Wait -PassThru
+          if ($process.ExitCode -ne 0) { throw 'Production installer self-test failed' }
+          'PASS: production GUI binary self-test' | Add-Content out/installer-tests.txt
+      - name: Render installer UI and assemble downloads
+        shell: pwsh
+        run: |
+          $process = Start-Process -FilePath (Resolve-Path './out/Cat-D11-0.1.0-Setup.exe') -ArgumentList @('--screenshot', "$PWD\out\Cat-D11-Installer.png") -WindowStyle Hidden -Wait -PassThru
+          if ($process.ExitCode -ne 0) { throw 'UI rendering failed' }
+          New-Item -ItemType Directory -Path dist | Out-Null
+          $files = @('Cat-D11-0.1.0-Setup.exe','Cat-D11-0.1.0-Native-Mod.zip','Cat-D11-0.1.0-Source.zip','Cat-D11-Front.png','Cat-D11-Rear.png','Cat-D11-Installer.png','README.md','SPECIFICATIONS.md','Release-Notes.md','LICENSE.txt','validation.json','installer-tests.txt')
+          foreach ($name in $files) { Copy-Item -LiteralPath "out/$name" -Destination "dist/$name" }
+          $lines = foreach ($file in (Get-ChildItem -LiteralPath dist -File | Sort-Object Name)) {
+            ((Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()) + '  ' + $file.Name
+          }
+          $lines | Set-Content -LiteralPath dist/SHA256SUMS.txt -Encoding utf8NoBOM
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cat-d11-ready
+          path: dist/
+          retention-days: 14
