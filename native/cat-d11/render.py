@@ -25,9 +25,23 @@ def mat(color,slot):
     b.inputs["Roughness"].default_value=.38 if slot!=5 else .16
     b.inputs["Metallic"].default_value=.35 if color[0] in range(90,180) else .08
     if slot==5:
-        b.inputs["Transmission Weight"].default_value=.73
-        b.inputs["IOR"].default_value=1.45
-        b.inputs["Base Color"].default_value=(.11,.20,.25,1)
+        # Weather volume is invisible in the native game.
+        b.inputs["Alpha"].default_value=0
+        b.inputs["Transmission Weight"].default_value=1
+        m.surface_render_method="DITHERED"
+    if tuple(color[:3])==(37,50,61):
+        b.inputs["Roughness"].default_value=.17
+        b.inputs["Metallic"].default_value=.30
+        # The game culls outward-only window faces so the cab remains visible from inside.
+        geo=m.node_tree.nodes.new("ShaderNodeNewGeometry")
+        clear=m.node_tree.nodes.new("ShaderNodeBsdfTransparent")
+        mix=m.node_tree.nodes.new("ShaderNodeMixShader")
+        output=m.node_tree.nodes.get("Material Output")
+        m.node_tree.links.new(geo.outputs["Backfacing"],mix.inputs[0])
+        m.node_tree.links.new(b.outputs["BSDF"],mix.inputs[1])
+        m.node_tree.links.new(clear.outputs[0],mix.inputs[2])
+        m.node_tree.links.new(mix.outputs[0],output.inputs["Surface"])
+        m.use_backface_culling=True
     if slot==6:
         b.inputs["Emission Color"].default_value=(*rgb,1);b.inputs["Emission Strength"].default_value=.35
     materials[key]=m;return m

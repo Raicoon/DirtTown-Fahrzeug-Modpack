@@ -166,7 +166,16 @@ def hull_model():
         side_text(root,"D11",s*1.261,2.35,-1.78 if s>0 else -2.63,.36,-s)
     # Cab: closed glass volume plus structural ROPS, window frame strips.
     cab=(0,3.42,-1.08)
-    box(root,cab,(1.86,1.78,1.93),GLASS,5)
+    box(root,cab,(1.86,1.78,1.93),GLASS,5)  # Invisible closed weather volume.
+    # Native slot 5 is not visible window glass. These outward-only dark panes are slot 10.
+    window=(37,50,61,255)
+    front=[(-.88,2.72,-.109),(.88,2.72,-.109),(.88,4.25,-.109),(-.88,4.25,-.109)]
+    rear=[(-.88,2.72,-2.055),(.88,2.72,-2.055),(.88,4.25,-2.055),(-.88,4.25,-2.055)]
+    face(root,front,window);face(root,list(reversed(rear)),window)
+    for side in [-1,1]:
+        points=[(side*.945,2.72,-.17),(side*.945,2.72,-2.0),
+                (side*.945,4.25,-2.0),(side*.945,4.25,-.17)]
+        face(root,points if side>0 else list(reversed(points)),window)
     box(root,(0,2.58,-1.10),(2.14,.22,2.10))
     box(root,(0,4.39,-1.10),(2.20,.24,2.20))
     for s in [-1,1]:
