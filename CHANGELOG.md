@@ -1,5 +1,15 @@
 # Changelog
 
+## Compatibility recheck — 2026-12-13
+
+- Queried current branch metadata directly from Valve with SteamCMD on an isolated GitHub Windows runner.
+- The normal Steam branch remains Build **27290801**. Installer **1.3.2**, containing vehicle data **1.3.1**, already targets that build.
+- Downloaded the published EXE and verified its SHA-256 and size against the release. The existing download is intact.
+- No new executable, vehicle tuning, geometry, controls or gameplay changes were required. Existing in-game validation limits remain unchanged.
+- The newer staging2 test branch is Build 27345207 and is outside this package's verified build scope.
+
+[Verification record](releases/v1.3.2/compatibility-check-2026-12-13.json)
+
 ## 1.3.2 — Detailed installer
 
 Installer 1.3.2 makes every included vehicle upgrade readable directly in the EXE. The vehicle payload remains **1.3.1**, for **Dirt Town Steam Build 27290801 (0.2.0 5c25db8fe242)**.

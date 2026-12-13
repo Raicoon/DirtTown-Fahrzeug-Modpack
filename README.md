@@ -6,6 +6,8 @@ Vehicle and attachment upgrades for Dirt Town, packaged in a Windows installer.
 
 [Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.2/DirtTown-Komplettpaket-1.3.2-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.2)
 
+**Compatibility rechecked on 13 December 2026:** live Valve Steam metadata still lists public Build **27290801**, matching this package. The existing 1.3.2 EXE download and SHA-256 were verified; no binary or vehicle-data update was needed. [Verification record](releases/v1.3.2/compatibility-check-2026-12-13.json)
+
 The 1.3.1 hauler correction restores the original bed length and tailgate positions; the extra bed volume now comes from width. Actual unloading still needs an in-game check.
 
 ## Read every change inside the EXE

@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-12-13T14:14:12.0307974Z",
+  "source": "Valve SteamCMD anonymous app_info_print 5275590",
+  "branches": {
+    "public": {
+      "buildid": "27290801",
+      "timeupdated": "1796944243"
+    },
+    "staging2": {
+      "buildid": "27345207",
+      "timeupdated": "1797100235"
+    }
+  },
+  "supported_build": "27290801",
+  "matches_public": true,
+  "anonymous_metadata_sections": [
+    "common",
+    "extended",
+    "config",
+    "depots",
+    "ufs"
+  ],
+  "metadata_branches_returned": true,
+  "installer_version": "1.3.2",
+  "installer_download_verified": true,
+  "installer_sha256": "e98cb38618d95b32d55c1f96fdbb4da583b22aab6f6a7cb1f48940b45f1655f7",
+  "installer_bytes": 14481920,
+  "workflow_run": 49120087330,
+  "workflow_url": "https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/actions/runs/49120087330",
+  "new_binary_required": false,
+  "new_gameplay_tests": false
+}
