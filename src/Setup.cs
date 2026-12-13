@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town Komplettpaket")]
-[assembly: AssemblyVersion("1.3.2.0")]
+[assembly: AssemblyVersion("1.4.0.0")]
 
 namespace CompleteModpack
 {
@@ -304,8 +304,8 @@ namespace CompleteModpack
         {
             game=Path.GetFullPath(game);ensureClosed();CheckGame(game);
             string pack=Path.Combine(game,"data.pack"),current=Hash(pack);
-            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.3.1 ist bereits installiert.";
-            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das aktuelle Steam-Original und Fahrzeugpaket 1.3.0 dieses Builds.");
+            if(current==Spec.ModdedPackSha256) return "Das Fahrzeugpaket 1.4.0 ist bereits installiert.";
+            if(!IsAccepted(current)) throw new InvalidDataException("Unbekanntes Spielarchiv. Unterstuetzt werden das aktuelle Steam-Original und Fahrzeugpakete 1.3.0 bis 1.3.2 dieses Builds.");
             string temporary=Path.Combine(game,".tk-complete-"+Guid.NewGuid().ToString("N")+".tmp");
             string canonical=Path.Combine(game,".tk-base-"+Guid.NewGuid().ToString("N")+".tmp");
             try
@@ -320,7 +320,7 @@ namespace CompleteModpack
                 File.Replace(temporary,pack,null,true);ValidateModifiedArchive(pack);
             }
             finally { if(File.Exists(temporary)) File.Delete(temporary);if(File.Exists(canonical)) File.Delete(canonical); }
-            return "Komplettes Fahrzeugpaket 1.3.1 installiert. Deine Tastenbelegung bleibt unveraendert.";
+            return "Komplettes Fahrzeugpaket 1.4.0 installiert. Deine Tastenbelegung bleibt unveraendert.";
         }
         private static void ReconstructOriginal(string source, string destination)
         {
@@ -418,7 +418,7 @@ namespace CompleteModpack
 
         public SetupForm()
         {
-            Text = "Dirt Town - Komplettpaket / Installer 1.3.2";
+            Text = "Dirt Town - Komplettpaket / Installer 1.4.0";
             ClientSize = new Size(1120,790); MinimumSize = new Size(980,710);
             AutoScaleMode = AutoScaleMode.Dpi; Font = new Font("Segoe UI",10F);
             BackColor = Canvas; ForeColor = Ink; StartPosition = FormStartPosition.CenterScreen;
@@ -432,13 +432,13 @@ namespace CompleteModpack
             var header = new Panel { Dock=DockStyle.Fill };
             heading.Location=new Point(0,0); heading.Size=new Size(1070,38); heading.Anchor=AnchorStyles.Top|AnchorStyles.Left|AnchorStyles.Right;
             header.Controls.Add(heading);
-            header.Controls.Add(new Label { Text="Installer 1.3.2  |  Fahrzeugdaten 1.3.1  |  Steam-Build 27290801",
+            header.Controls.Add(new Label { Text="Installer 1.4.0  |  Fahrzeugdaten 1.4.0  |  Steam-Build 27290801",
                 Location=new Point(0,43),AutoSize=true,ForeColor=Ink });
             shell.Controls.Add(header,0,0);
             tabs.Dock=DockStyle.Fill;tabs.Font=new Font("Segoe UI",9F);tabs.DrawMode=TabDrawMode.OwnerDrawFixed;tabs.SizeMode=TabSizeMode.Fixed;tabs.ItemSize=new Size(225,34);
             tabs.DrawItem+=delegate(object sender,DrawItemEventArgs e){using(var brush=new SolidBrush(e.Index==tabs.SelectedIndex?Color.FromArgb(65,75,65):PanelColor))e.Graphics.FillRectangle(brush,e.Bounds);TextRenderer.DrawText(e.Graphics,tabs.TabPages[e.Index].Text,tabs.Font,e.Bounds,Ink,TextFormatFlags.HorizontalCenter|TextFormatFlags.VerticalCenter);};
             shell.Controls.Add(tabs,0,1);
-            TabPage overview=Page("Übersicht"), detailPage=Page("Fahrzeuge im Detail"), technicalPage=Page("Vollständiger Wertevergleich"), history=Page("Versionen & Prüfungen");
+            TabPage overview=Page("Ãœbersicht"), detailPage=Page("Fahrzeuge im Detail"), technicalPage=Page("VollstÃ¤ndiger Wertevergleich"), history=Page("Versionen & PrÃ¼fungen");
             var overviewBox=ReadingBox(document.Overview);overviewBox.Font=new Font("Segoe UI",11F);overview.Controls.Add(overviewBox);
             var split = new SplitContainer { Dock=DockStyle.Fill, FixedPanel=FixedPanel.Panel1, Size=new Size(1060,450), SplitterDistance=215, BackColor=Canvas };
             detailPage.Controls.Add(split);
@@ -460,7 +460,7 @@ namespace CompleteModpack
             techLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,32));
             techLayout.RowStyles.Add(new RowStyle(SizeType.Percent,100));
             techLayout.RowStyles.Add(new RowStyle(SizeType.Absolute,150));technicalPage.Controls.Add(techLayout);
-            techLayout.Controls.Add(new Label { Dock=DockStyle.Fill,Text="Alle geänderten Konfigurationswerte gegenüber dem aktuellen Steam-Original. Zeile anklicken: vollständiger Inhalt unten.",ForeColor=Ink },0,0);
+            techLayout.Controls.Add(new Label { Dock=DockStyle.Fill,Text="Alle geÃ¤nderten Konfigurationswerte gegenÃ¼ber dem aktuellen Steam-Original. Zeile anklicken: vollstÃ¤ndiger Inhalt unten.",ForeColor=Ink },0,0);
             ConfigureFilter(technicalFilter,"Datei, Parameter oder Wert suchen");techLayout.Controls.Add(FilterRow(technicalFilter),0,1);
             ConfigureGrid(technical);techLayout.Controls.Add(technical,0,2);
             selectedValue.Multiline=true;selectedValue.ReadOnly=true;selectedValue.ScrollBars=ScrollBars.Both;selectedValue.WordWrap=false;
@@ -482,8 +482,8 @@ namespace CompleteModpack
             pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,92));pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,132));
             pathRow.Controls.Add(new Label { Text="Spielordner",Dock=DockStyle.Fill,TextAlign=ContentAlignment.MiddleLeft,ForeColor=Ink },0,0);
             folder.Text=Core.FindGameDirectory();folder.ReadOnly=true;folder.Dock=DockStyle.Fill;folder.BackColor=PanelColor;folder.ForeColor=Ink;pathRow.Controls.Add(folder,1,0);
-            var browse=Button("Auswählen",false);pathRow.Controls.Add(browse,2,0);
-            browse.Click+=delegate{using(var dialog=new FolderBrowserDialog()){dialog.Description="Dirt-Town-Ordner mit dirttown.exe auswählen";dialog.SelectedPath=folder.Text;if(dialog.ShowDialog(this)==DialogResult.OK)folder.Text=dialog.SelectedPath;}UpdateState();};
+            var browse=Button("AuswÃ¤hlen",false);pathRow.Controls.Add(browse,2,0);
+            browse.Click+=delegate{using(var dialog=new FolderBrowserDialog()){dialog.Description="Dirt-Town-Ordner mit dirttown.exe auswÃ¤hlen";dialog.SelectedPath=folder.Text;if(dialog.ShowDialog(this)==DialogResult.OK)folder.Text=dialog.SelectedPath;}UpdateState();};
             bottom.Controls.Add(pathRow,0,0);
             var actions=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=3,RowCount=1 };
             actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,38));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,36));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,26));
@@ -493,11 +493,11 @@ namespace CompleteModpack
             start.Click+=delegate{try{Process.Start(new ProcessStartInfo("steam://run/5275590"){UseShellExecute=true});}catch(Exception ex){MessageBox.Show(this,ex.Message);}};
             status.Dock=DockStyle.Fill;status.TextAlign=ContentAlignment.MiddleLeft;status.ForeColor=Color.FromArgb(180,203,188);bottom.Controls.Add(status,0,2);
             var links=new FlowLayoutPanel { Dock=DockStyle.Fill,WrapContents=false };
-            var detailsButton=Button("Änderungen ansehen",false);detailsButton.Width=200;detailsButton.Dock=DockStyle.None;detailsButton.Click+=delegate{tabs.SelectedIndex=1;};
-            var export=Button("Übersicht als TXT speichern",false);export.Width=235;export.Dock=DockStyle.None;
-            export.Click+=delegate{using(var dialog=new SaveFileDialog { Filter="Textdatei (*.txt)|*.txt",FileName="DirtTown-Alle-Aenderungen-1.3.2.txt" }){if(dialog.ShowDialog(this)==DialogResult.OK)File.WriteAllText(dialog.FileName,document.FullText,new UTF8Encoding(true));}};
+            var detailsButton=Button("Ã„nderungen ansehen",false);detailsButton.Width=200;detailsButton.Dock=DockStyle.None;detailsButton.Click+=delegate{tabs.SelectedIndex=1;};
+            var export=Button("Ãœbersicht als TXT speichern",false);export.Width=235;export.Dock=DockStyle.None;
+            export.Click+=delegate{using(var dialog=new SaveFileDialog { Filter="Textdatei (*.txt)|*.txt",FileName="DirtTown-Alle-Aenderungen-1.4.0.txt" }){if(dialog.ShowDialog(this)==DialogResult.OK)File.WriteAllText(dialog.FileName,document.FullText,new UTF8Encoding(true));}};
             links.Controls.Add(detailsButton);links.Controls.Add(export);
-            links.Controls.Add(new Label { Text="Spiel vor dem Einbau schließen. Multiplayer: gleiche Fahrzeugdaten auf beiden PCs.",AutoSize=true,Margin=new Padding(10,6,0,0),ForeColor=Ink,Font=new Font("Segoe UI",8.5F) });
+            links.Controls.Add(new Label { Text="Spiel vor dem Einbau schlieÃŸen. Multiplayer: gleiche Fahrzeugdaten auf beiden PCs.",AutoSize=true,Margin=new Padding(10,6,0,0),ForeColor=Ink,Font=new Font("Segoe UI",8.5F) });
             bottom.Controls.Add(links,0,3);
             categories.SelectedIndex=0;FillGrid(technical,document.Technical,"");
             timer.Interval=2000;timer.Tick+=delegate{if(!busy)UpdateState();};timer.Start();
@@ -527,7 +527,7 @@ namespace CompleteModpack
             grid.DefaultCellStyle.BackColor=PanelColor;grid.DefaultCellStyle.ForeColor=Ink;
             grid.DefaultCellStyle.SelectionBackColor=Color.FromArgb(87,92,65);grid.DefaultCellStyle.SelectionForeColor=Color.White;
             grid.DefaultCellStyle.WrapMode=DataGridViewTriState.True;grid.GridColor=Color.FromArgb(68,76,73);
-            foreach(string header in new[]{"Änderung / Parameter","Original","Im Paket","Erklärung"})grid.Columns.Add(header,header);
+            foreach(string header in new[]{"Ã„nderung / Parameter","Original","Im Paket","ErklÃ¤rung"})grid.Columns.Add(header,header);
             grid.Columns[0].FillWeight=29;grid.Columns[1].FillWeight=17;grid.Columns[2].FillWeight=17;grid.Columns[3].FillWeight=37;
         }
         private void FillGrid(DataGridView grid,IEnumerable<DetailRow> rows,string search)
@@ -541,7 +541,7 @@ namespace CompleteModpack
             grid.ResumeLayout();
         }
         private string Short(string value,int length)
-        { value=value??"";return value.Length<=length?value:value.Substring(0,length)+" …"; }
+        { value=value??"";return value.Length<=length?value:value.Substring(0,length)+" â€¦"; }
         private void ShowSection()
         { var section=categories.SelectedItem as DetailSection;if(section==null)return;intro.Text=section.Intro;FillGrid(changes,section.Rows,filter.Text); }
         private Button Button(string text,bool primary)
@@ -555,14 +555,14 @@ namespace CompleteModpack
         private void UpdateState()
         {
             install.Enabled=restore.Enabled=false;
-            if(!File.Exists(Path.Combine(folder.Text,"data.pack"))){status.Text="Ordner auswählen zum Installieren. Alle Änderungsdetails sind bereits lesbar.";return;}
-            try{Core.EnsureGameClosed();install.Enabled=restore.Enabled=true;status.Text="Bereit. Installer-Anzeige 1.3.2; Fahrzeugdaten unverändert gegenüber 1.3.1.";}
+            if(!File.Exists(Path.Combine(folder.Text,"data.pack"))){status.Text="Ordner auswÃ¤hlen zum Installieren. Alle Ã„nderungsdetails sind bereits lesbar.";return;}
+            try{Core.EnsureGameClosed();install.Enabled=restore.Enabled=true;status.Text="Bereit. Installer-Anzeige 1.4.0; Fahrzeugdaten unverÃ¤ndert gegenÃ¼ber 1.4.0.";}
             catch(Exception ex){status.Text=ex.Message;}
         }
         private async Task Perform(bool undo)
         {
             busy=true;UseWaitCursor=true;install.Enabled=restore.Enabled=start.Enabled=false;
-            status.Text=undo?"Originaldateien werden wiederhergestellt …":"Sicherung und Einbau laufen …";string game=folder.Text;
+            status.Text=undo?"Originaldateien werden wiederhergestellt â€¦":"Sicherung und Einbau laufen â€¦";string game=folder.Text;
             try{string result=await Task.Run(()=>undo?Core.Restore(game,Core.EnsureGameClosed):Core.Install(game,Core.EnsureGameClosed,true));MessageBox.Show(this,result,"Dirt Town Komplettpaket",MessageBoxButtons.OK,MessageBoxIcon.Information);}
             catch(Exception ex){MessageBox.Show(this,ex.Message,"Vorgang gestoppt",MessageBoxButtons.OK,MessageBoxIcon.Information);}
             finally{busy=false;UseWaitCursor=false;start.Enabled=true;UpdateState();}
@@ -575,16 +575,16 @@ namespace CompleteModpack
                 if(tabs.TabPages.Count!=4 || categories.Items.Count<8)throw new Exception("Bereiche fehlen.");
                 categories.SelectedIndex=1;int count=changes.Rows.Count;if(count==0)throw new Exception("Keine Detailwerte.");
                 filter.Text="dieser_begriff_existiert_nicht";if(changes.Rows.Count!=0)throw new Exception("Filter greift nicht.");
-                filter.Clear();if(changes.Rows.Count!=count)throw new Exception("Filter setzt Werte nicht zurück.");
+                filter.Clear();if(changes.Rows.Count!=count)throw new Exception("Filter setzt Werte nicht zurÃ¼ck.");
                 categories.SelectedIndex=0;
-                if(technical.Rows.Count!=document.Technical.Length)throw new Exception("Wertevergleich unvollständig.");
+                if(technical.Rows.Count!=document.Technical.Length)throw new Exception("Wertevergleich unvollstÃ¤ndig.");
                 technicalFilter.Text="blast.radius";if(technical.Rows.Count!=1)throw new Exception("Dynamitvergleich nicht auffindbar.");technicalFilter.Clear();
-                if(document.FullText.Length<5000 || !document.FullText.Contains("25") || !document.Overview.Contains("1.3.1"))throw new Exception("Export/Versionshinweis unvollständig.");
-                log.Add("PASS: Vier Tabs, alle Fahrzeugbereiche, Original-/Paketwerte, Suchfilter und vollständiger Rohwertevergleich.");
-                log.Add("PASS: Detailansicht und Exporttext verfügbar, Fahrzeugstand 1.3.1 ausdrücklich angezeigt.");
+                if(document.FullText.Length<5000 || !document.FullText.Contains("25") || !document.Overview.Contains("1.4.0"))throw new Exception("Export/Versionshinweis unvollstÃ¤ndig.");
+                log.Add("PASS: Vier Tabs, alle Fahrzeugbereiche, Original-/Paketwerte, Suchfilter und vollstÃ¤ndiger Rohwertevergleich.");
+                log.Add("PASS: Detailansicht und Exporttext verfÃ¼gbar, Fahrzeugstand 1.4.0 ausdrÃ¼cklich angezeigt.");
                 ShowInTaskbar=false;StartPosition=FormStartPosition.Manual;Location=new Point(-30000,-30000);Show();Application.DoEvents();
                 foreach(Control c in new Control[]{folder,install,restore,start,tabs})if(c.Width<=0 || c.Height<=0)throw new Exception("Bedienelement unsichtbar.");
-                log.Add("PASS: WinForms-Layout erstellt; Ordnerfeld, Installations-, Wiederherstellungs- und Startschaltfläche vorhanden.");
+                log.Add("PASS: WinForms-Layout erstellt; Ordnerfeld, Installations-, Wiederherstellungs- und StartschaltflÃ¤che vorhanden.");
                 File.WriteAllLines(output,log,new UTF8Encoding(true));Close();return 0;
             }catch(Exception ex){log.Add("FAIL: "+ex);File.WriteAllLines(output,log,new UTF8Encoding(true));return 1;}
         }

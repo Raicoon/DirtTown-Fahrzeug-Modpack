@@ -1,12 +1,12 @@
 ALLE ÄNDERUNGEN DIREKT IN DER EXE
 
-Installer-Version 1.3.2 · Fahrzeugdaten 1.3.1
+Installer-Version 1.4.0 · Fahrzeugdaten 1.4.0
 Passend für Dirt Town Steam-Build 27290801.
 
-Diese EXE zeigt jetzt alle Fahrzeugänderungen ausführlich. Die Fahrzeugdaten sind gegenüber 1.3.1 unverändert.
+In 1.4.0 wird ausschließlich der Bulldozer geändert. Alle anderen Fahrzeug-/Werkzeugdaten bleiben identisch zu 1.3.1/1.3.2.
 
 BULLDOZER
-Größerer Fahrzeugkörper, Schild 5,10 × 2,00 m, 450 kW und 900 kN; stärkere Hydraulik und angepasster Kettengrip.
+Größerer Fahrzeugkörper, Schild 7,00 × 2,50 m, 810 kW und 1620 kN. Gegenüber dem bisherigen Paket: +80 % Motorleistung und maximale Zugkraft, 30 % breitere Ketten mit passendem Modell und Bodenkontakt. Schneidkante beim Vergrößern nicht abgesenkt, Masse unverändert. Breitere Aufstandsfläche soll das Einsinken vermindern; tatsächliche Wirkung noch im Spiel prüfen.
 
 MULDENKIPPER
 225 kW, 210 kN, breitere Spur und abgestimmte Aufhängung. Mulde: 25 % mehr nominelles Volumen durch zusätzliche Breite; Länge und Heckklappenpositionen wie beim Original.
@@ -31,19 +31,19 @@ Die Muldenentleerung und das Fahrverhalten dieser Fahrzeugdaten sind noch nicht 
 
 
 BULLDOZER
-Größeres Fahrzeug und Schild, mehr Schub und Hydraulikkraft. Keine automatische Geradeauskorrektur.
+1.4.0: 810 kW, 1620 kN, Schild 7,00 × 2,50 m und 30 % breitere Ketten gegenüber 1.3.1/1.3.2. Wirkung auf Einsinken im Spiel noch ungeprüft.
 Fahrzeugmodell
   Original: 100 %
   Im Paket: 108 %
   Fahrzeugkörper in den drei Abmessungen um 8 % vergrößert; Schild separat angepasst.
 Schildbreite
   Original: 4,08 m
-  Im Paket: 5,1 m
-  +25 %.
+  Im Paket: 7 m
+  Vorher im Paket: 5,10 m. Jetzt 7,00 m; Modell, Kollisionshüllen und Arbeitsbreite passend geändert.
 Schildhöhe
   Original: 1,263 m
-  Im Paket: 2 m
-  +58,3531 %.
+  Im Paket: 2,5 m
+  Vorher im Paket: 2,00 m. Vergrößerung nach oben; unterste Modell-Schneidkante bleibt auf derselben Höhe.
 Schildstärke
   Original: 0,1 m
   Im Paket: 0,108 m
@@ -54,12 +54,12 @@ Maximaler seitlicher Schildwinkel
   Voller Winkel bleibt erhalten.
 Motorleistung
   Original: 150 kW
-  Im Paket: 450 kW
-  +200 %.
+  Im Paket: 810 kW
+  Vorher im Paket: 450 kW; zusätzlich +80 %.
 Zug-/Schubkraft
   Original: 390 kN
-  Im Paket: 900 kN
-  +130,7692 %. Konfigurierter Höchstwert, keine Messung der bewegten Erdmasse.
+  Im Paket: 1620 kN
+  Vorher im Paket: 900 kN; zusätzlich +80 % konfigurierter Maximalwert. Tatsächlicher Schub hängt auch von Boden und Grip ab.
 Massenparameter Fahrzeugkörper
   Original: 16714 kg
   Im Paket: 27500 kg
@@ -100,7 +100,14 @@ Drehen auf der Stelle
   Original: 0,44 Spielwert
   Im Paket: 0,57 Spielwert
   +29,5455 %.
-
+Kettenbreite
+  Original: 0,84 m
+  Im Paket: 1,17936 m
+  30 % breiter als im bisherigen Paket; größere Aufstandsfläche bei unveränderter Masse.
+Kettenmitte seitlich
+  Original: 1,08 m
+  Im Paket: 1,30248 m
+  Außen um die halbe zusätzliche Kettenbreite versetzt; bisherige innere Kettenkante bleibt erhalten.
 MULDENKIPPER
 Stand 1.3.1: mehr Muldenvolumen durch Breite; Länge und Heckklappenpositionen wieder wie beim Original. Entleerung im Spiel noch nicht bestätigt.
 Muldenform / nominelles Volumen
@@ -203,7 +210,6 @@ Rollwinkel der Gelenkverbindung
   Original: 15 °
   Im Paket: 12 °
   -20 %. Begrenzt die Gelenkbewegung, garantiert keinen Schutz vor Umkippen.
-
 GROSSER RADLADER
 Mehr Leistung, größere Standardschaufel und höherer oberer Hubwinkel. Zusätzliche Heckmasse und breitere Spur verbessern die konfigurierte Standfestigkeit.
 Standardschaufel: Abmessungen / Volumen
@@ -274,7 +280,6 @@ Massenparameter Standardschaufel
   Original: 1670 kg
   Im Paket: 2104 kg
   +25,988 %.
-
 BAGGER
 Mehr Motor- und Pumpenleistung, stärkere Hydraulik, verbreiterte Ketten und niedrigere konfigurierte Schwerpunktpositionen. Neue Spielmodellteile bleiben erhalten.
 Motorleistung
@@ -333,7 +338,6 @@ Anlaufzeit des Arms
   Original: 0,15 s
   Im Paket: 0,25 s
   +66,6667 %. Hydraulik-Abstimmung; keine Änderung persönlicher Tastenbelegungen.
-
 SCHAUFELN & LÖFFEL
 Arbeits- und Ladegeometrie vergrößert. Geometrisches Volumen und tatsächlich transportierbare Masse sind verschiedene Größen.
 Bagger: Standardschaufel – Arbeitsbereich
@@ -384,7 +388,6 @@ Radlader: Felsschaufel – Massenparameter
   Original: 1670 kg
   Im Paket: 2104 kg
   +25,988 %.
-
 FELSGREIFER
 Bewegliche Greiferbaugruppe um 20 % vergrößert; Gelenke und Hydraulikzylinder passend dazu angepasst. Stationärer Montagebereich bleibt erhalten.
 Bewegliche Baugruppe
@@ -411,7 +414,6 @@ Massenparameter Fangelement
   Original: 200 kg
   Im Paket: 346 kg
   +73 %.
-
 DYNAMIT
 Die vier konfigurierten Wirkungsradien sind gegenüber dem aktuellen Steam-Original um 50 % größer. Sonstige Sprengparameter bleiben bestehen.
 Sprengradius
@@ -430,7 +432,6 @@ Fels-/Erd-Wirkungsradius
   Original: 1,5 m
   Im Paket: 2,25 m
   +50 %.
-
 KOMPATIBILITÄT & BEDIENUNG
 Das Paket ersetzt die bestehenden Fahrzeuge. Installer 1.3.2 erweitert nur die Anzeige; die eingebauten Fahrzeugdaten entsprechen exakt Version 1.3.1.
 Unterstütztes Spiel
@@ -460,6 +461,9 @@ Aktuelles Baggermodell
 
 VERSIONSVERLAUF
 
+1.4.0 – Nur Bulldozer: 810 kW / 1620 kN, Schild 7,00 × 2,50 m, breitere Ketten
+Motorleistung und maximale Zugkraft +80 % gegenüber 1.3.1/1.3.2. Kettenbreite +30 % bei gleicher Masse; Schneidkante in der Modellgeometrie auf vorheriger Höhe. Alle übrigen Paketressourcen unverändert. Keine automatische Geradeaushilfe und keine Änderung persönlicher Tastenbelegungen.
+
 1.3.2 – Ausführliche Anzeige im Installer
 Neue Übersicht, Fahrzeugbereiche mit Original-/Paketwerten, Suchfilter, vollständiger Konfigurationsvergleich und TXT-Export.
 Fahrzeug-Payload und Original-Wiederherstellung unverändert gegenüber 1.3.1.
@@ -486,34 +490,18 @@ Bulldozer vergrößert und verstärkt; Muldenkipper mit größerer Mulde und Sta
 
 Der experimentelle separate Geradeaus-Helfer wurde entfernt und ist in diesem Paket nicht enthalten.
 
+PRÜFUNGEN 1.4.0
 
-PRÜFUNGEN UND GRENZEN
+Modell/Kollisions-/LOD-Bezüge, 7-m-Modellbreite, erhaltene Schneidkantenhöhe, 30-%-Kettengeometrie, unveränderte andere 32 Payload-Ressourcen, Archivintegrität und Erhalt aller 787 nativen Ressourcen außerhalb des Pakets geprüft.
+Installation, echte Aktualisierung von Fahrzeugdaten 1.3.1/1.3.2, Wiederholung, exakte Original-Wiederherstellung und Schutzprüfungen auf isolierten Kopien geprüft. UI-Suchfilter und TXT-Inhalt geprüft.
 
-Neu für Installer 1.3.2 geprüft:
-• Anzeige und Suchfilter auf einem entfernten Windows-Buildrechner.
-• Übersicht, Detailbereiche, Rohwertevergleich und vollständiger TXT-Exporttext.
-• Eingebettetes Fahrzeug-Payload ZIP und Manifest byte-identisch zu 1.3.1.
-• Installations-/Wiederherstellungslogik als Quelltext identisch zu 1.3.1.
+Nicht im Spiel geprüft: tatsächliche Erd-Schubmasse, Einsinken/Spurbildung, Lenkverhalten, Straßenbeschädigung und Zwei-PC-Mehrspieler. Größere Aufstandsfläche bei gleicher Masse reduziert rechnerisch den statischen Flächendruck auf ca. 76,9 % des vorherigen Werts; dies ist keine Messung der Spurtiefe.
 
-Für den unveränderten Fahrzeugstand 1.3.1 zuvor geprüft:
-• Installation auf isolierter Kopie des Steam-Originals.
-• Tatsächliches Upgrade von 1.3.0, wiederholte Installation und exakte Original-Wiederherstellung.
-• Archivintegrität, Modell-/Kollisionsbezüge und unveränderte andere Fahrzeugressourcen.
-• Schutz bei laufendem Spiel, offenen Steam-Updates, Dateisperren und unbekannten Dateien.
-
-Noch nicht bestätigt:
-• Vollständiges Entleeren der Mulde im Spiel.
-• Tatsächliche Nutzlast, bewegte Erdmasse und beladene Kippgrenzen.
-• Fahr-, Lade-, Spreng- und Zwei-PC-Mehrspielertests.
-
-Volumenangaben beschreiben Geometrie. Mehr Volumen garantiert nicht dieselbe prozentuale Steigerung der transportierbaren Masse.
-Schwerpunkt-/Stabilitätswerte sind Konfigurationsänderungen; sie verhindern nicht jedes Umkippen.
-
-DATEIEN IM FAHRZEUGPAKET (36)
+DATEIEN IM PAKET
 machines/dozer.coarse — 1121116 Bytes
 machines/dozer.mesh — 7388896 Bytes
-machines/dozer.toml — 6321 Bytes
-machines/dozer.walk.toml — 264788 Bytes
+machines/dozer.toml — 6310 Bytes
+machines/dozer.walk.toml — 278940 Bytes
 machines/dozer_rig.toml — 19885 Bytes
 machines/excavator.coarse — 2197984 Bytes
 machines/excavator.excavator_bucket.walk.toml — 30750 Bytes
@@ -548,4 +536,4 @@ machines/rock_claw.toml — 8921 Bytes
 rock.toml — 1142 Bytes
 
 Zielarchiv SHA-256:
-7a14e458ba2c1a69ffa6c0796419840e1fb8aaac59ca562b6f0b01683e0f502d
+f60694e46f83401f4a431f94c9dbf0a0d2a85f4e32aa76c9c8ba7d0bd96c3369

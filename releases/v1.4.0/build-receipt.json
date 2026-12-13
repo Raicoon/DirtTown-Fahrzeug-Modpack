@@ -1,0 +1,11 @@
+{
+  "build_run": 49127323148,
+  "artifact_id": 16682395024,
+  "artifact_sha256": "aba90cfc54fe895cd5b6edde45a2a5cd1dccfbfeec8e96fa396308d1835f38af",
+  "installer_sha256": "8df26a4265468ce5bba16f6354eb139ecfb52994e60e1877bb0369f4bf82b172",
+  "version": "1.4.0",
+  "changed_payload_files": 4,
+  "other_payload_files_identical": 32,
+  "native_resources_preserved": 787,
+  "live_gameplay_tested": false
+}

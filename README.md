@@ -2,23 +2,25 @@
 
 Vehicle and attachment upgrades for Dirt Town, packaged in a Windows installer.
 
-**Current installer: 1.3.2 · Vehicle data: 1.3.1 · Steam Build 27290801 (0.2.0 5c25db8fe242).**
+**Current installer: 1.4.0 · Vehicle data: 1.4.0 · Steam Build 27290801 (0.2.0 5c25db8fe242).**
 
-[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.3.2/DirtTown-Komplettpaket-1.3.2-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.3.2)
-
-**Compatibility rechecked on 13 December 2026:** live Valve Steam metadata still lists public Build **27290801**, matching this package. The existing 1.3.2 EXE download and SHA-256 were verified; no binary or vehicle-data update was needed. [Verification record](releases/v1.3.2/compatibility-check-2026-12-13.json)
+[Download the installer](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/download/v1.4.0/DirtTown-Komplettpaket-1.4.0-Setup.exe) · [Release notes and checksums](https://github.com/Raicoon/DirtTown-Fahrzeug-Modpack/releases/tag/v1.4.0)
 
 The 1.3.1 hauler correction restores the original bed length and tailgate positions; the extra bed volume now comes from width. Actual unloading still needs an in-game check.
 
+## New in 1.4.0
+
+Only the bulldozer changes: 810 kW (+80%), 1,620 kN configured maximum pull (+80%), a 7.00 × 2.50 m blade and 30% wider tracks at the previous mass. The model cutting edge keeps its previous height. Wider tracks target lower ground pressure; actual rut depth and handling still need an in-game check. All other upgrades stay included.
+
 ## Read every change inside the EXE
 
-Open the installer to view four German tabs: overview, vehicle details, full configuration comparison, and version history/checks. The details show original and upgraded values with explanations: 101 summary entries and 1,604 technical configuration changes. Both detail tables are searchable; the overview can be saved as a text file.
+Open the installer to view four German tabs: overview, vehicle details, full configuration comparison, and version history/checks. The details show original and upgraded values with explanations: 103 summary entries and 1604 technical configuration changes. Both detail tables are searchable; the overview can be saved as a text file.
 
-Installer 1.3.2 contains exactly the same vehicle data as 1.3.1. Existing 1.3.1 users do not need to reinstall just to read the details. This is an interface/documentation update.
+Installer 1.4.0 includes the new dozer values. Existing 1.3.1 / 1.3.2 users should run the installer to apply them; the other vehicle upgrades remain unchanged.
 
 ## Included upgrades
 
-- Larger, stronger bulldozer with a 5.10 × 2.00 m blade.
+- Larger, stronger bulldozer with a 7.00 × 2.50 m blade, 810 kW and wider tracks.
 - More powerful dump truck with approximately 25% larger bed geometry and a wider stance.
 - Large wheel loader with 25% more engine power, larger buckets, stronger hydraulics and a 65° upper arm limit.
 - Excavator with 25% more engine and pump power, wider tracks and lower configured center-of-mass positions.
@@ -36,7 +38,7 @@ The package replaces the existing vehicles and attachments. The automatic bulldo
 4. Click **Alles installieren / aktualisieren**.
 5. Start the game.
 
-Both multiplayer players need the same game build and vehicle data version (1.3.1 in installer 1.3.2). If the installer reports an unknown archive, verify the game's files through Steam first.
+Both multiplayer players need the same game build and vehicle data version (1.4.0). If the installer reports an unknown archive, verify the game's files through Steam first.
 
 ## Restore the original
 
@@ -46,9 +48,9 @@ Old installers target older builds and should not be used to restore this update
 
 ## Tested scope
 
-The new installer interface, filters, detail data and export text passed automated checks. The vehicle payload, manifest and install/restore core were verified unchanged from 1.3.1. Installation, upgrade, repeated installation, exact restoration, archive integrity and model/collision checks previously passed for that unchanged vehicle/core version; those tests were not rerun for this interface-only release.
+Automated checks passed for the new model dimensions, retained cutting-edge height, track geometry, collision/LOD references, unchanged other resources, installation, real update from 1.3.1 / installer 1.3.2, repeated operations, exact original restoration and installer guards. UI filtering and export-text checks passed.
 
-This compatibility update has not been tested inside the game or on two multiplayer PCs. Bucket capacity increases describe geometric volume, not measured payload mass. Revised stability settings do not prevent every rollover.
+In-game sinking, rut depth, road damage, actual pushing, steering under load and two-PC multiplayer have not been tested for 1.4.0. Nominal contact-pressure figures are geometric estimates. Stability tuning does not prevent every rollover; complete hauler unloading remains unconfirmed.
 
 ## Source and build
 
