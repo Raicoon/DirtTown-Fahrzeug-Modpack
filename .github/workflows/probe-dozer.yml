@@ -36,4 +36,5 @@ jobs:
               pts+=list(p.values())
             out.append({'name':name,'parent':parent,'t':t,'q':q,'world':world[i],'worldq':rots[i],'bounds':[[min(p[k] for p in pts),max(p[k] for p in pts)] for k in range(3)] if pts else None})
           print('PROBE='+json.dumps(out))
+          print('OWNERS='+json.dumps([{'name':nodes[p[0]][0],'parent':nodes[p[0]][1],'q':nodes[p[0]][3],'world':world[p[0]],'count':p[3]} for p in parts if any(w in nodes[p[0]][0].lower() for w in ['track','wheel','blade','d5_'])]))
           
