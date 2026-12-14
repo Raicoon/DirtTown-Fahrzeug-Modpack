@@ -3,6 +3,7 @@
 Adds an independent D11-inspired vehicle through Dirt Town's native format 2 mod system. Existing vehicles and the older upgrade-pack installer are unchanged.
 
 - Original vertex-colour 3D model: high-drive crawler layout, 6.34 m curved U blade, cab and interior, radiator grille, exhaust stacks, steps, handrails, lights and rear single-shank ripper.
+- Visual proportions and panel layout use the supplied Dirt Town D11 front, rear, side and quarter reference views.
 - Reference engine power 634 kW, total body mass 106,824 kg, 2.896 m track gauge and 710 mm shoes.
 - Separate blade lift, tilt and pitch; rear ripper lift; track shoes, wheels and hydraulic-cylinder rig.
 - Original synthetic engine/horn audio. No downloaded vehicle assets or original game archives.

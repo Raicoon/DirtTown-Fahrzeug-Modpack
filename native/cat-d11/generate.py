@@ -5,7 +5,7 @@ import math, struct, json, wave
 from pathlib import Path
 import numpy as np
 OUT=Path("out"); MOD=OUT/"raicoon_cat_d11"
-YELLOW=(246,185,20,255); DARK=(28,31,34,255); STEEL=(98,105,109,255)
+YELLOW=(238,163,23,255); DARK=(28,31,34,255); STEEL=(98,105,109,255)
 EDGE=(164,170,170,255); BLACK=(15,18,21,255); GLASS=(66,101,116,255)
 LIGHT=(250,244,208,255); RED=(180,20,16,255)
 nodes=[]; rig_tracks=[]; rig_wheels=[]; rig_cylinders=[]
@@ -144,6 +144,13 @@ def hull_model():
         for z in np.linspace(.2,1.7,17):box(root,(s*1.162,2.41,z),(.028,.40,.038),DARK)
         box(root,(s*1.176,2.14,2.18),(.035,.36,.95),BLACK)
         side_text(root,"CAT",s*1.201,2.18,2.60 if s>0 else 1.79,.28,-s)
+        # Reference-informed recessed service panel and rivet pattern.
+        box(root,(s*1.195,1.96,1.18),(.025,.32,1.12),STEEL)
+        for z in np.linspace(.70,1.66,8):
+            cylinder(root,(s*1.214,2.14,z),(s*1.224,2.14,z),.018,EDGE,8)
+        for y in [1.76,2.12,2.48]:
+            box(root,(s*1.206,y,.30),(.025,.055,.055),EDGE)
+            box(root,(s*1.206,y,2.02),(.025,.055,.055),EDGE)
         # Rear tank/bulkhead and access platforms.
         box(root,(s*1.02,2.24,-2.16),(.38,1.12,1.65))
         box(root,(s*1.45,2.00,-.95),(.59,.18,2.60),DARK)

@@ -19,6 +19,8 @@ Reference checked: 2026-12-13.
 
 These are game approximations: blade height 2.70 m, body proportions and internal layout, contact model, 46 visual shoes per side, maximum tractive force 1.45 MN, hydraulic forces, lift/tilt limits, single-speed hydrostatic representation and maximum speed 3.30 m/s. They are not certified D11 engineering data. The real machine has a torque converter / powershift transmission; the game implementation uses its native hydrostatic crawler drive.
 
+The visual pass is informed by the supplied Dirt Town D11 reference views: a wide forward U blade, high-drive tracked layout, yellow panels, enclosed ROPS cab, rear ripper and exposed lower track frames. It remains original procedural geometry and is not a traced or reconstructed third-party model.
+
 The real D11 has a higher reverse power rating. This first mod version uses one 634 kW power value in both directions. The U blade has lift, tilt and pitch, with no side-angle adjustment. The rear ripper has an independent lift ram. A small native Luau script counter-rotates the blade as its arms rise. It does not steer automatically.
 
 Native format 2, DIGM2 vertex-colour mesh, flat package, one new item ID. No loader plugin is required. Package installation does not overwrite game packs, saves, other mods or global controls.
