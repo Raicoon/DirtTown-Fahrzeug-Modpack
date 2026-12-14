@@ -228,7 +228,6 @@ key = "Space"
 
 [[control]]
 name = "range"
-label = "Gear"
 kind = "select"
 positions = [0.12,0.2,0.3,0.4,0.68,1.0]
 start = 2

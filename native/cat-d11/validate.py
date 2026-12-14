@@ -25,7 +25,7 @@ def main():
     gears=next(c for c in cfg["control"] if c["name"]=="range")
     drive=cfg["hydrostatic_drive"][0]
     ok("Six BD776-reference gear speeds",gears["positions"]==[.12,.2,.3,.4,.68,1.0] and gears["start"]==2 and
-       math.isclose(drive["top_speed"],25/3.6))
+       math.isclose(drive["top_speed"],25/3.6) and "label" not in gears)
     ok("Reference keyboard and gamepad mappings",
        next(c for c in cfg["control"] if c["name"]=="turn")["key"]=="A / D" and
        next(c for c in cfg["control"] if c["name"]=="blade_pitch")["pad"]=="d-pad up / d-pad down" and
