@@ -186,7 +186,7 @@ right = "travel.right"
 brake = "brake.value"
 range = { share = "range.value" }
 rimpull = 1450000
-top_speed = 3.30
+top_speed = 6.944444444444445
 stroke_s = 0.65
 brake_rise_s = 0.15
 pivot_speed = 0.35
@@ -216,7 +216,7 @@ name = "turn"
 label = "Steering"
 kind = "axis"
 ends = ["left","right"]
-key = "D / A"
+key = "A / D"
 pad = "LS x"
 stick = "left x"
 
@@ -228,9 +228,9 @@ key = "Space"
 
 [[control]]
 name = "range"
-label = "Drive range"
+label = "Gear"
 kind = "select"
-positions = [0.35,0.65,1.0]
+positions = [0.12,0.2,0.3,0.4,0.68,1.0]
 start = 2
 
 [[control]]
@@ -256,15 +256,16 @@ name = "blade_pitch"
 label = "Blade pitch"
 kind = "axis"
 ends = ["forward","back"]
-key = "Z / X"
+key = "X / Z"
+pad = "d-pad up / d-pad down"
 
 [[control]]
 name = "ripper_lift"
 label = "Ripper lift"
 kind = "axis"
 ends = ["lower","raise"]
-key = "Q / E"
-pad = "d-pad down / d-pad up"
+key = "Bild ab / Bild auf"
+pad = "RB + RS y"
 
 [[control]]
 name = "horn"

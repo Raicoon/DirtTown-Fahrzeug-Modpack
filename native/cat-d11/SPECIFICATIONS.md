@@ -21,6 +21,8 @@ These are game approximations: blade height 2.70 m, body proportions and interna
 
 The visual pass is informed by the supplied Dirt Town D11 reference views: a wide forward U blade, high-drive tracked layout, yellow panels, enclosed ROPS cab, rear ripper and exposed lower track frames. It remains original procedural geometry and is not a traced or reconstructed third-party model.
 
+The Gearhunter BD776 1.4 Workshop description supplied by the user is used as a gameplay-settings reference, not as a source for D11 engine, mass or blade dimensions. The D11 retains its own specifications and uses six reference-speed ratios (3 / 5 / 7.5 / 10 / 17 / 25 km/h), starting in gear 2, plus corresponding keyboard/gamepad control labels. The actual in-game speed response still needs testing.
+
 The real D11 has a higher reverse power rating. This first mod version uses one 634 kW power value in both directions. The U blade has lift, tilt and pitch, with no side-angle adjustment. The rear ripper has an independent lift ram. A small native Luau script counter-rotates the blade as its arms rise. It does not steer automatically.
 
 Native format 2, DIGM2 vertex-colour mesh, flat package, one new item ID. No loader plugin is required. Package installation does not overwrite game packs, saves, other mods or global controls.

@@ -22,6 +22,14 @@ def main():
     ok("Total operating mass 106824 kg",sum(b["mass"] for b in cfg["body"])==106824)
     ok("Track gauge and shoe width",cfg["track_pair"][0]["x"]*2==2.896 and cfg["track_pair"][0]["width"]==.710)
     ok("Track wear is an integer",type(cfg["track_pair"][0]["wear"]) is int)
+    gears=next(c for c in cfg["control"] if c["name"]=="range")
+    drive=cfg["hydrostatic_drive"][0]
+    ok("Six BD776-reference gear speeds",gears["positions"]==[.12,.2,.3,.4,.68,1.0] and gears["start"]==2 and
+       math.isclose(drive["top_speed"],25/3.6))
+    ok("Reference keyboard and gamepad mappings",
+       next(c for c in cfg["control"] if c["name"]=="turn")["key"]=="A / D" and
+       next(c for c in cfg["control"] if c["name"]=="blade_pitch")["pad"]=="d-pad up / d-pad down" and
+       next(c for c in cfg["control"] if c["name"]=="ripper_lift")["pad"]=="RB + RS y")
     body={b["name"]:b for b in cfg["body"]}
     ok("Cut width matches U blade width",body["blade"]["cut"]["face"]["width"]==6.34)
     ok("No global key binding file or stock data payload",all(p.suffix in [".toml",".luau",".mesh",".wav",".jpg"] for p in M.iterdir()))
