@@ -21,6 +21,7 @@ def main():
     ok("Real forward net engine power 634 kW",cfg["engine"][0]["power"]==634000)
     ok("Total operating mass 106824 kg",sum(b["mass"] for b in cfg["body"])==106824)
     ok("Track gauge and shoe width",cfg["track_pair"][0]["x"]*2==2.896 and cfg["track_pair"][0]["width"]==.710)
+    ok("Track wear is an integer",type(cfg["track_pair"][0]["wear"]) is int)
     body={b["name"]:b for b in cfg["body"]}
     ok("Cut width matches U blade width",body["blade"]["cut"]["face"]["width"]==6.34)
     ok("No global key binding file or stock data payload",all(p.suffix in [".toml",".luau",".mesh",".wav",".jpg"] for p in M.iterdir()))
