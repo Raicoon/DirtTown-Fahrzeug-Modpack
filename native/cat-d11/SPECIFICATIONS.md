@@ -7,7 +7,7 @@ Reference checked: 2026-12-13.
 
 | Parameter | Cat reference | Mod implementation |
 |---|---:|---|
-| Engine | Cat C32 | 12-cylinder synthetic sound; native engine |
+| Engine | Cat C32 | 12-cylinder reference; native voice parameter capped at 8 by game schema |
 | Net forward power | 634 kW | 634,000 W |
 | Operating mass, 11U / single-shank ripper | 106,824 kg | Sum of four rigid bodies: 106,824 kg |
 | U blade width | 6.340 m | Mesh and central cutting profile: 6.340 m |
