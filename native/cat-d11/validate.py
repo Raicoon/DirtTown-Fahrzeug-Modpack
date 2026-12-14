@@ -17,15 +17,17 @@ def main():
     cfg=tomllib.loads((M/"d_eleven.toml").read_text())
     rig=tomllib.loads((M/"d_eleven_rig.toml").read_text())
     ok("Additive unique mod and item IDs",man["id"]=="raicoon_cat_d11" and man["item"]==[dict(id="d_eleven",file="d_eleven.toml")])
-    ok("Current native manifest format and updated mod version",man["format"]==2 and man["version"]==101)
+    ok("Current native manifest format and updated mod version",man["format"]==2 and man["version"]==102)
     ok("Real forward net engine power 634 kW",cfg["engine"][0]["power"]==634000)
     ok("Total operating mass 106824 kg",sum(b["mass"] for b in cfg["body"])==106824)
     ok("Track gauge and shoe width",cfg["track_pair"][0]["x"]*2==2.896 and cfg["track_pair"][0]["width"]==.710)
     ok("Track wear is an integer",type(cfg["track_pair"][0]["wear"]) is int)
     gears=next(c for c in cfg["control"] if c["name"]=="range")
     drive=cfg["hydrostatic_drive"][0]
+    engine=cfg["engine"][0]
     ok("Six BD776-reference gear speeds",gears["positions"]==[.12,.2,.3,.4,.68,1.0] and gears["start"]==2 and
        math.isclose(drive["top_speed"],25/3.6) and "label" not in gears)
+    ok("Six engine governor RPM values",engine["governor"]["range_rpm"]==[1150,1280,1410,1540,1670,1800])
     ok("Reference keyboard and gamepad mappings",
        next(c for c in cfg["control"] if c["name"]=="turn")["key"]=="A / D" and
        next(c for c in cfg["control"] if c["name"]=="blade_pitch")["pad"]=="d-pad up / d-pad down" and

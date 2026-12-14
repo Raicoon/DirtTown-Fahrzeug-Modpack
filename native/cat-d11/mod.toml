@@ -2,7 +2,7 @@ format = 2
 id = "raicoon_cat_d11"
 name = "Cat D11 U - Raicoon"
 author = "Raicoon"
-version = 101
+version = 102
 
 [[item]]
 id = "d_eleven"

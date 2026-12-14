@@ -171,7 +171,7 @@ start_s = 1.6
 idle_rpm = 600
 rated_rpm = 1800
 power = 634000
-governor = { range = "range.position", range_rpm = [1150,1500,1800], load_rpm = 350, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+governor = { range = "range.position", range_rpm = [1150,1280,1410,1540,1670,1800], load_rpm = 350, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
 
 [[pump]]
 name = "pump"

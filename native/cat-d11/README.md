@@ -34,7 +34,7 @@ Use a game build supporting native machine format 2. No DirtTown ModLoader plugi
 | Bild ab / Bild auf | Lower / raise rear ripper |
 | M | Horn |
 
-Six drive gears follow the BD776 reference speeds: 3, 5 and 7.5 km/h for pushing, then 10, 17 and 25 km/h for transport. The mod starts in gear 2. Gamepad controls use the left stick for travel/steering, LB plus the right stick for blade lift/tilt, the D-pad for blade pitch and RB plus the right stick for ripper lift.
+Six drive gears follow the BD776 reference speeds: 3, 5 and 7.5 km/h for pushing, then 10, 17 and 25 km/h for transport. The mod starts in gear 2. The governor has one RPM setting per gear. Gamepad controls use the left stick for travel/steering, LB plus the right stick for blade lift/tilt, the D-pad for blade pitch and RB plus the right stick for ripper lift.
 
 The game displays the machine's control list. These defaults belong to the new vehicle and do not replace global control files.
 
