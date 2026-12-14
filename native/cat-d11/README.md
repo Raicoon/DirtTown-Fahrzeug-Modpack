@@ -17,6 +17,8 @@ An existing copy of this same mod is backed up under the profile's mod_backups f
 
 Manual installation: extract the raicoon_cat_d11 folder from Cat-D11-0.1.0-Native-Mod.zip directly into the manual mods folder shown by the game's MODS page. Confirm mods/raicoon_cat_d11/mod.toml exists, without an extra nested folder.
 
+When replacing an older copy, remove the existing mods/raicoon_cat_d11 folder first, then extract the updated folder so that mods/raicoon_cat_d11/mod.toml is the manifest. Do not extract the ZIP inside the old mod folder.
+
 Use a game build supporting native machine format 2. No DirtTown ModLoader plugin is required. Workshop upload is done through the game's MODS page using this manual working folder; this GitHub release is not a Workshop upload.
 
 ## Controls

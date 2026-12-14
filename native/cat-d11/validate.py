@@ -17,7 +17,7 @@ def main():
     cfg=tomllib.loads((M/"d_eleven.toml").read_text())
     rig=tomllib.loads((M/"d_eleven_rig.toml").read_text())
     ok("Additive unique mod and item IDs",man["id"]=="raicoon_cat_d11" and man["item"]==[dict(id="d_eleven",file="d_eleven.toml")])
-    ok("Current native manifest format",man["format"]==2)
+    ok("Current native manifest format and updated mod version",man["format"]==2 and man["version"]==101)
     ok("Real forward net engine power 634 kW",cfg["engine"][0]["power"]==634000)
     ok("Total operating mass 106824 kg",sum(b["mass"] for b in cfg["body"])==106824)
     ok("Track gauge and shoe width",cfg["track_pair"][0]["x"]*2==2.896 and cfg["track_pair"][0]["width"]==.710)
